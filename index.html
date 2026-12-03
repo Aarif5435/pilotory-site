@@ -3,8 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pilotory: AI products and MVPs for founders who don't code</title>
-<meta name="description" content="Pilotory is a product studio for non-technical founders. We scope, design, build and launch AI products and MVPs, and you own the code from day one.">
+<title>Pilotory: outsourced CTO and technology partner for founders and businesses</title>
+<meta name="description" content="Outsourced CTO and technology partner for non-technical founders, startups and businesses worldwide. We plan, build, launch and run your product, and you own the code.">
+<link rel="canonical" href="https://pilotorystudio.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pilotory">
+<meta property="og:url" content="https://pilotorystudio.com/">
+<meta property="og:title" content="Pilotory: outsourced CTO and technology partner for founders and businesses">
+<meta property="og:description" content="You run the business. We run the technology. Strategy, design, engineering, AI, launch and upkeep from one partner, for founders and businesses worldwide.">
+<meta property="og:image" content="https://pilotorystudio.com/img/og-cto.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pilotory: you run the business, we run the technology.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@pilotory">
+<meta name="twitter:title" content="Pilotory: outsourced CTO and technology partner for founders and businesses">
+<meta name="twitter:description" content="Outsourced CTO and technology partner for non-technical founders, startups and businesses. Strategy, design, engineering, AI, launch and upkeep. You own the code.">
+<meta name="twitter:image" content="https://pilotorystudio.com/img/og-cto.png">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -13,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Pilotory","url":"https://pilotorystudio.com","email":"aarif@pilotorystudio.com","description":"Product studio that designs, builds and launches AI products and MVPs for non-technical founders.","areaServed":"Worldwide","sameAs":["https://www.linkedin.com/company/pilotorystudio","https://www.facebook.com/profile.php?id=61596171101889","https://x.com/pilotory","https://www.instagram.com/pilotorystudio"]}
+{"@context":"https://schema.org","@type":"Organization","name":"Pilotory","url":"https://pilotorystudio.com","email":"aarif@pilotorystudio.com","description":"Outsourced technology partner and CTO for non-technical founders, business owners, startups and established companies. Strategy, product design, web and mobile engineering, AI automation, launch, maintenance and scaling.","areaServed":["India","United Arab Emirates","Worldwide"],"knowsAbout":["Outsourced CTO","Fractional CTO","Technology partner for non-technical founders","MVP development for startups","AI automation","SaaS development","Business digitization","Enterprise software development"],"sameAs":["https://www.linkedin.com/company/pilotorystudio","https://www.facebook.com/profile.php?id=61596171101889","https://x.com/pilotory","https://www.instagram.com/pilotorystudio"]}
 </script>
 <style>
 :root{
@@ -119,7 +134,86 @@ section{position:relative}
 .proof-foot{font-size:14px;color:var(--ink-3);margin-top:12px}
 @media (max-width:860px){.proof-row{grid-template-columns:1fr 1fr}.proof-item:nth-child(3){padding-left:0;border-left:0}.proof-item:nth-child(n+3){border-top:1px solid var(--line)}}
 
-/* chooser */
+
+/* who we help: four audience tickets */
+.who{padding-top:104px}
+.who-index{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:48px}
+.who-index a{display:block;padding:18px 20px 20px 0;text-decoration:none;color:var(--ink)}
+.who-index a + a{padding-left:20px;border-left:1px solid var(--line)}
+.who-index b{display:block;font:600 19px/1.25 var(--display)}
+.who-index span{display:block;font-size:15.5px;line-height:1.4;color:var(--ink-2);margin-top:4px}
+.who-index a:hover b{color:var(--indigo)}
+.tickets{display:flex;flex-direction:column;gap:28px}
+.ticket{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr);background:#fff;border:1.5px solid var(--ink);border-radius:var(--r-l);overflow:hidden;scroll-margin-top:92px}
+.ticket:target{border-color:var(--indigo);box-shadow:0 0 0 5px rgba(67,56,202,.14)}
+.stub{position:relative;display:flex;flex-direction:column;padding:34px 34px 30px;color:#fff;background:var(--night);background-image:radial-gradient(circle at 0 100%,rgba(20,184,166,.24),transparent 58%)}
+.stub::after{content:"";position:absolute;right:0;top:14px;bottom:14px;border-right:2px dashed rgba(232,234,246,.32)}
+.stub-who{margin:0 0 14px;font:600 15.5px/1.3 var(--body);color:#8EE6D9}
+.stub h3{font-size:clamp(25px,2.35vw,31px);line-height:1.2;color:#fff;letter-spacing:-.015em;text-wrap:balance}
+.leg{margin:auto 0 0;padding-top:30px}
+.leg div{position:relative;padding-left:30px}
+.leg-from{padding-bottom:18px}
+.leg-from::before{content:"";position:absolute;left:3px;top:5px;width:11px;height:11px;border-radius:50%;border:2px solid #8EE6D9}
+.leg-from::after{content:"";position:absolute;left:7.5px;top:22px;bottom:2px;border-left:2px dotted rgba(142,230,217,.6)}
+.leg-to::before{content:"";position:absolute;left:-2px;top:2px;width:21px;height:21px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2.5 11.2 21 3.5l-5.6 17.2-4.1-6.6-8.8-2.9Z' fill='%2314B8A6'/%3E%3C/svg%3E") center/contain no-repeat;transform:rotate(135deg)}
+.leg dt{font-size:14px;line-height:1.3;color:var(--night-ink-2)}
+.leg dd{margin:2px 0 0;font:500 17px/1.35 var(--display);color:#fff}
+.ticket-body{padding:34px 38px 30px}
+.ticket-body > p{color:var(--ink-2);margin-bottom:20px;max-width:40em}
+.takes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}
+.takes li{position:relative;padding-left:30px;font-size:16.5px;line-height:1.45;color:var(--ink)}
+.takes li::before{content:"";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:rgba(20,184,166,.15) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m6 10.4 2.6 2.6L14.2 7.4' fill='none' stroke='%230F766E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+.night .takes li{color:var(--night-ink)}
+.night .takes li::before{background-color:rgba(20,184,166,.22);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m6 10.4 2.6 2.6L14.2 7.4' fill='none' stroke='%238EE6D9' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.ticket-proof{display:grid;grid-template-columns:124px 1fr;gap:16px;align-items:center;margin-top:24px;padding:14px;background:var(--paper);border-radius:var(--r-m);text-decoration:none;color:var(--ink-2);font-size:15.5px;line-height:1.45}
+.ticket-proof img{border-radius:var(--r-s);box-shadow:0 0 0 1px var(--line);aspect-ratio:16/10;object-fit:cover;object-position:left top;width:100%}
+.ticket-proof b{display:block;font:600 16.5px/1.3 var(--display);color:var(--ink);margin-bottom:2px}
+.ticket-proof:hover{color:var(--ink-2)}
+.ticket-proof:hover b{color:var(--indigo)}
+.ticket-cta{display:flex;align-items:center;flex-wrap:wrap;gap:14px 22px;margin-top:22px}
+.ticket-alt{font-weight:600;font-size:16px;text-underline-offset:3px}
+@media (max-width:980px){.who-index{grid-template-columns:1fr 1fr}.who-index a:nth-child(3){padding-left:0;border-left:0}.who-index a:nth-child(n+3){border-top:1px solid var(--line)}.ticket{grid-template-columns:1fr}.stub{padding:28px 26px 26px}.stub::after{right:14px;left:14px;top:auto;bottom:0;border-right:0;border-bottom:2px dashed rgba(232,234,246,.32)}.leg{margin-top:0}.ticket-body{padding:28px 26px 26px}}
+@media (max-width:640px){.who{padding-top:72px}.who-index{margin-bottom:36px}.who-index a{padding:14px 12px 16px 0}.who-index a + a{padding-left:12px}.who-index a:nth-child(3){padding-left:0}.who-index b{font-size:17px}.who-index span{font-size:14.5px}.stub{padding:24px 20px}.ticket-body{padding:24px 20px}.takes{grid-template-columns:1fr}.ticket-proof{grid-template-columns:84px 1fr;gap:12px;padding:12px}.ticket-cta .btn{width:100%;justify-content:center}}
+
+/* what we take care of: ledger */
+.ledger{border-top:1.5px solid var(--ink)}
+.ledger-head,.ledger-row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.55fr) minmax(0,.75fr);column-gap:40px}
+.ledger-head{padding:12px 0;font:600 14.5px/1.3 var(--body);color:var(--ink-3);border-bottom:1px solid var(--line)}
+.ledger-row{padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.ledger-row h3{font-size:26px;line-height:1.15}
+.ledger-row p{margin:0;color:var(--ink-2)}
+.ledger-row .seat{font:400 14.5px/1.5 var(--mono);color:var(--ink-3)}
+.ledger-foot{margin:28px 0 0;font:600 clamp(22px,2.4vw,28px)/1.25 var(--display);color:var(--ink)}
+@media (max-width:860px){.ledger-head{display:none}.ledger-row{grid-template-columns:1fr;row-gap:8px;padding:22px 0}.ledger-row h3{font-size:23px}.ledger-row .seat::before{content:"Replaces: "}}
+
+/* two ways to work */
+.ways{position:relative;display:grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--ink);border-radius:var(--r-l);overflow:hidden;background:#fff}
+.way{padding:44px 44px 40px;min-width:0;display:flex;flex-direction:column}
+.way h3{font-size:clamp(46px,5.4vw,68px);line-height:1;letter-spacing:-.03em}
+.way-build h3{color:var(--indigo)}
+.way-partner{background-image:radial-gradient(circle at 100% 0,rgba(20,184,166,.25),transparent 55%)}
+.way-partner h3{color:#8EE6D9}
+.way-sub{font:500 21px/1.35 var(--display);margin:12px 0 22px;color:var(--ink)!important;max-width:20em}
+.way-partner .way-sub{color:#fff!important}
+.way-when{margin-bottom:22px}
+.way-when b,.way-terms b{display:block;font:600 14.5px/1.4 var(--body);color:var(--ink-3);margin-bottom:2px}
+.night .way-when b,.night .way-terms b{color:var(--night-ink-2)}
+.way-when{color:var(--ink)!important}
+.night .way-when{color:var(--night-ink)!important}
+.way .takes{grid-template-columns:1fr;gap:10px;margin-bottom:26px}
+.way-terms{margin:auto 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:16.5px;color:var(--ink)!important}
+.night .way-terms{border-top-color:var(--night-line);color:var(--night-ink)!important}
+.way-link{position:absolute;left:50%;top:58px;width:52px;height:52px;margin-left:-26px;border-radius:50%;background:#fff;border:1.5px solid var(--ink);display:grid;place-items:center;color:var(--teal-b);z-index:1}
+.way-link svg{width:24px;height:24px;transform:rotate(27deg)}
+.ways-foot{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:28px}
+.ways-foot p{margin:0;font:500 20px/1.45 var(--display);max-width:36em}
+@media (max-width:860px){.ways{grid-template-columns:1fr}.way{padding:30px 24px}.way-link{display:none}.ways-foot{flex-direction:column;align-items:flex-start}}
+
+/* booking: company mark */
+.cal-who .cal-mark{width:56px;height:56px;flex:none}
+@media (max-width:1100px){.nav{gap:22px}}
+
+/* chooser (legacy, unused) */
 .chooser{padding:96px 0 40px}
 .choose-q{font:600 clamp(28px,3vw,38px)/1.15 var(--display);margin-bottom:26px}
 .choices{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -165,7 +259,7 @@ section{position:relative}
 .record:nth-child(even) .frame{order:2}
 .frame{border-radius:var(--r-m);overflow:hidden;background:var(--night-2);box-shadow:0 0 0 1px var(--night-line),0 40px 80px -40px rgba(20,184,166,.35)}
 .frame img{width:100%;height:auto;background:var(--night-2)}
-.record > *,.more-work > *,.hero-grid > *,.crew > *,.book-grid > *,.traps > *,.path > *{min-width:0}
+.record > *,.more-work > *,.hero-grid > *,.crew > *,.book-grid > *,.traps > *,.path > *,.ledger-row > *,.who-index > *{min-width:0}
 .frame-bar{height:34px;display:flex;align-items:center;gap:7px;padding:0 14px;border-bottom:1px solid var(--night-line)}
 .frame-bar i{width:10px;height:10px;border-radius:50%;background:#2E3866}
 .frame-bar span{margin-left:10px;font:400 12.5px var(--mono);color:var(--night-ink-2)}
@@ -517,8 +611,8 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
   <div class="wrap">
     <a class="brand" href="#main" aria-label="Pilotory home"><svg><use href="#logo"/></svg>Pilotory</a>
     <nav class="nav" aria-label="Main">
-      <a href="#work">Work</a><a href="#how">How we work</a><a href="#compare">Compare</a><a href="#crew">Team</a><a href="#faq">FAQ</a>
-      <a class="btn btn-primary" href="#tools" data-tool="estimate">Plan my MVP</a>
+      <a href="#who">Who we help</a><a href="#what">What we do</a><a href="#engage">Ways to work</a><a href="#work">Work</a><a href="#compare">Compare</a><a href="#faq">FAQ</a>
+      <a class="btn btn-primary" href="#book">Talk to Pilotory</a>
     </nav>
   </div>
 </header>
@@ -531,13 +625,13 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
 <section class="hero blueprint">
   <div class="wrap hero-grid">
     <div>
-      <h1>You bring the idea. We build the product people actually use.</h1>
-      <p class="lede">Pilotory is a product studio for founders who don't code. We help you decide what v1 really needs, then design, build and launch it. The code is in your GitHub from day one.</p>
+      <h1>You run the business. We run the technology.</h1>
+      <p class="lede">Pilotory is the outsourced technology partner and CTO for non-technical founders, business owners, startups and established companies. We take responsibility for the whole technology side: strategy, design, engineering, AI, launch and upkeep. The code is yours from day one.</p>
       <div class="hero-ctas">
-        <a class="btn btn-primary" href="#tools" data-tool="estimate">Plan my MVP in 2 minutes</a>
+        <a class="btn btn-primary" href="#book">Talk to Pilotory</a>
         <a class="btn btn-quiet" href="#work">See what we've built</a>
       </div>
-      <p class="hero-note">Five questions. No email needed.</p>
+      <p class="hero-note">Free 30-minute call, no pitch. Based in India, working with founders and businesses worldwide.</p>
     </div>
 
     <div class="board" id="board" role="img" aria-label="A rough sketch of a product turns into the live Conch AI app, which Pilotory built.">
@@ -577,40 +671,200 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
       <a class="proof-item" href="https://ilumiera.ai" target="_blank" rel="noopener"><b>1,000+</b><span>active students on Ilumiera AI</span><em>Visit ilumiera.ai</em></a>
       <a class="proof-item" href="https://duskangle.com" target="_blank" rel="noopener"><b>Live</b><span>bookings and payments at Dusk Angle</span><em>Visit duskangle.com</em></a>
     </div>
-    <p class="proof-foot">Conch's figure is from its public homepage. The other figures were supplied by our clients.</p>
+    <p class="proof-foot">Products Pilotory built. Conch's figure is from its public homepage. The other figures were supplied by our clients.</p>
   </div>
 </section>
 
-<!-- CHOOSER -->
-<section class="chooser">
-  <div class="wrap">
-    <p class="choose-q">Where are you right now?</p>
-    <div class="choices" role="group" aria-label="Your stage">
-      <button class="choice" type="button" data-stage="idea" aria-pressed="false"><b>I have an idea</b><span>Nothing built yet, or a deck and some sketches.</span></button>
-      <button class="choice" type="button" data-stage="ai" aria-pressed="false"><b>I built it with AI tools</b><span>Made in Lovable, Bolt, Cursor or similar, and it's starting to wobble.</span></button>
-      <button class="choice" type="button" data-stage="live" aria-pressed="false"><b>It's live and growing</b><span>Real users, and the product needs to keep up.</span></button>
-    </div>
-    <p class="choice-answer" id="choiceAnswer" aria-live="polite"></p>
-  </div>
-</section>
-
-<!-- TRAPS -->
-<section class="sec" style="padding-top:60px">
+<!-- WHO WE HELP: four audiences, each one linkable from an ad -->
+<section class="sec who" id="who">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Most MVPs fail in one of two ways</h2>
+      <h2>Four situations. One technology partner.</h2>
+      <p class="lede">Find the one that sounds like you. Each shows where you are now, where we take you, and something we've already built that's close to it.</p>
     </div>
-    <div class="traps">
-      <div class="trap">
-        <h3>Building the wrong product</h3>
-        <p>Founders spend months building every feature they can imagine, launch, and find out nobody needed half of it. Lack of market need is one of the most common reasons startups shut down.</p>
-        <p class="fix">We start by cutting your idea down to the smallest version that proves people want it, and we write that down before any code.</p>
-      </div>
-      <div class="trap">
-        <h3>The vibe-coding cliff</h3>
-        <p>AI tools get a demo running in a weekend. Then real users arrive: logins break, payments fail silently, keys leak, and AI bills climb. The demo can't carry a business.</p>
-        <p class="fix">We keep what works in your prototype, treat it as the spec, and rebuild the parts that have to hold real users and real money.</p>
-      </div>
+
+    <nav class="who-index" aria-label="Who we help">
+      <a href="#idea-founders"><b>I have an idea</b><span>and nobody to build it</span></a>
+      <a href="#digitize"><b>I run a business</b><span>and want it digitized</span></a>
+      <a href="#startups"><b>I need an MVP</b><span>without an engineering department</span></a>
+      <a href="#ai-enterprise"><b>We're an established company</b><span>building AI, SaaS or software</span></a>
+    </nav>
+
+    <div class="tickets">
+
+      <article class="ticket" id="idea-founders">
+        <div class="stub">
+          <p class="stub-who">Founders with an idea</p>
+          <h3>&ldquo;I have a business idea, but I don't know how to build it.&rdquo;</h3>
+          <dl class="leg">
+            <div class="leg-from"><dt>From</dt><dd>An idea, some notes, maybe a deck</dd></div>
+            <div class="leg-to"><dt>To</dt><dd>A live product, with someone accountable for the technology</dd></div>
+          </dl>
+        </div>
+        <div class="ticket-body">
+          <p>You don't need to learn to code or find a technical co-founder first. Pilotory takes responsibility for the entire technology function: deciding what the first version really needs, designing it, building it, launching it and looking after it.</p>
+          <ul class="takes">
+            <li>Every technical decision explained in plain English before we make it</li>
+            <li>Design, build and launch of your first version</li>
+            <li>A working demo you can click every week</li>
+            <li>Code in your GitHub, IP assigned to you in the contract</li>
+          </ul>
+          <a class="ticket-proof" href="https://ilumiera.ai" target="_blank" rel="noopener">
+            <img src="img/ilumiera.webp" alt="" width="1000" height="486" loading="lazy">
+            <span><b>Built by Pilotory: Ilumiera AI</b>A personal study system with an AI coach, now with 1,000+ active students. Figure supplied by the client.</span>
+          </a>
+          <div class="ticket-cta">
+            <a class="btn btn-primary" href="#book" data-stage="idea">Talk to Pilotory about your idea</a>
+            <a class="ticket-alt" href="#tools" data-tool="estimate">Or plan your first version in 2 minutes</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ticket" id="digitize">
+        <div class="stub">
+          <p class="stub-who">Business owners</p>
+          <h3>&ldquo;I want to digitize my business, but I don't have a technical team.&rdquo;</h3>
+          <dl class="leg">
+            <div class="leg-from"><dt>From</dt><dd>Bookings, orders and invoices handled by phone, paper and spreadsheets</dd></div>
+            <div class="leg-to"><dt>To</dt><dd>One system your customers and your staff use every day</dd></div>
+          </dl>
+        </div>
+        <div class="ticket-body">
+          <p>You know the business. We handle the software. We look at how work moves through your company today, then build the tools that replace the manual steps, and keep them running so you never have to hire a developer to fix something.</p>
+          <ul class="takes">
+            <li>A website or app where customers book, order and pay online</li>
+            <li>An admin panel for your team, with staff roles and invoices</li>
+            <li>Confirmations, reminders and follow-ups sent automatically</li>
+            <li>Hosting, backups, alerts and fixes handled by us</li>
+          </ul>
+          <a class="ticket-proof" href="https://duskangle.com" target="_blank" rel="noopener">
+            <img src="img/duskangle.webp" alt="" width="1000" height="666" loading="lazy">
+            <span><b>Built by Pilotory: Dusk Angle</b>A photography studio's website and admin system: online booking, Razorpay payments, invoices and staff roles. Live today.</span>
+          </a>
+          <div class="ticket-cta">
+            <a class="btn btn-primary" href="#book" data-stage="digitize">Talk to Pilotory about your business</a>
+            <a class="ticket-alt" href="#engage">See the two ways to work with us</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ticket" id="startups">
+        <div class="stub">
+          <p class="stub-who">Startup founders</p>
+          <h3>&ldquo;I need an MVP, and I can't afford a full engineering department.&rdquo;</h3>
+          <dl class="leg">
+            <div class="leg-from"><dt>From</dt><dd>A problem worth solving and a limited runway</dd></div>
+            <div class="leg-to"><dt>To</dt><dd>A first version in real users' hands, built to be taken further</dd></div>
+          </dl>
+        </div>
+        <div class="ticket-body">
+          <p>A CTO, a designer and engineers are several salaries before you know whether people want the product. Pilotory is that team for as long as you need it. We cut the scope to what proves demand, build it properly, and most first versions we build reach real users in 4 to 5 weeks.</p>
+          <ul class="takes">
+            <li>Scope cut to the one journey that proves people want it</li>
+            <li>A fixed quote in writing, paid by milestone</li>
+            <li>Secure logins, payments confirmed by the server, backups and alerts</li>
+            <li>Code in your GitHub, ready for the team you hire later</li>
+          </ul>
+          <a class="ticket-proof" href="https://nuvela.ai" target="_blank" rel="noopener">
+            <img src="img/nuvela.webp" alt="" width="1000" height="471" loading="lazy">
+            <span><b>Built by Pilotory: Nuvela AI</b>A paid AI sports research product with around 16,000 users. Figure supplied by the client.</span>
+          </a>
+          <div class="ticket-cta">
+            <a class="btn btn-primary" href="#book" data-stage="startup">Talk to Pilotory about your MVP</a>
+            <a class="ticket-alt" href="#tools" data-tool="check">Already built it with AI tools? Check if it's ready</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="ticket" id="ai-enterprise">
+        <div class="stub">
+          <p class="stub-who">Established companies</p>
+          <h3>&ldquo;We want to build AI automation, a SaaS product or our own software.&rdquo;</h3>
+          <dl class="leg">
+            <div class="leg-from"><dt>From</dt><dd>A process, a product idea or data your company already has</dd></div>
+            <div class="leg-to"><dt>To</dt><dd>AI automation, a SaaS product, an application or enterprise software in daily use</dd></div>
+          </dl>
+        </div>
+        <div class="ticket-body">
+          <p>You have the business and the customers. You don't need to set up a new engineering team for one initiative. Pilotory scopes what's worth building, designs and engineers it, and stays on to run and extend it.</p>
+          <ul class="takes">
+            <li>AI that answers from your own documents and data, and says when it doesn't know</li>
+            <li>SaaS products with subscriptions, user roles and an operations dashboard</li>
+            <li>Web and mobile applications, internal tools and admin systems</li>
+            <li>NDA before you share anything, IP assigned to you in the contract</li>
+          </ul>
+          <a class="ticket-proof" href="https://getconch.ai" target="_blank" rel="noopener">
+            <img src="img/conch_editor.webp" alt="" width="1000" height="487" loading="lazy">
+            <span><b>Built by Pilotory: Conch AI</b>An AI writing and research platform that answers from people's own documents. 2M+ academics, per Conch's public homepage.</span>
+          </a>
+          <div class="ticket-cta">
+            <a class="btn btn-primary" href="#book" data-stage="enterprise">Talk to Pilotory about your project</a>
+            <a class="ticket-alt" href="#work">See the AI and SaaS products we've built</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE TAKE CARE OF -->
+<section class="sec blueprint" id="what">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>The whole technology function, handled</h2>
+      <p class="lede">A product needs more than developers. These are the six jobs a technology team does. With Pilotory, every one of them has an owner, and you deal with one partner.</p>
+    </div>
+    <div class="ledger">
+      <div class="ledger-head" aria-hidden="true"><span>The job</span><span>What Pilotory does</span><span>The hire it replaces</span></div>
+      <div class="ledger-row"><h3>Strategy and CTO thinking</h3><p>What to build, in what order, on which technology, and what to leave out. Written down in a one-page brief before any code.</p><p class="seat">A chief technology officer</p></div>
+      <div class="ledger-row"><h3>Product design</h3><p>Screens and flows designed around your users, as a clickable design you can show people before the build starts.</p><p class="seat">A product designer</p></div>
+      <div class="ledger-row"><h3>Engineering, web and mobile</h3><p>Built in short cycles with a working demo every week. Secure logins, payments confirmed by the server, code in your own GitHub.</p><p class="seat">Front-end, back-end and mobile engineers</p></div>
+      <div class="ledger-row"><h3>AI and automation</h3><p>AI features that answer from your own data, plus the payments, emails and admin work wired up to run without you.</p><p class="seat">An AI engineer</p></div>
+      <div class="ledger-row"><h3>Launch</h3><p>Hosting, domain, analytics, backups and alerts set up and tested, so nothing fails quietly once real users arrive.</p><p class="seat">A DevOps engineer</p></div>
+      <div class="ledger-row"><h3>Maintenance and scaling</h3><p>We stay on after launch: watching, fixing, improving what real usage shows, and planning what comes next.</p><p class="seat">A support and maintenance team</p></div>
+    </div>
+    <p class="ledger-foot">Six jobs. One partner accountable for all of them.</p>
+  </div>
+</section>
+
+<!-- TWO WAYS TO WORK -->
+<section class="sec" id="engage">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Two ways to work with Pilotory</h2>
+      <p class="lede">Hand us one project, or hand us the technology seat. Either way the scope is written down before any work starts.</p>
+    </div>
+    <div class="ways">
+      <article class="way way-build">
+        <h3>Build</h3>
+        <p class="way-sub">A defined project, taken from brief to launch.</p>
+        <p class="way-when"><b>Right when</b> you know what you need built: a first version, a new product, or a system for your business.</p>
+        <ul class="takes">
+          <li>A one-page brief with scope and risks</li>
+          <li>Design, engineering and launch, end to end</li>
+          <li>A working demo every week</li>
+          <li>Code in your GitHub from the first day</li>
+        </ul>
+        <p class="way-terms"><b>How it's agreed</b> A fixed quote in writing before work starts, paid by milestone. Stop at week 3 with no penalty and keep everything built so far.</p>
+      </article>
+      <div class="way-link" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#plane"/></svg></div>
+      <article class="way way-partner night">
+        <h3>Partner</h3>
+        <p class="way-sub">Your ongoing technology partner and fractional CTO, month after month.</p>
+        <p class="way-when"><b>Right when</b> technology has become part of how your business runs, and you want someone responsible for all of it.</p>
+        <ul class="takes">
+          <li>Roadmap and technical decisions: the CTO seat</li>
+          <li>A team that designs and ships what's next</li>
+          <li>Maintenance, monitoring and fixes</li>
+          <li>Scaling as your users and your business grow</li>
+        </ul>
+        <p class="way-terms"><b>How it's agreed</b> A monthly agreement, with the scope written down and adjusted as your needs change.</p>
+      </article>
+    </div>
+    <div class="ways-foot">
+      <p>Start with either. A Build can move into Partner once it's live. Not sure which fits? We'll tell you on the call.</p>
+      <a class="btn btn-ink" href="#book">Talk to Pilotory</a>
     </div>
   </div>
 </section>
@@ -619,15 +873,15 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
 <section class="sec blueprint" id="how">
   <div class="wrap">
     <div class="sec-head">
-      <h2>From sketch to takeoff, in four stages</h2>
-      <p class="lede">You see progress every week, and you always know what you're paying for next.</p>
+      <h2>From sketch to takeoff, and after it</h2>
+      <p class="lede">Every engagement moves through the same four stages. You see progress every week, and you always know what you're paying for next.</p>
     </div>
     <div class="path">
       <div class="path-line" aria-hidden="true"></div>
-      <div class="stop"><div class="stop-mark">1</div><h3>Discover</h3><p>We learn the business, the user and the one problem v1 must solve, then decide what stays out.</p><div class="get">You receive <b>a one-page product brief</b> with scope, risks and a fixed quote.</div></div>
+      <div class="stop"><div class="stop-mark">1</div><h3>Discover</h3><p>We learn the business, the user and the one problem the first version must solve, then decide what stays out.</p><div class="get">You receive <b>a one-page product brief</b> with scope, risks and a quote in writing.</div></div>
       <div class="stop"><div class="stop-mark">2</div><h3>Build</h3><p>Design and development in short cycles, with a working demo you can click every week.</p><div class="get">You receive <b>a weekly demo</b> and the code in <b>your own GitHub</b>.</div></div>
       <div class="stop"><div class="stop-mark">3</div><h3>Automate</h3><p>Payments, emails, admin tools and AI features wired in, tested, and monitored so nothing fails quietly.</p><div class="get">You receive <b>an admin panel</b> and alerts when something breaks.</div></div>
-      <div class="stop"><div class="stop-mark">4</div><h3>Grow</h3><p>Launch, watch how real people use it, and improve what matters most.</p><div class="get">You receive <b>launch analytics</b> and a plan for v2.</div></div>
+      <div class="stop"><div class="stop-mark">4</div><h3>Grow</h3><p>Launch, watch how real people use it, and keep improving it. On Partner, this stage doesn't end.</p><div class="get">You receive <b>launch analytics</b> and a plan for what comes next.</div></div>
     </div>
   </div>
 </section>
@@ -637,7 +891,7 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
   <div class="wrap">
     <div class="sec-head">
       <h2>Products real people use</h2>
-      <p class="lede">Every product here is live. Open it, sign up, try it. That's the best proof we can give you.</p>
+      <p class="lede">Every product here was built by Pilotory and is live. Open it, sign up, try it. That's the best proof we can give you.</p>
     </div>
 
     <div class="records">
@@ -708,11 +962,11 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
 <section class="sec blueprint" id="tools">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Try it before you talk to anyone</h2>
-      <p class="lede">Two free tools. You get a useful answer on screen, and nothing is sent anywhere unless you choose to book.</p>
+      <h2>Get a straight answer before you talk to us</h2>
+      <p class="lede">Two free tools that work the way our first week does. You get a useful answer on screen, and nothing is sent anywhere unless you choose to book.</p>
     </div>
     <div class="tabs" role="tablist" aria-label="Free tools">
-      <button class="tab" role="tab" id="tab-estimate" aria-controls="panel-estimate" aria-selected="true">Plan my MVP</button>
+      <button class="tab" role="tab" id="tab-estimate" aria-controls="panel-estimate" aria-selected="true">Plan my first version</button>
       <button class="tab" role="tab" id="tab-check" aria-controls="panel-check" aria-selected="false" tabindex="-1">Check my AI-built app</button>
     </div>
 
@@ -720,7 +974,7 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
       <div class="pl-wrap" id="plWrap">
         <aside class="pl-aside">
           <h3>Five questions. One flight plan.</h3>
-          <p>Answer as you would to a friend. You'll get a plan for your first version, the same way we'd start it on a real project.</p>
+          <p>Answer as you would to a friend. You'll get a plan for your first version, whether that's a new product or a system for your business, the same way we'd start it on a real project.</p>
           <ul><li>When real users could have it</li><li>Who v1 should be for first</li><li>The one journey to build first</li><li>What v1 must prove, and the signal to watch</li><li>What to leave out for now</li></ul>
         </aside>
         <div class="planner" id="planner" aria-live="polite"></div>
@@ -748,8 +1002,8 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
 <section class="sec" id="compare">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Every route gets you a demo. Here's what happens after.</h2>
-      <p class="lede">Four ways founders usually build a first product, and where each one tends to stall on the way from idea to real, paying users.</p>
+      <h2>Five ways to get your technology built. Here's where each one stalls.</h2>
+      <p class="lede">The usual routes for a founder or a business without a technical team, and how far each tends to get on the way from idea to real, paying users.</p>
     </div>
 
     <div class="routes" id="routes">
@@ -802,16 +1056,30 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
         </div>
       </article>
 
+      <article class="route" style="--stop:.6">
+        <header>
+          <h3>A full-time CTO and in-house team</h3>
+          <p class="sub">Hiring the technology department yourself</p>
+          <p class="time"><b>Hiring first</b> building later</p>
+        </header>
+        <div class="track"><span class="trail"></span><span class="mark mark-clock" aria-hidden="true"></span><span class="mark-label">Waits on hiring before anything is built</span></div>
+        <div class="story">
+          <p class="told">You're told a serious company needs its own engineering team.</p>
+          <p>One day it might. But a CTO, a designer and engineers are several hires and several salaries, all committed before you know what the product needs to be. And if you aren't technical, you're judging candidates on skills you can't test.</p>
+          <p class="fact"><b>68 days</b> is the global average to fill one IT or engineering role, from job post to accepted offer, in Workable's hiring data. <a href="https://resources.workable.com/blog/key-hiring-metrics-for-tech-industry" target="_blank" rel="noopener">Source</a></p>
+        </div>
+      </article>
+
       <article class="route route-us" style="--stop:4">
         <header>
           <h3><svg width="24" height="24" aria-hidden="true"><use href="#logo"/></svg>Pilotory</h3>
-          <p class="sub">A product team that builds it with you</p>
+          <p class="sub">Your outsourced technology partner and CTO</p>
           <p class="time"><b>4–5 weeks</b> to real users</p>
         </header>
         <div class="track"><span class="trail"></span><svg class="mark mark-plane" viewBox="0 0 24 24" aria-hidden="true"><use href="#plane"/></svg><span class="mark-label">Real users, then growing</span></div>
         <div class="story">
-          <p class="told">We tell you what to leave out.</p>
-          <p>We cut your idea down to the one thing that proves people want it, and build that properly: secure logins, payments confirmed by the server, backups and alerts. Then we stay and improve what real usage shows.</p>
+          <p class="told">We tell you what to leave out, and we stay after launch.</p>
+          <p>We take responsibility for the whole technology side. We cut the plan down to what proves people want it and build that properly: secure logins, payments confirmed by the server, backups and alerts. Then we stay on to maintain, improve and scale what real usage shows.</p>
           <p class="fact"><b>2M+</b> academics use Conch AI, one of the products we built. <a href="https://getconch.ai" target="_blank" rel="noopener">See it live</a></p>
         </div>
       </article>
@@ -819,7 +1087,7 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
 
     <div class="answers">
       <div class="answers-head">
-        <h3>Five questions to ask anyone before you hire them</h3>
+        <h3>Six questions to ask anyone before you hire them</h3>
         <p>Here are our answers. Ask the same of anyone else you're talking to.</p>
       </div>
       <dl>
@@ -828,12 +1096,13 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
         <div><dt>What would you cut from my v1?</dt><dd>Most of your feature list. We'll show you exactly what on the first call.</dd></div>
         <div><dt>What happens when a payment fails at 2am?</dt><dd>Your server checks every payment with the provider, and we get an alert if anything fails.</dd></div>
         <div><dt>Who exactly will write the code?</dt><dd>The people you meet on the call. No hand-off to a team you've never spoken to.</dd></div>
+        <div><dt>Who looks after it once it's live?</dt><dd>We do, if you want us to. As your Partner we handle maintenance, the roadmap and scaling.</dd></div>
       </dl>
     </div>
 
     <div class="cmp-cta">
       <p>Not sure which route is right for you? We'll tell you honestly on a free 30-minute call, even if the answer is "test it yourself first".</p>
-      <a class="btn btn-primary" href="#book">Book a free clarity session</a>
+      <a class="btn btn-primary" href="#book">Talk to Pilotory</a>
     </div>
   </div>
 </section>
@@ -842,9 +1111,10 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
 <section class="sec" id="crew">
   <div class="wrap crew">
     <div>
-      <h2 style="margin-bottom:30px">Who you'll talk to</h2>
+      <h2 style="margin-bottom:14px">Who you'll talk to</h2>
+      <p style="color:var(--ink-2);margin-bottom:26px">When you talk to Pilotory, you talk to the people who do the work.</p>
       <div class="person" id="person"></div>
-      <p class="tz">We're based in India and work with founders worldwide. <b>We overlap 3–4 working hours with the UK and Europe</b>, and send short video updates for founders in the US, so you never wait a day for an answer.</p>
+      <p class="tz">Pilotory is based in India and works remotely with founders and businesses anywhere, from the US and Canada to the UK, Germany and the UAE. <b>We plan around your time zone, not ours:</b> a weekly call at a time that suits you, a shared chat for quick questions, and short video updates on everything we ship, so you never wait a day for an answer.</p>
     </div>
     <div>
       <h2 style="margin-bottom:30px">Our promises</h2>
@@ -862,14 +1132,18 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
 <!-- FAQ -->
 <section class="sec blueprint" id="faq">
   <div class="wrap">
-    <div class="sec-head"><h2>Questions founders ask us</h2></div>
+    <div class="sec-head"><h2>Questions founders and business owners ask us</h2></div>
     <div class="faq">
-      <details><summary>How much does it cost, and how long does it take?</summary><p>Projects start from $1,000. The exact price depends on what your first version needs, so every quote is tailored. Most first versions we build reach real users in 4 to 5 weeks, and the planner above gives you a plan for yours in two minutes. After the clarity session you get a fixed quote in writing, before any work starts.</p></details>
+      <details><summary>What does an outsourced technology partner and CTO actually do?</summary><p>Everything a technology department would. We decide with you what to build and in what order, design it, engineer it, launch it, and then maintain and scale it. You make the business decisions. We make sure the technology gets built properly and keeps working, and we explain every choice in plain English.</p></details>
+      <details><summary>How much does it cost, and how long does it take?</summary><p>It depends on what you need, so we scope first and quote second. For a Build project you get a fixed quote in writing before any work starts, paid by milestone. Partner is a monthly agreement sized to the work. Most first versions we build reach real users in 4 to 5 weeks, and the planner above gives you a plan for yours in two minutes.</p></details>
+      <details><summary>I'm not technical. Will I understand what's going on?</summary><p>That's who we work for. Every week you get a working demo you can click and a short plain-English update. You never need to read code to make a decision.</p></details>
+      <details><summary>We're an established business, not a startup. Do you work with us?</summary><p>Yes. We build AI automation, SaaS products, applications and internal software for companies that already have customers and operations, and we digitize businesses that run on phone calls, paper and spreadsheets. Dusk Angle, a photography studio that now takes bookings and payments online, is one example.</p></details>
+      <details><summary>Do I still need to hire a CTO or developers later?</summary><p>Only when you want to. If you build an in-house team later, nothing locks you in: the code is already in your GitHub and the accounts are in your name, so your new team can pick it up.</p></details>
+      <details><summary>What happens after launch?</summary><p>We don't disappear. On Partner we stay responsible for the product: monitoring it, fixing what breaks, improving what real usage shows and planning what comes next. If you only wanted a Build, you keep everything and can come back when you need more.</p></details>
       <details><summary>Can you fix an app I built with Lovable, Bolt or Cursor?</summary><p>Yes. We review what you have, keep what works, and rebuild what won't survive real users: logins, payments, data and security. Run the "Check my AI-built app" tool above to see where you stand.</p></details>
-      <details><summary>I'm not technical. Will I understand what's going on?</summary><p>That's who we build for. Every week you get a working demo you can click and a short plain-English update. You never need to read code to make a decision.</p></details>
       <details><summary>Who owns the code and the idea?</summary><p>You do. The code is in your GitHub from day one, the IP is assigned to you in the contract, and we sign an NDA before you share details if you ask.</p></details>
-      <details><summary>You're in India and I'm not. How does that work day to day?</summary><p>We overlap 3–4 working hours with the UK and Europe and keep a regular weekly call. For US founders we send short video updates so decisions never wait a day.</p></details>
-      <details><summary>What happens on the clarity session?</summary><p>Thirty minutes with the person who would lead your build. We talk through your idea, what v1 really needs and the biggest risks. Afterwards you get a one-page brief by email, whether or not you hire us.</p></details>
+      <details><summary>You're in India and I'm not. How does working together day to day work?</summary><p>We plan around your time zone. You get a regular weekly call at a time that suits you, a shared chat for quick questions, and short video updates on everything we ship. The UAE is only 90 minutes behind India, we overlap 3–4 working hours with the UK and Germany, and for the US and Canada the video updates mean a decision never waits a day.</p></details>
+      <details><summary>What happens on the first call?</summary><p>Thirty minutes with the person who would lead your work. We talk through your idea or your business, what's worth building first and the biggest risks. Afterwards you get a one-page brief by email, whether or not you hire us.</p></details>
     </div>
   </div>
 </section>
@@ -882,29 +1156,29 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
   </div>
   <div class="wrap book-grid">
     <div>
-      <h2>Ready when you are</h2>
-      <p class="lede" style="margin-top:18px">Book a free 30-minute clarity session. Bring your idea, your sketches or your half-built app.</p>
+      <h2>Talk to Pilotory</h2>
+      <p class="lede" style="margin-top:18px">A free 30-minute call. Bring your idea, your business problem or your half-built app.</p>
       <ul class="agenda">
-        <li><span>0–10 min</span><span>You tell us the idea, the user and what success looks like.</span></li>
-        <li><span>10–20 min</span><span>We work out together what v1 needs and what can wait.</span></li>
-        <li><span>20–30 min</span><span>The biggest risks, a realistic timeline and what to do next.</span></li>
+        <li><span>0–10 min</span><span>You tell us about the idea or the business, and what success looks like.</span></li>
+        <li><span>10–20 min</span><span>We work out together what's worth building first and what can wait.</span></li>
+        <li><span>20–30 min</span><span>The biggest risks, a realistic timeline, and whether Build or Partner fits.</span></li>
         <li><span>Afterwards</span><span>A one-page brief in your inbox within 24 hours.</span></li>
       </ul>
-      <div class="reassure"><span>Projects start from $1,000</span><span>No pitch, no obligation</span><span>Times shown in your time zone</span><span>NDA on request</span></div>
+      <div class="reassure"><span>No pitch, no obligation</span><span>You own the code</span><span>Times shown in your time zone</span><span>NDA on request</span></div>
     </div>
     <div class="cal" id="cal">
       <div class="cal-body">
         <div class="cal-pre">
-          <div class="cal-who"><img src="img/aarif.webp" alt="" width="56" height="56"><div><h3>Pick a time with Aarif</h3><p>30 minutes on video. Your stage helps him prepare; it's optional.</p></div></div>
+          <div class="cal-who"><svg class="cal-mark" aria-hidden="true"><use href="#logo"/></svg><div><h3>Book a call with Pilotory</h3><p>30 minutes on video. Telling us which of these fits helps us prepare; it's optional.</p></div></div>
           <div class="cal-stage opts" id="calStage"></div>
         </div>
         <div id="calMount"></div>
       </div>
       <div class="booked">
-        <h3>You're booked. Your idea is cleared for takeoff.</h3>
+        <h3>You're booked. Cleared for takeoff.</h3>
         <p>Check your inbox for the invite. To get the most from 30 minutes, have ready:</p>
-        <ul style="color:var(--ink-2)"><li>A sentence on who the product is for</li><li>Any sketches, docs or links to what you've built</li><li>Your ideal launch date</li></ul>
-        <p style="margin-top:18px">While you wait, see how we built <a href="#work">Nuvela AI</a>.</p>
+        <ul style="color:var(--ink-2)"><li>A sentence on who the product or system is for</li><li>Any sketches, docs or links to what you've built</li><li>Your ideal launch date</li></ul>
+        <p style="margin-top:18px">While you wait, try <a href="#work">the products we've built</a>.</p>
       </div>
     </div>
   </div>
@@ -915,7 +1189,7 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
   <div class="wrap">
     <a class="brand" href="#main"><svg width="28" height="28"><use href="#logo"/></svg>Pilotory</a>
     <div class="foot-meta">
-      <span>Product studio for founders who don't code. Based in India, working worldwide.</span>
+      <span>Outsourced technology partner and CTO. Based in India, working with founders and businesses worldwide.</span>
       <nav class="social" aria-label="Pilotory elsewhere">
         <a href="https://www.linkedin.com/company/pilotorystudio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.25H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.79 2.66 4.79 6.12V21h-4v-4.98c0-1.19-.02-2.72-1.66-2.72-1.66 0-1.91 1.3-1.91 2.63V21h-4z"/></svg>LinkedIn</a>
         <a href="https://www.facebook.com/profile.php?id=61596171101889" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.87.25-1.46 1.5-1.46h1.6V4.46A21 21 0 0 0 14.27 4.3c-2.32 0-3.9 1.41-3.9 4v2.2H7.75v3h2.62V21z"/></svg>Facebook</a>
@@ -927,7 +1201,7 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
   </div>
 </footer>
 
-<div class="mbar" id="mbar"><a class="btn btn-primary" href="#tools" data-tool="estimate">Plan my MVP in 2 minutes</a></div>
+<div class="mbar" id="mbar"><a class="btn btn-primary" href="#book">Book a call with Pilotory</a></div>
 
 <script>
 /* ================= CONFIG: edit before launch ================= */
@@ -936,14 +1210,14 @@ const CONFIG = {
   calendlyUrl: "https://calendly.com/pilotory/clarity",
   // Show dashed placeholders for content that is still missing. Set false for launch.
   showSlots: false,
-  // Who founders will meet on the call
+  // Who clients will meet on the call
   lead: {
     name: "Aarif Mohammad",
     role: "Founder, Pilotory",
     photo: "img/aarif.webp",
     linkedin: "https://www.linkedin.com/in/aarif-mohammad23/",
-    bio: "Aarif leads the product and engineering behind the products on this page, from Conch AI to Nuvela AI. He works with founders who don't code, and his job is to tell you what your first version really needs, then make sure it holds up when real users arrive.",
-    promise: "He's the person on your call, and the person accountable for your build."
+    bio: "Aarif leads the product and engineering behind the products on this page, from Conch AI to Nuvela AI. He works with founders and business owners who don't code, and his job is to tell you what you really need built, then make sure it holds up when real users arrive.",
+    promise: "He's on your call, and he's accountable for your technology."
   }
 };
 /* ============================================================== */
@@ -972,19 +1246,14 @@ addEventListener("scroll", onScroll, { passive: true }); onScroll();
 const routeEls = $$(".route");
 if ("IntersectionObserver" in window) { const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } }), { rootMargin: "0px 0px -15% 0px" }); routeEls.forEach(r => io.observe(r)); } else routeEls.forEach(r => r.classList.add("in"));
 
-/* stage chooser */
-const answers = {
-  idea: `Start with the <a href="#tools" data-tool="estimate">MVP planner</a>. It shows what v1 needs and what can wait.`,
-  ai: `Start with the <a href="#tools" data-tool="check">AI-built app check</a>. Ten questions show what will break first.`,
-  live: `See how we scaled <a href="#work">Conch AI and Nuvela AI</a>, then <a href="#book">book a session</a> about what's next.`
-};
-$$(".choice").forEach(b => b.addEventListener("click", () => {
-  $$(".choice").forEach(x => x.setAttribute("aria-pressed", x === b));
-  state.stage = b.dataset.stage;
-  $("#choiceAnswer").innerHTML = answers[state.stage];
-  if (state.stage === "ai") showTool("check"); else showTool("estimate");
-  renderStage();
-}));
+/* audiences: the four ad landing sections. Landing on one, or using its button, tells the booking form who is calling. */
+const AUDIENCE = { "idea-founders": "idea", "digitize": "digitize", "startups": "startup", "ai-enterprise": "enterprise" };
+function stageFromHash() { const st = AUDIENCE[location.hash.slice(1)]; if (st) state.stage = st; return !!st; }
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-stage]"); if (!a) return;
+  state.stage = a.dataset.stage; renderStage();
+});
+addEventListener("hashchange", () => { if (stageFromHash()) renderStage(); });
 
 /* tabs */
 function showTool(name) {
@@ -1342,7 +1611,7 @@ $("#person").innerHTML = `
   ${L.bio ? `<div class="bio"><p>${L.bio}</p><p class="bio-promise">${L.promise}</p></div>` : ""}`;
 
 /* ---------- booking ---------- */
-const stageNames = { idea: "Just an idea", ai: "Built with AI tools", live: "Live and growing" };
+const stageNames = { idea: "I have an idea", digitize: "Digitizing my business", startup: "Startup needing an MVP", enterprise: "AI, SaaS or company software" };
 $("#calStage").innerHTML = Object.entries(stageNames).map(([v, l]) => `<label class="opt"><input type="radio" name="calstage" value="${v}"><span>${l}</span></label>`).join("");
 $("#calStage").addEventListener("change", e => { state.stage = e.target.value; mountCalendly(); });
 function renderStage() { const r = $(`#calStage input[value="${state.stage}"]`); if (r) r.checked = true; mountCalendly(); }
@@ -1372,8 +1641,9 @@ function calendlyLink() {
   const u = new URL(CONFIG.calendlyUrl);
   const notes = [stageNames[state.stage], state.summary].filter(Boolean).join(" | ");
   if (notes) u.searchParams.set("a1", notes);
-  const stageAnswers = { idea: "Just an idea", ai: "Built with AI tools (Lovable, Bolt, Cursor) and needs work", live: "Live app that needs improvement" };
-  if (stageAnswers[state.stage]) u.searchParams.set("a5", stageAnswers[state.stage]);
+  // a5 pre-fills the existing Calendly question. Only send an answer that is one of its current options.
+  const a5 = (state.summary || "").startsWith("AI-built app check") ? "Built with AI tools (Lovable, Bolt, Cursor) and needs work" : state.stage === "idea" ? "Just an idea" : "";
+  if (a5) u.searchParams.set("a5", a5);
   const utm = leadSource();
   Object.entries(utm).forEach(([k, v]) => v && u.searchParams.set(k, v));
   u.searchParams.set("hide_gdpr_banner", "1");
@@ -1398,7 +1668,7 @@ function mountCalendly() {
   const s = document.createElement("script"); s.src = "https://assets.calendly.com/assets/external/widget.js"; s.async = true;
   s.onerror = calFallback; document.head.appendChild(s);
 }
-mountCalendly();
+if (stageFromHash()) renderStage(); else mountCalendly();
 
 addEventListener("message", e => {
   if (e.origin !== "https://calendly.com" || !e.data || e.data.event !== "calendly.event_scheduled") return;
