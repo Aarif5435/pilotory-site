@@ -72,7 +72,7 @@ P = [
   dict(slug="m5dex", name="M5DEX", group="team", types="saas", markets="global", platform="Web",
        kind="Crypto trading platform", domain="m5dex.com", url="https://m5dex.com/",
        blurb="A multi-chain crypto platform with spot and futures trading, a self-custody wallet and copy-trading signals."),
-  dict(slug="mk-rent-a-car", name="MK Rent a Car", group="team", types="business", markets="ae", platform="Web",
+  dict(slug="mk-rent-a-car", name="Masterkey Rent a Car", group="team", types="business", markets="ae", platform="Web",
        kind="Car rental website", domain="mkrentacar.com", url="https://mkrentacar.com",
        blurb="A Dubai car rental website: daily, weekly and monthly rentals by car category, with delivery and booking requests."),
 ]
