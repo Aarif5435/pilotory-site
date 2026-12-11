@@ -274,6 +274,9 @@ section{position:relative}
 .record li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:2px;background:var(--teal-b)}
 .record .live{font-weight:600;text-decoration:none;border-bottom:1.5px solid currentColor}
 .more-work{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:110px;padding-top:44px;border-top:1px solid var(--night-line)}
+.work-all{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:64px;padding-top:36px;border-top:1px solid var(--night-line)}
+.work-all p{margin:0;font:500 20px/1.45 var(--display);color:var(--night-ink)}
+@media (max-width:760px){.work-all{flex-direction:column;align-items:flex-start}}
 .mini .frame{margin-bottom:18px}
 .mini h3{font-size:22px;margin-bottom:6px}
 .mini p{font-size:16px;margin-bottom:10px}
@@ -553,6 +556,8 @@ section{position:relative}
 .agenda li span:first-child{font:500 14px/1.6 var(--mono);color:#8EE6D9}
 .agenda li span:last-child{color:var(--night-ink)}
 .reassure{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:16px;color:var(--night-ink-2)}
+.book-proof{margin:26px 0 0;padding-top:18px;border-top:1px solid var(--night-line);font-size:16px;color:var(--night-ink-2)}
+.book-proof a{font-weight:600;white-space:nowrap}
 .reassure span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal-b);margin-right:8px;vertical-align:middle}
 .cal{background:#fff;border-radius:var(--r-l);padding-bottom:8px;overflow:hidden;color:var(--ink);position:relative}
 .cal .slot{margin:28px;color:var(--amber-ink)}
@@ -611,7 +616,7 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
   <div class="wrap">
     <a class="brand" href="#main" aria-label="Pilotory home"><svg><use href="#logo"/></svg>Pilotory</a>
     <nav class="nav" aria-label="Main">
-      <a href="#who">Who we help</a><a href="#what">What we do</a><a href="#engage">Ways to work</a><a href="#work">Work</a><a href="#compare">Compare</a><a href="#faq">FAQ</a>
+      <a href="#who">Who we help</a><a href="#what">What we do</a><a href="#engage">Ways to work</a><a href="/work/">Work</a><a href="#compare">Compare</a><a href="#faq">FAQ</a>
       <a class="btn btn-primary" href="#book">Talk to Pilotory</a>
     </nav>
   </div>
@@ -666,10 +671,10 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
 
   <div class="wrap proof">
     <div class="proof-row">
-      <a class="proof-item" href="https://getconch.ai" target="_blank" rel="noopener"><b>2M+</b><span>academics use Conch AI</span><em>Visit getconch.ai</em></a>
-      <a class="proof-item" href="https://nuvela.ai" target="_blank" rel="noopener"><b>~16,000</b><span>users on Nuvela AI</span><em>Visit nuvela.ai</em></a>
-      <a class="proof-item" href="https://ilumiera.ai" target="_blank" rel="noopener"><b>1,000+</b><span>active students on Ilumiera AI</span><em>Visit ilumiera.ai</em></a>
-      <a class="proof-item" href="https://duskangle.com" target="_blank" rel="noopener"><b>Live</b><span>bookings and payments at Dusk Angle</span><em>Visit duskangle.com</em></a>
+      <a class="proof-item" href="/work/conch-ai"><b>2M+</b><span>academics use Conch AI</span><em>See the project</em></a>
+      <a class="proof-item" href="/work/nuvela-ai"><b>~16,000</b><span>users on Nuvela AI</span><em>See the project</em></a>
+      <a class="proof-item" href="/work/ilumiera-ai"><b>1,000+</b><span>active students on Ilumiera AI</span><em>See the project</em></a>
+      <a class="proof-item" href="/work/dusk-angle"><b>Live</b><span>bookings and payments at Dusk Angle</span><em>See the project</em></a>
     </div>
     <p class="proof-foot">Products Pilotory built. Conch's figure is from its public homepage. The other figures were supplied by our clients.</p>
   </div>
@@ -955,6 +960,10 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
         <a class="live" href="https://code.sanjeevdev.in" target="_blank" rel="noopener">Open CodeCollab</a>
       </article>
     </div>
+    <div class="work-all">
+      <p>Mobile apps, web platforms and business systems: see everything the Pilotory team has built.</p>
+      <a class="btn btn-quiet" href="/work/">See all our work</a>
+    </div>
   </div>
 </section>
 
@@ -1114,6 +1123,7 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
       <h2 style="margin-bottom:14px">Who you'll talk to</h2>
       <p style="color:var(--ink-2);margin-bottom:26px">When you talk to Pilotory, you talk to the people who do the work.</p>
       <div class="person" id="person"></div>
+      <div id="team"></div>
       <p class="tz">Pilotory is based in India and works remotely with founders and businesses anywhere, from the US and Canada to the UK, Germany and the UAE. <b>We plan around your time zone, not ours:</b> a weekly call at a time that suits you, a shared chat for quick questions, and short video updates on everything we ship, so you never wait a day for an answer.</p>
     </div>
     <div>
@@ -1165,6 +1175,7 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
         <li><span>Afterwards</span><span>A one-page brief in your inbox within 24 hours.</span></li>
       </ul>
       <div class="reassure"><span>No pitch, no obligation</span><span>You own the code</span><span>Times shown in your time zone</span><span>NDA on request</span></div>
+      <p class="book-proof">Built by Pilotory: Conch AI (2M+ academics), Nuvela AI, Ilumiera AI and Dusk Angle. <a href="/work/">See our work</a></p>
     </div>
     <div class="cal" id="cal">
       <div class="cal-body">
@@ -1178,7 +1189,7 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
         <h3>You're booked. Cleared for takeoff.</h3>
         <p>Check your inbox for the invite. To get the most from 30 minutes, have ready:</p>
         <ul style="color:var(--ink-2)"><li>A sentence on who the product or system is for</li><li>Any sketches, docs or links to what you've built</li><li>Your ideal launch date</li></ul>
-        <p style="margin-top:18px">While you wait, try <a href="#work">the products we've built</a>.</p>
+        <p style="margin-top:18px">While you wait, try <a href="/work/">the products we've built</a>.</p>
       </div>
     </div>
   </div>
@@ -1221,7 +1232,11 @@ const CONFIG = {
     linkedin: "https://www.linkedin.com/in/aarif-mohammad23/",
     bio: "Aarif leads the product and engineering behind the products on this page, from Conch AI to Nuvela AI. He works with founders and business owners who don't code, and his job is to tell you what you really need built, then make sure it holds up when real users arrive.",
     promise: "He's on your call, and he's accountable for your technology."
-  }
+  },
+  // More of the team. A person is shown only when name, photo and bio are all filled in, so nothing half-finished goes live.
+  team: [
+    { name: "Sachin", role: "Co-founder, Pilotory", photo: "", linkedin: "", bio: "" }   // waiting for Aarif: photo (img/sachin.webp), 2-line bio, LinkedIn
+  ]
 };
 /* ============================================================== */
 
@@ -1297,6 +1312,7 @@ if ("IntersectionObserver" in window) { const io = new IntersectionObserver(es =
 /* audiences: the four ad landing sections. Landing on one, or using its button, tells the booking form who is calling. */
 const AUDIENCE = { "idea-founders": "idea", "digitize": "digitize", "startups": "startup", "ai-enterprise": "enterprise" };
 function stageFromHash() { const st = AUDIENCE[location.hash.slice(1)]; if (st) state.stage = st; return !!st; }
+function stageFromQuery() { const st = new URLSearchParams(location.search).get("stage"); if (["idea", "digitize", "startup", "enterprise"].includes(st)) { state.stage = st; return true; } return false; }
 document.addEventListener("click", e => {
   const a = e.target.closest("[data-stage]"); if (!a) return;
   state.stage = a.dataset.stage; renderStage();
@@ -1662,6 +1678,11 @@ $("#person").innerHTML = `
   ${L.linkedin ? `<a class="li" href="${L.linkedin}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z"/></svg>LinkedIn</a>` : ""}</div>
   ${L.bio ? `<div class="bio"><p>${L.bio}</p><p class="bio-promise">${L.promise}</p></div>` : ""}`;
 
+$("#team").innerHTML = (CONFIG.team || []).filter(p => p.name && p.photo && p.bio).map(p => `<div class="person" style="margin-top:18px">
+  <div class="photo"><img src="${p.photo}" alt="${p.name}" width="160" height="160" loading="lazy"></div>
+  <div><h3>${p.name}</h3><p class="role">${p.role}</p>${p.linkedin ? `<a class="li" href="${p.linkedin}" target="_blank" rel="noopener">LinkedIn</a>` : ""}</div>
+  <div class="bio"><p>${p.bio}</p></div></div>`).join("");
+
 /* ---------- booking ---------- */
 const stageNames = { idea: "I have an idea", digitize: "Digitizing my business", startup: "Startup needing an MVP", enterprise: "AI, SaaS or company software" };
 $("#calStage").innerHTML = Object.entries(stageNames).map(([v, l]) => `<label class="opt"><input type="radio" name="calstage" value="${v}"><span>${l}</span></label>`).join("");
@@ -1715,7 +1736,7 @@ function mountCalendly() {
   const s = document.createElement("script"); s.src = "https://assets.calendly.com/assets/external/widget.js"; s.async = true;
   s.onerror = calFallback; document.head.appendChild(s);
 }
-if (stageFromHash()) renderStage(); else mountCalendly();
+if (stageFromHash() || stageFromQuery()) renderStage(); else mountCalendly();
 
 addEventListener("message", e => {
   if (e.origin !== "https://calendly.com" || !e.data || e.data.event !== "calendly.event_scheduled") return;
