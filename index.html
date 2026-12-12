@@ -274,6 +274,17 @@ section{position:relative}
 .record li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:2px;background:var(--teal-b)}
 .record .live{font-weight:600;text-decoration:none;border-bottom:1.5px solid currentColor}
 .more-work{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:110px;padding-top:44px;border-top:1px solid var(--night-line)}
+.work-kinds{margin-top:64px;padding-top:36px;border-top:1px solid var(--night-line)}
+.work-kinds h3{font:600 clamp(24px,2.4vw,30px)/1.2 var(--display);color:#fff;margin:0 0 6px}
+.work-kinds > p{margin:0 0 24px;color:var(--night-ink-2);font-size:17px}
+.work-kinds ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.work-kinds a{display:block;height:100%;padding:18px 20px;border:1px solid var(--night-line);border-radius:12px;text-decoration:none;transition:border-color .2s,background .2s}
+.work-kinds a:hover{border-color:var(--teal-b);background:rgba(20,184,166,.06)}
+.work-kinds b{display:block;font:600 19px/1.3 var(--display);color:#fff}
+.work-kinds span{display:block;margin-top:6px;font-size:15px;line-height:1.45;color:var(--night-ink-2)}
+.work-kinds + .work-all{margin-top:40px}
+@media (max-width:900px){.work-kinds ul{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.work-kinds ul{grid-template-columns:1fr}}
 .work-all{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:64px;padding-top:36px;border-top:1px solid var(--night-line)}
 .work-all p{margin:0;font:500 20px/1.45 var(--display);color:var(--night-ink)}
 @media (max-width:760px){.work-all{flex-direction:column;align-items:flex-start}}
@@ -959,6 +970,18 @@ footer .foot-meta{display:flex;flex-direction:column;gap:14px}
         <p>A browser-based coding classroom: live shared editing, project chat, and JavaScript, Python and Java that run without any setup.</p>
         <a class="live" href="https://code.sanjeevdev.in" target="_blank" rel="noopener">Open CodeCollab</a>
       </article>
+    </div>
+    <div class="work-kinds">
+      <h3>What we build, and where to see it</h3>
+      <p>Six kinds of product, each one already live.</p>
+      <ul>
+        <li><a href="/work/?type=ai"><b>AI products</b><span>See it in Conch AI, Nuvela AI and Ilumiera AI</span></a></li>
+        <li><a href="/work/?type=saas"><b>Web apps and SaaS</b><span>See it in Marketplace, CodeCollab and M5DEX</span></a></li>
+        <li><a href="/work/?type=mobile"><b>Mobile apps</b><span>See it in Patanjali Order Me, Aqua Plus and MyBoutiques</span></a></li>
+        <li><a href="/work/#puja-sahitya"><b>Online stores</b><span>See it in Puja Sahitya and Patanjali Order Me</span></a></li>
+        <li><a href="/work/?type=business"><b>Booking and business systems</b><span>See it in Dusk Angle, Queue360 and Masterkey Rent a Car</span></a></li>
+        <li><a href="/work/#edumatica"><b>School and college software</b><span>See it in Edumatica</span></a></li>
+      </ul>
     </div>
     <div class="work-all">
       <p>Mobile apps, web platforms and business systems: see everything the Pilotory team has built.</p>

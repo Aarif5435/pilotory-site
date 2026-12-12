@@ -61,6 +61,22 @@
     }
   }
 
+  /* client wall: names only, filtered by industry and market (buttons, so the project filters above are untouched) */
+  const wall = document.querySelector(".wall");
+  if (wall) {
+    let ind = "", mk = "";
+    const empty = document.querySelector(".wall-empty");
+    const apply = () => {
+      let n = 0;
+      wall.querySelectorAll("li").forEach(li => { const ok = (!ind || li.dataset.ind === ind) && (!mk || li.dataset.mk === mk); li.hidden = !ok; if (ok) n++; });
+      document.querySelectorAll(".wall-filters .chip[data-ind]").forEach(c => c.setAttribute("aria-pressed", String(c.dataset.ind === ind)));
+      document.querySelectorAll(".wall-filters .chip[data-mk]").forEach(c => c.setAttribute("aria-pressed", String(c.dataset.mk === mk)));
+      if (empty) empty.hidden = n > 0;
+    };
+    document.querySelectorAll(".wall-filters .chip").forEach(c => c.addEventListener("click", () => { if (c.dataset.ind !== undefined) ind = c.dataset.ind; else mk = c.dataset.mk; apply(); }));
+    const reset = document.querySelector(".wall-reset"); if (reset) reset.addEventListener("click", () => { ind = ""; mk = ""; apply(); });
+  }
+
   /* sticky mobile booking bar, as on the home page */
   const mbar = document.getElementById("mbar"), cta = document.querySelector(".w-cta");
   if (mbar) {
