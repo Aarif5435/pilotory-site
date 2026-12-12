@@ -76,6 +76,36 @@ P = [
        kind="Car rental website", domain="mkrentacar.com", url="https://mkrentacar.com",
        blurb="A Dubai car rental website: daily, weekly and monthly rentals by car category, with delivery and booking requests."),
 ]
+
+# "What we build": each kind of product points at the projects that prove it (card anchors on /work)
+KINDS = [
+  ("AI products", "AI that answers from real data and real documents, with paid plans and thousands of users.", "ai", ["conch-ai", "nuvela-ai", "ilumiera-ai"]),
+  ("Web apps and SaaS", "Platforms people log into every day, with accounts, dashboards and subscriptions.", "saas", ["marketplace", "codecollab", "m5dex"]),
+  ("Mobile apps", "Android and iOS apps, live on Google Play and the App Store.", "mobile", ["patanjali-order-me", "aqua-plus", "myboutiques"]),
+  ("Online stores", "Catalogue, cart, online and cash-on-delivery payments, and an admin your staff can run.", "", ["puja-sahitya", "patanjali-order-me"]),
+  ("Booking and business systems", "Bookings, queues, payments, invoices and staff roles, run from one admin panel.", "business", ["dusk-angle", "queue360", "mk-rent-a-car"]),
+  ("School and college software", "Admissions, student records, attendance and fees in one system.", "", ["edumatica"]),
+]
+
+# Client wall: names only, no links. From the team's portfolio; Consta brands shown as one group.
+# Left off until confirmed: Damstra Technology, Funded Army.
+INDUSTRIES = ["Shopping and retail", "Finance and trading", "Software and technology", "Education and training", "Health and wellness",
+              "Travel and mobility", "Real estate", "Food and drink", "Sports and media", "Business groups and services"]
+CLIENTS = [  # (name, industry index, market: ae | in | us | global | "")
+  ("Patanjali Ayurved", 0, "in"), ("Puja Sahitya", 0, "in"), ("MyBoutiques", 0, "in"), ("E-Dukan", 0, ""), ("Richmond Trading", 0, ""),
+  ("M5DEX", 1, "global"), ("SatoshiFX", 1, ""),
+  ("Queue360", 2, "in"), ("IOTW", 2, ""),
+  ("Edumatica", 3, "in"), ("Conch AI", 3, "global"), ("Ilumiera AI", 3, "global"), ("WeLearn Training", 3, "ae"),
+  ("Uturn9", 4, "ae"), ("SWAFE Wellness", 4, "ae"), ("No Gym Be Slim", 4, "ae"), ("Zcure Herbs", 4, ""),
+  ("Masterkey Rent a Car", 5, "ae"), ("COOP Cab", 5, ""),
+  ("MBC Realty", 6, "ae"), ("Masterkey Properties", 6, ""),
+  ("Aqua Plus", 7, "ae"),
+  ("Nuvela AI", 8, "us"),
+  ("Consta Group", 9, "ae"), ("Align Manpower", 9, "ae"), ("Bramaas Holding Group", 9, "ae"), ("WEIF World", 9, ""), ("Dusk Angle", 9, "in"),
+]
+CLIENT_NOTE = {"Consta Group": "19 group brands: travel, finance, food, media and more"}
+PLACE = {"ae": "UAE", "in": "India", "us": "USA", "global": "Global", "": ""}
+
 for p in P:  # screenshots for team work are added as img/w-<slug>.webp when available
     shot = f"/img/w-{p['slug']}.webp"
     if not p.get("img") and os.path.exists(os.path.join(SITE, shot.lstrip("/"))):
@@ -232,18 +262,15 @@ PERSON = """<div class="person">
       </div>
       <!-- TEAM: Sachin's card goes here once Aarif sends his photo (img/sachin.webp), 2-line bio and LinkedIn. Not published with placeholders. -->"""
 
-def how_and_cta(book, heading="Want something like this?", sub="A free 30-minute call with the person who would lead your work. No pitch, and you leave with a one-page plan."):
+def how_and_cta(book, heading="Want something like this?", sub="A free 30-minute call with the person who would lead your work. No pitch, and you leave with a one-page plan.", promises=True):
     return f"""<section class="w-how blueprint">
-  <div class="wrap crew">
+  <div class="wrap crew{'' if promises else ' crew-solo'}">
     <div>
       <h2>Who you'll talk to</h2>
       <p class="intro">When you talk to Pilotory, you talk to the people who do the work.</p>
       {PERSON}
     </div>
-    <div>
-      <h2>How every project runs</h2>
-      {PROMISES}
-    </div>
+    {(chr(10).join(['<div>', '      <h2>How every project runs</h2>', '      ' + PROMISES, '    </div>'])) if promises else ''}
   </div>
 </section>
 <div class="w-cta-wrap blueprint"><div class="wrap">
@@ -252,6 +279,52 @@ def how_and_cta(book, heading="Want something like this?", sub="A free 30-minute
     <a class="btn btn-primary" href="{book}">Talk to Pilotory</a>
   </div>
 </div></div>"""
+
+NAMES = {p["slug"]: p["name"] for p in P}
+
+def kinds_section():
+    rows = []
+    for title, text, t, slugs in KINDS:
+        proof = ", ".join(f'<a href="#{sl}">{e(NAMES[sl])}</a>' for sl in slugs)
+        more = f'<a class="kind-all" href="/work/?type={t}">Show only these</a>' if t else ""
+        rows.append(f'<li class="kind"><h3>{e(title)}</h3><p>{e(text)}</p><p class="kind-proof">See it in {proof}</p>{more}</li>')
+    return f"""<section class="w-kinds" aria-labelledby="kinds-h">
+  <div class="wrap">
+    <div class="w-group-head"><h2 id="kinds-h">What we build, and where to see it</h2><p>Six kinds of product, each one already live. Every name below opens the project on this page.</p></div>
+    <ul class="kinds">{''.join(rows)}</ul>
+  </div>
+</section>"""
+
+STEPS = [
+  ("A fixed quote in writing", "Before any work starts you get a one-page brief with the scope, the risks and the price. Paid by milestone, never all upfront."),
+  ("A working demo every week", "You click through real progress every week, explained in plain English. Nothing is hidden until a big reveal."),
+  ("You own the code from day one", "It lives in your GitHub, not ours, and the IP is assigned to you in the contract. NDA before the first call if you ask."),
+  ("Walk away at week 3", "If it isn't working for you, stop with no penalty and keep everything built so far."),
+  ("We stay after launch", "Hosting, monitoring and fixes, then improvements based on how real people use it."),
+]
+
+def steps_section():
+    cards = "".join(f'<li class="step" style="--i:{i}"><span class="step-n" aria-hidden="true">{i + 1}</span><div><h3>{e(t)}</h3><p>{e(d)}</p></div></li>' for i, (t, d) in enumerate(STEPS))
+    return f"""<section class="w-steps blueprint" aria-labelledby="steps-h">
+  <div class="wrap">
+    <div class="w-group-head"><h2 id="steps-h">How every project runs</h2><p>The same five promises on every project, whatever its size.</p></div>
+    <ol class="steps">{cards}</ol>
+  </div>
+</section>"""
+
+def wall_section():
+    used = sorted({c[1] for c in CLIENTS})
+    ichips = '<button class="chip" type="button" data-ind="" aria-pressed="true">All industries</button>' + "".join(f'<button class="chip" type="button" data-ind="{i}" aria-pressed="false">{e(INDUSTRIES[i])}</button>' for i in used)
+    mchips = "".join(f'<button class="chip" type="button" data-mk="{m}" aria-pressed="{str(m == "").lower()}">{l}</button>' for m, l in [("", "All markets"), ("ae", "UAE"), ("in", "India")])
+    tiles = "".join(f'<li data-ind="{i}" data-mk="{m}"><b>{e(n)}</b><span>{e(INDUSTRIES[i])}{(" · " + PLACE[m]) if m else ""}</span>{f"<small>{e(CLIENT_NOTE[n])}</small>" if n in CLIENT_NOTE else ""}</li>' for n, i, m in CLIENTS)
+    return f"""<section class="w-wall" aria-labelledby="wall-h">
+  <div class="wrap">
+    <div class="w-group-head"><h2 id="wall-h">Companies our team has worked with</h2><p>Businesses in India, the UAE and beyond. Some are earlier projects delivered together with our partner studio, Maisha Infotech. Want to speak to one of them? Ask on your call.</p></div>
+    <div class="wall-filters" role="group" aria-label="Filter the companies">{ichips}<span class="sep" aria-hidden="true"></span>{mchips}</div>
+    <ul class="wall" aria-live="polite">{tiles}</ul>
+    <p class="wall-empty" hidden>No companies match both filters. <button type="button" class="wall-reset">Show all</button></p>
+  </div>
+</section>"""
 
 def index_page():
     built = [p for p in P if p["group"] == "built"]
@@ -278,6 +351,7 @@ def index_page():
   </div>
 </section>
 
+<div class="w-projects">
 <nav class="filters" aria-label="Filter the work">
   <div class="wrap">
     <span class="lbl">Show</span>{chips(TYPES, "type")}<span class="sep" aria-hidden="true"></span>{chips(MARKETS, "market")}
@@ -293,7 +367,7 @@ def index_page():
     </div>
   </section>
   <section class="w-group" aria-labelledby="g2">
-    <div class="w-group-head"><h2 id="g2">More work by the Pilotory team</h2><p>Apps, platforms and websites our team has designed and built for businesses in India, the UAE and beyond.</p></div>
+    <div class="w-group-head"><h2 id="g2">More work by the Pilotory team</h2><p>Apps, platforms and websites our team has designed and built for businesses in India, the UAE and beyond. Some earlier projects were delivered together with our partner studio, Maisha Infotech.</p></div>
     <div class="cards">
 {chr(10).join(card(p) for p in team)}
     </div>
@@ -301,8 +375,10 @@ def index_page():
   <p class="empty">Nothing matches both filters yet. <a href="/work/">Show all work</a>, or <a href="/#book">tell us what you're building</a>.</p>
   <p class="w-note">Products and figures are shown as they are today. Store links go to the public App Store and Google Play listings.</p>
 </div>
+</div>
+""" + kinds_section() + "\n" + wall_section() + "\n" + steps_section() + """
 </main>
-""" + how_and_cta(book_url(), "Want something like this built for you?") + "\n" + bottom(book_url())
+""" + how_and_cta(book_url(), "Want something like this built for you?", promises=False) + "\n" + bottom(book_url())
     return out
 
 def case_page(p):
