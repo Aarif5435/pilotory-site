@@ -16,8 +16,9 @@ Key facts, all taken from the website:
 ## Services
 
 - [Services](https://pilotorystudio.com/services/): Web and mobile apps, SaaS, AI agents, automation, MVPs and rescue for AI-built apps, delivered by one accountable team for businesses worldwide.
-- [AI agents and automation](https://pilotorystudio.com/services/ai-agents-automation): AI agents and automation built on your own data and systems, with a clear hand-over to a person and cost and accuracy monitored after launch.
-- [Rescue for AI-built apps](https://pilotorystudio.com/services/ai-app-rescue): Built it with Lovable, Bolt or Cursor? We review it, keep what works and rebuild what will not survive real users: sign-in, payments, data and security.
+- [AI agents and automation](https://pilotorystudio.com/services/ai-agents-automation): AI agent development and automation on your own data and systems, with a clear hand-over to a person and cost and accuracy monitored after launch.
+- [Rescue for AI-built apps](https://pilotorystudio.com/services/ai-app-rescue): Built it with Lovable, Bolt, Cursor, Replit or v0? We review it, keep what works and fix what will not survive real users: sign-in, payments and data.
+- [AI chatbots](https://pilotorystudio.com/services/ai-chatbot-development): AI chatbots for support, sales and internal knowledge, built on your own documents, with answers that cite their source and a clear hand-over to a person.
 - [MVPs](https://pilotorystudio.com/services/mvp-development): An MVP in real users' hands, scoped to the one journey that proves demand and built to be taken further. You own the code.
 - [SaaS products](https://pilotorystudio.com/services/saas-development): SaaS products from first version to paying customers: subscriptions, user roles, billing and the dashboards behind them. You own the code.
 - [Web and mobile apps](https://pilotorystudio.com/services/web-mobile-apps): Customer apps, portals and internal tools for iOS, Android and the web, designed, built and maintained by one team. You own the code.
@@ -27,6 +28,39 @@ Key facts, all taken from the website:
 - [CTO Partner](https://pilotorystudio.com/cto-partner): A dedicated team of developers, design and testing that owns your technology end to end. First month on us, then monthly. Cancel with 30 days' notice.
 - [Engagement models](https://pilotorystudio.com/engagement-models): Three ways to work with Pilotory: a dedicated team on CTO Partner, a fixed project, or a rescue for an AI-built app. Pricing is shared on the call.
 - [How we work](https://pilotorystudio.com/how-we-work): A written scope, a working demo every week, a person reviewing every release, and code in your own repository from day one.
+- [Hire developers](https://pilotorystudio.com/hire-developers): Hire software and app developers as a dedicated team: developers, design and testing, led by one delivery lead. First month on us. You own the code.
+- [Dedicated development team](https://pilotorystudio.com/dedicated-development-team): A dedicated development team that plans, builds and runs your product: developers, design and testing with one delivery lead. First month on us.
+- [CTO as a service](https://pilotorystudio.com/cto-as-a-service): CTO as a service from Pilotory: technology leadership and a dedicated team — developers, design and testing — in one monthly engagement. First month on us.
+
+## Guides
+
+- [Freelancer vs agency](https://pilotorystudio.com/freelancer-vs-agency): Freelancer, agency, in-house or a dedicated team? Compare who manages the work, who owns the code and what happens after launch, side by side.
+- [MVP cost](https://pilotorystudio.com/mvp-cost): What an MVP costs depends on scope, platforms, integrations and who builds it. The seven cost drivers, what not to cut, and how to get a fixed quote.
+- [Technical co-founder alternative](https://pilotorystudio.com/technical-co-founder-alternative): You do not need a technical co-founder to build a software product. Compare five alternatives, and see how a dedicated team covers the same jobs.
+- [Startups](https://pilotorystudio.com/software-development-for-startups): Software development for startups: a first version in real users' hands, then a dedicated team that keeps shipping. You own the code.
+- [Small business](https://pilotorystudio.com/software-development-for-small-business): Custom software for small and growing businesses: booking, ordering, payments, staff tools and automation, built and run by one team. You own the code.
+
+## Insights
+
+- [Insights](https://pilotorystudio.com/insights/): Plain-English answers for founders: MVP cost, freelancer vs agency, fixing AI-built apps, AI agents, CTO as a service and code ownership.
+- [AI agent cost](https://pilotorystudio.com/insights/ai-agent-development-cost): AI agent cost has two parts: the build and the monthly running cost. What drives each, how to cap model spend, and what to ask before you get a quote.
+- [AI agent vs chatbot](https://pilotorystudio.com/insights/ai-agent-vs-chatbot): A chatbot answers, an automation follows fixed steps, and an AI agent decides and acts within rules. Plain definitions, a comparison table and how to pick.
+- [AI-built app security check](https://pilotorystudio.com/insights/ai-built-app-security-checklist): Ten checks for apps built with Lovable, Bolt, Cursor, Replit or v0, each with a one-minute test: data access, secret keys, payments, backups and more.
+- [Fix a Lovable app](https://pilotorystudio.com/insights/fix-lovable-app): The six problems that break Lovable apps with real users, a one-minute test for each, what you can fix yourself, and when to bring in a developer.
+- [Fractional CTO vs CTO as a service](https://pilotorystudio.com/insights/fractional-cto-vs-cto-as-a-service): What a fractional CTO, CTO as a service and a full-time CTO each do, what they leave to you, and how to tell which one your company needs right now.
+- [How long an MVP takes](https://pilotorystudio.com/insights/how-long-does-it-take-to-build-an-mvp): Most first versions Pilotory builds reach real users in 4 to 5 weeks. What fits in that time, what stretches it, and an example week-by-week plan.
+- [How to choose a software company](https://pilotorystudio.com/insights/how-to-choose-a-software-development-company): Twelve questions to ask any software development company, app developer or agency before you sign, the answers to look for, and the red flags.
+- [Lovable vs Bolt vs Cursor](https://pilotorystudio.com/insights/lovable-vs-bolt-vs-cursor-vs-replit-vs-v0): Lovable, Bolt, Cursor, Replit and v0 compared for founders: what each is for, where each stops, and when you need a developer or a team.
+- [Vibe coding rescue](https://pilotorystudio.com/insights/vibe-coding-rescue): Vibe coding rescue makes an app built with Bolt, Cursor, Replit, v0 or Lovable safe for real users. What it covers, the warning signs and how it works.
+- [Who owns the code](https://pilotorystudio.com/insights/who-owns-the-code): Paying for software does not make you its owner. The three layers of ownership (contract, repository, accounts) and a checklist to secure each one.
+
+## Locations
+
+Pilotory is remote-first. It has no office in these countries; these pages describe how it works with clients there.
+
+- [Dubai and the UAE](https://pilotorystudio.com/locations/dubai-uae): Pilotory builds and runs apps, SaaS and AI agents for businesses in Dubai and the UAE. Remote-first, a weekly call in Gulf time, and you own the code.
+- [India](https://pilotorystudio.com/locations/india): Web and mobile apps, SaaS products and AI agents for startups and businesses in India. A dedicated team, a demo every week, and you own the code.
+- [United States](https://pilotorystudio.com/locations/usa): A remote-first software and AI team for US startups and businesses: MVPs, SaaS, AI agents and rescue for AI-built apps. Weekly demos. You own the code.
 
 ## Work
 
