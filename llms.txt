@@ -1,0 +1,51 @@
+# Pilotory
+
+> Pilotory is a software and AI technology company. Its dedicated teams (developers, design and testing) plan, build and run web and mobile apps, SaaS products, MVPs, AI agents and automation, and repair apps built with AI app builders such as Lovable, Bolt and Cursor. Pilotory is remote-first and works with businesses worldwide.
+
+Key facts, all taken from the website:
+
+- Website: https://pilotorystudio.com/
+- Tagline: You run the business. We run the technology.
+- Engagement models: CTO Partner (a dedicated team on a monthly engagement; the first month is on Pilotory, then month to month, cancel with 30 days' notice), Fixed project (one defined scope, quoted in writing after a scoping call, paid by milestone) and App rescue (a read-only review, a written report ranked by risk, then a fix).
+- Pricing: no prices are published. Pricing and terms are shared on a 30-minute call.
+- Ownership: the client owns the code, accounts and intellectual property from the first day. An NDA is signed on request.
+- Working method: scope in writing before work starts, a working demo every week, AI-assisted testing plus a person signing off every release.
+- Products built by Pilotory: Conch AI (2M+ academics, figure from Conch's public homepage), Nuvela AI (~16,000 users, figure supplied by the client), Ilumiera AI (1,000+ active students, figure supplied by the client), Dusk Angle (live bookings and payments), Marketplace and CodeCollab.
+- Contact: admin@pilotorystudio.com. Book a 30-minute call: https://calendly.com/pilotory/clarity. WhatsApp: +91 734 001 4935.
+
+## Services
+
+- [Services](https://pilotorystudio.com/services/): Web and mobile apps, SaaS, AI agents, automation, MVPs and rescue for AI-built apps, delivered by one accountable team for businesses worldwide.
+- [AI agents and automation](https://pilotorystudio.com/services/ai-agents-automation): AI agents and automation built on your own data and systems, with a clear hand-over to a person and cost and accuracy monitored after launch.
+- [Rescue for AI-built apps](https://pilotorystudio.com/services/ai-app-rescue): Built it with Lovable, Bolt or Cursor? We review it, keep what works and rebuild what will not survive real users: sign-in, payments, data and security.
+- [MVPs](https://pilotorystudio.com/services/mvp-development): An MVP in real users' hands, scoped to the one journey that proves demand and built to be taken further. You own the code.
+- [SaaS products](https://pilotorystudio.com/services/saas-development): SaaS products from first version to paying customers: subscriptions, user roles, billing and the dashboards behind them. You own the code.
+- [Web and mobile apps](https://pilotorystudio.com/services/web-mobile-apps): Customer apps, portals and internal tools for iOS, Android and the web, designed, built and maintained by one team. You own the code.
+
+## Engagement models
+
+- [CTO Partner](https://pilotorystudio.com/cto-partner): A dedicated team of developers, design and testing that owns your technology end to end. First month on us, then monthly. Cancel with 30 days' notice.
+- [Engagement models](https://pilotorystudio.com/engagement-models): Three ways to work with Pilotory: a dedicated team on CTO Partner, a fixed project, or a rescue for an AI-built app. Pricing is shared on the call.
+- [How we work](https://pilotorystudio.com/how-we-work): A written scope, a working demo every week, a person reviewing every release, and code in your own repository from day one.
+
+## Work
+
+- [Work](https://pilotorystudio.com/work/): AI products, web apps, mobile apps and business systems built by the Pilotory team, live and in use. Open them and try them.
+- [Conch AI](https://pilotorystudio.com/work/conch-ai): How Pilotory built Conch AI, an AI writing, research and study platform for students and academics. 2M+ academics, per Conch's homepage.
+- [Dusk Angle](https://pilotorystudio.com/work/dusk-angle): How Pilotory built Dusk Angle's website and admin system: online booking, Razorpay payments, invoices and staff roles for a photography studio.
+- [Ilumiera AI](https://pilotorystudio.com/work/ilumiera-ai): How Pilotory built Ilumiera AI, a study platform that turns PDFs, slides and lectures into a day-by-day learning path. 1,000+ active students.
+- [Nuvela AI](https://pilotorystudio.com/work/nuvela-ai): How Pilotory built Nuvela AI, an NFL and NBA research product where statistics are calculated in code before the AI explains them.
+
+## Company and contact
+
+- [Company](https://pilotorystudio.com/company): Pilotory designs, builds and runs software through dedicated teams that stay after launch. Remote-first, working with businesses worldwide.
+- [Contact](https://pilotorystudio.com/contact): Book a 30-minute call with Pilotory, email the team, or write a short note about what you need. We reply within one working day.
+- [Home](https://pilotorystudio.com/): Pilotory designs, builds and runs web and mobile apps, SaaS products and AI agents. A dedicated team for businesses worldwide. Your first month is on us.
+- Social profiles: https://www.instagram.com/pilotorystudio, https://x.com/pilotory, https://www.facebook.com/profile.php?id=61596171101889
+
+## Optional
+
+- [Privacy policy](https://pilotorystudio.com/privacy): What the Pilotory website keeps, what it sends, and what happens when you book a call or email us. Analytics only with your consent. No advertising.
+- [Website terms](https://pilotorystudio.com/terms): Terms for using the Pilotory website: what the site is, how the tools should be read, and where the real agreement lives.
+- [Full text of the site](https://pilotorystudio.com/llms-full.txt): every page above as plain Markdown in one file
+- [Sitemap](https://pilotorystudio.com/sitemap.xml)
