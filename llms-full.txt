@@ -1,0 +1,3312 @@
+# Pilotory: full site text
+
+> Every public page of https://pilotorystudio.com as plain Markdown, generated from the pages themselves. Sections that repeat on several pages (commitments, delivery process, engagement models, project cards) are printed once, where they first appear. Short index: https://pilotorystudio.com/llms.txt
+
+---
+
+# Pilotory: Software and AI Technology Company
+
+URL: https://pilotorystudio.com/
+
+Pilotory designs, builds and runs web and mobile apps, SaaS products and AI agents. A dedicated team for businesses worldwide. Your first month is on us.
+
+Software and AI technology company
+
+## You run the business. We run the technology.
+
+Pilotory designs, builds and runs web and mobile apps, SaaS products and AI agents for businesses worldwide. One accountable partner, from the first brief to daily operations.
+
+A 30-minute call. Pricing and terms are shared on the call. [Or chat on WhatsApp](https://wa.me/917340014935?text=Hi%20Pilotory%2C%20I%27d%20like%20to%20talk%20about%20a%20project.)
+
+2M+ | academics use [Conch AI](https://pilotorystudio.com/work/conch-ai)
+
+~16,000 | users on [Nuvela AI](https://pilotorystudio.com/work/nuvela-ai)
+
+1,000+ | active students on [Ilumiera AI](https://pilotorystudio.com/work/ilumiera-ai)
+
+Live | bookings and payments at [Dusk Angle](https://pilotorystudio.com/work/dusk-angle)
+
+Products Pilotory built. Conch's figure is from its public homepage. The other figures were supplied by our clients.
+
+### Platforms and technologies
+
+- React
+
+- Next.js
+
+- Node.js
+
+- Flutter
+
+- React Native
+
+- Python
+
+- AWS
+
+- Google Cloud
+
+- Supabase
+
+- Stripe
+
+- OpenAI
+
+What we do
+
+### Software, AI and automation, built and run by one team
+
+Every service is available inside CTO Partner or as a fixed project.
+
+[All services](https://pilotorystudio.com/services/)
+
+Build
+
+#### Web and mobile apps
+
+Customer apps, portals and internal tools for iOS, Android and the web.
+
+Build
+
+#### SaaS products
+
+Subscriptions, user roles, billing and the admin behind them.
+
+[Build #### MVPs A first version in front of real users, built to be extended. Explore](https://pilotorystudio.com/services/mvp-development)
+
+AI and automation
+
+#### AI agents
+
+Agents that answer, act and hand over, built on your documents and systems.
+
+AI and automation
+
+#### Workflow automation
+
+The manual steps in support, sales operations and back office, removed.
+
+Rescue
+
+#### AI-built app rescue
+
+Built with Lovable, Bolt or Cursor? We make it safe for real users.
+
+Who we help
+
+### Where are you starting from?
+
+Four common starting points, and what Pilotory takes you to from each.
+
+Launching a new product
+Digitising a business
+Building an MVP
+Adding AI or SaaS
+
+From An idea, some notes, maybe a deck To A product real users can sign in to
+
+- A written brief with scope, risks and plan before any code
+- A clickable design you review before the build
+- A first version built to be extended, in your own repository
+
+[See Ilumiera AI](https://pilotorystudio.com/work/ilumiera-ai)
+
+From Bookings, orders and invoices handled by phone, paper and spreadsheets To One system your staff and customers use
+
+- Booking, ordering or payments online, confirmed on the server
+- An admin panel with staff roles
+- A team that stays to run it after launch
+
+[See Dusk Angle](https://pilotorystudio.com/work/dusk-angle)
+
+From Limited runway and a long feature list To The one journey that proves demand, live
+
+- Scope cut to what proves demand
+- Secure sign-in, verified payments, backups and alerts from the start
+- Code your future team can pick up
+
+[See Nuvela AI](https://pilotorystudio.com/work/nuvela-ai)
+
+From Manual work in support, sales and back office To AI agents and software that work from your own data
+
+- Agents grounded in your documents and systems
+- Clear rules for when a person takes over
+- Cost and accuracy monitored after launch
+
+[See Conch AI](https://pilotorystudio.com/work/conch-ai)
+
+Our work
+
+### Products real people use
+
+Every product here was built by Pilotory and is live. Open it and try it.
+
+[See all our work](https://pilotorystudio.com/work/)
+
+[getconch.ai](https://pilotorystudio.com/work/conch-ai)
+
+AI writing and research platform Web Live
+
+#### Conch AI
+
+Writing, rewriting, research and study tools in one workspace, for students and academics.
+
+- Chat with uploaded PDFs and slides, with answers tied to source pages
+
+- Turns source material into quizzes, flashcards, mind maps and notes
+
+- Outlines to polished drafts, with citation support
+
+2M+ academics Figure from Conch's public homepage.
+
+[Read the project](https://pilotorystudio.com/work/conch-ai)[Open Conch AI](https://getconch.ai)
+
+AI sports research platform Web
+
+#### Nuvela AI
+
+NFL and NBA research for fantasy and player-prop decisions, with answers grounded in real data.
+
+~16,000 users Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/nuvela-ai)[Open Nuvela AI](https://nuvela.ai)
+
+AI learning platform Web
+
+#### Ilumiera AI
+
+A personal study system with an AI coach that turns PDFs, slides and lectures into a day-by-day learning path.
+
+1,000+ active students Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/ilumiera-ai)[Open Ilumiera AI](https://ilumiera.ai)
+
+Booking and business system Web
+
+#### Dusk Angle
+
+A photography studio's website and admin system: online booking, Razorpay payments, invoices and staff roles.
+
+Live bookings and payments Live today. Open it and try it.
+
+[Read the project](https://pilotorystudio.com/work/dusk-angle)[Open Dusk Angle](https://duskangle.com)
+
+SaaS platform Web
+
+#### Marketplace
+
+A builder that lets founders launch their own multi-vendor marketplace, with storefront design, seller onboarding and custom domains.
+
+[Open Marketplace](https://marketplace.sanjeevdev.in)
+
+Education software Web
+
+#### CodeCollab
+
+A browser-based coding classroom: live shared editing, project chat, and JavaScript, Python and Java that run without any setup.
+
+[Open CodeCollab](https://code.sanjeevdev.in)
+
+Engagement models
+
+### Three ways to work with Pilotory
+
+Hand us the whole technology function, one defined project, or an app that needs fixing. Pricing and terms are shared on the call.
+
+[Compare the models](https://pilotorystudio.com/engagement-models)
+
+First month on us
+
+#### CTO Partner
+
+A dedicated team — developers, design and testing — that plans, builds and runs your technology month after month.
+
+- Roadmap, design, build, AI, hosting and fixes
+- A working demo every week
+- Monthly after the first month. Cancel with 30 days' notice
+- You own the code
+
+#### Fixed project
+
+One defined scope, taken from brief to launch. It suits an MVP, a new product or a single system.
+
+- Written scope before work starts
+- Quoted in writing after a scoping call
+- Paid by milestone
+- Can move to CTO Partner after launch
+
+#### App rescue
+
+For apps built with AI tools that work in a demo and break with real users.
+
+- A written review, ranked by risk
+- We keep what works and rebuild sign-in, payments, data and security
+- Nothing is changed during the review
+- Continue as a fixed project or on CTO Partner
+
+Industries
+
+### Sectors we build for
+
+Products and business systems in daily use, across these sectors.
+
+#### Education and training
+
+Learning platforms, study tools and coding classrooms.
+Conch AI, Ilumiera AI, CodeCollab
+
+#### Sports and media
+
+Research and content products sold on paid plans.
+Nuvela AI
+
+#### Shopping and retail
+
+Online stores, marketplaces and ordering apps.
+Marketplace
+
+#### Business services
+
+Booking, payments, invoices and staff roles in one system.
+Dusk Angle
+
+#### Finance and trading
+
+Trading platforms, wallets and dashboards.
+
+#### Health and wellness
+
+Booking and customer apps for clinics and wellness brands.
+
+#### Travel and mobility
+
+Rental, booking and delivery systems.
+
+#### Real estate
+
+Listing websites and lead management.
+
+Delivery process
+
+### How we deliver
+
+Every engagement moves through the same four stages. You see progress every week.
+
+[How we work](https://pilotorystudio.com/how-we-work)
+
+- 1
+
+#### Discover
+
+We learn the business, the user and the one problem the first version must solve, then decide what stays out.
+You receive A written brief with scope, risks and plan
+
+- 2
+
+#### Build
+
+Design and development in short cycles, with a working demo you can click every week.
+You receive A weekly demo, and the code in your own repository
+
+- 3
+
+#### Automate
+
+Payments, emails, admin tools and AI features wired in, tested, and monitored so nothing fails quietly.
+You receive An admin panel, and alerts when something breaks
+
+- 4
+
+#### Grow
+
+Launch, watch how real people use it, and keep improving it. On CTO Partner, this stage does not end.
+You receive Launch analytics, and a plan for what comes next
+
+Why Pilotory
+
+### What you can hold us to
+
+The same commitments on every engagement, written into the agreement.
+
+#### You own the code
+
+It lives in your repository from the first day. Accounts are in your name, and the intellectual property is assigned to you in the contract.
+
+#### Scope in writing
+
+Scope, risks and plan are written down before any work starts.
+
+#### Weekly demos
+
+A working demo you can click through every week, with a short written update in plain English.
+
+#### A person reviews every release
+
+AI-assisted testing runs on every release, and a person signs off before anything ships.
+
+#### NDA on request
+
+Ask for one and we sign it before you share anything.
+
+Where we work
+
+### Clients worldwide, working across time zones
+
+Pilotory is remote-first. We plan around your time zone, not ours.
+
+#### A weekly call
+
+At a time that suits you, with a working demo you can click through.
+
+#### A shared channel
+
+For questions and quick decisions. We reply within one working day.
+
+#### Written updates
+
+A short update in plain English with every demo, so a decision never waits for a meeting.
+
+Questions
+
+### Questions, answered plainly
+
+The ones we hear most on first calls.
+
+[More about CTO Partner](https://pilotorystudio.com/cto-partner#faq)
+
+**What is CTO Partner?**
+
+A monthly engagement that gives your business a dedicated team — developers, design and testing — and makes Pilotory accountable for your technology: deciding what to build, building it, and keeping it running.
+
+**What does it cost?**
+
+Pricing and terms are shared on the call, once we understand what you need. On CTO Partner your first month is on us; after that it runs month to month, and you can cancel with 30 days' notice. Fixed projects are quoted in writing after a scoping call.
+
+**Can I hire Pilotory for one project instead?**
+
+Yes. For a defined scope we give a fixed quote in writing, paid by milestone. It suits an MVP, a rescue or a single system, and you can move to CTO Partner after launch.
+
+**Who owns the code and the idea?**
+
+You do. The code lives in your repository from the first day, accounts are in your name, and the intellectual property is assigned to you in the contract. We sign an NDA on request.
+
+**I am not technical. Will I follow what is happening?**
+
+Yes. Each week you get a working demo you can click through and a short written update in plain English.
+
+**Where do you work, and with whom?**
+
+We are remote-first and work with businesses worldwide. We plan around your time zone: a weekly call at a time that suits you, a shared channel for quick questions, and a written update with every demo.
+
+---
+
+# CTO Partner: A Dedicated Team for Your Technology | Pilotory
+
+URL: https://pilotorystudio.com/cto-partner
+
+A dedicated team of developers, design and testing that owns your technology end to end. First month on us, then monthly. Cancel with 30 days' notice.
+
+Engagement model
+
+## A dedicated team that owns your technology
+
+CTO Partner gives your business a dedicated team — developers, design and testing — that decides what to build with you, builds it, and keeps it running. Your first month is on us.
+
+A 30-minute call. Pricing and terms are shared on the call.
+
+Your team | Developers, design and testing
+
+First month | On us
+
+After that | Monthly
+
+To stop | 30 days' notice
+
+Who it is for
+
+### Three situations CTO Partner is built for
+
+#### No technical co-founder, and nobody to decide what to build
+
+Your delivery lead decides with you. The roadmap, the stack and the order of work are written down before any code.
+
+#### An AI-built app that works in a demo and breaks with real users
+
+The team reviews it, keeps what works, and rebuilds sign-in, payments, data and security so it holds up.
+
+#### A product that needs steady shipping, without building a department
+
+You get the team without the hiring: leadership, design, engineering and testing in one monthly engagement.
+
+Your team
+
+### A dedicated team, with one lead accountable for the result
+
+Developers, design and testing, led by a delivery lead you can reach directly.
+
+#### Delivery lead
+
+Sets the roadmap with you, makes the technical decisions and answers for the result. Your single point of contact.
+
+#### Developers
+
+Front end, back end and mobile. They build the product and keep it running.
+
+#### Design
+
+Product and interface design, from first flows to finished screens.
+
+#### Testing
+
+AI-assisted testing on every release, and a person signs off before anything ships.
+
+Scope
+
+### What every month includes
+
+Everything a technology department would do.
+
+The six jobs CTO Partner covers, what Pilotory does for each, and the hire it replaces
+
+The job | What Pilotory does | The hire it replaces
+
+Technology leadership | Decides what to build, in what order and on which stack, and writes it down before any code | A chief technology officer
+
+Product design | Screens and flows designed around your users, reviewed as a clickable design before the build | A product designer
+
+Web and mobile engineering | Built in short cycles with a working demo every week, in your own code repository | Front-end, back-end and mobile engineers
+
+AI and automation | AI agents and features that work from your data, and automations that remove manual steps | An AI engineer
+
+Quality and launch | AI-assisted testing on every release. Hosting, backups and alerts set up and checked | QA and DevOps engineers
+
+Run and improve | Monitoring, fixes, and steady improvement based on how people use the product | A support team
+
+#### Week 1
+
+Priorities agreed and written down.
+
+#### Every week
+
+A working demo and a short written update.
+
+#### Every release
+
+Tested, reviewed by a person, then deployed.
+
+#### End of month
+
+A review of what shipped, and next month's plan.
+
+Communication: a shared channel for daily questions and a weekly call at a time that suits you. We reply within one working day.
+
+Every service runs inside CTO Partner: [web and mobile apps](https://pilotorystudio.com/services/web-mobile-apps), [SaaS products](https://pilotorystudio.com/services/saas-development), [MVPs](https://pilotorystudio.com/services/mvp-development), [AI agents and automation](https://pilotorystudio.com/services/ai-agents-automation) and [rescue for AI-built apps](https://pilotorystudio.com/services/ai-app-rescue). See what our teams have shipped in [our work](https://pilotorystudio.com/work/).
+
+Terms
+
+### How the engagement runs
+
+Pricing and terms are shared on the call.
+
+[Compare the engagement models](https://pilotorystudio.com/engagement-models)
+
+#### First month on us
+
+Your first month of CTO Partner is on us.
+
+#### Then monthly
+
+After that the engagement runs month to month.
+
+#### 30 days' notice
+
+Cancel with 30 days' notice. You keep everything that has been built.
+
+#### You own the code
+
+It lives in your repository and the accounts are in your name.
+
+Comparison
+
+### The alternative is a department
+
+How CTO Partner compares with hiring in-house, working with freelancers, or a fixed-scope agency project.
+
+Scroll sideways to compare four routes
+
+CTO Partner compared with an in-house team, freelancers and a project agency
+
+Question | CTO Partner | In-house team | Freelancers | Project agency
+
+Who manages the work | A Pilotory delivery lead. You set priorities. | You, or a CTO you hire first | You | The agency, until launch
+
+What is covered | Leadership, design, engineering and testing in one team | Whatever each hire covers | Usually one skill per person | The agreed project scope
+
+Getting started | A call, then a written scope and kickoff | Recruit each role first | Quick for one person | After scoping and contract
+
+Commitment | Monthly. Cancel with 30 days' notice | Employment contracts | Per task or per hour | Fixed scope
+
+Who owns the code | You, in your repository from day one | You | Agree it in writing | Check the contract
+
+If someone leaves | The team covers it. Knowledge stays with the team. | You rehire and retrain | The work can stop | The agency's problem, during the project
+
+After launch | The same team runs and improves it | The team stays | A new engagement each time | Often ends, or moves to a support contract
+
+A general comparison of how each route usually works, not a claim about any one company.
+
+Month one
+
+### Your first 30 days
+
+Month one, step by step.
+
+- Day 0
+
+#### The call
+
+Thirty minutes on video. We agree what matters most and whether CTO Partner or a fixed project fits.
+
+- Day 1
+
+#### Kickoff
+
+Scope in writing. NDA signed if you asked for one. You meet your team and your delivery lead.
+
+- Days 2 to 3
+
+#### Access and ownership
+
+The repository and the accounts are set up in your name. We get access. You keep ownership.
+
+- First week
+
+#### Priorities, written down
+
+What we build this month, in what order, and what we leave out for now.
+
+- Every week
+
+#### A working demo
+
+Something you can click through, with a short written update in plain English. Each release is tested and reviewed by a person before it ships.
+
+- Day 30
+
+#### Month review
+
+What shipped, what is next, and the plan for month two. From here the engagement runs month to month.
+
+This is what a typical first month looks like. Dates move with your scope, and we agree them in writing in week one.
+
+Fit
+
+### Is CTO Partner the right model?
+
+If you have one defined build, a fixed project will serve you better than a monthly engagement.
+
+#### CTO Partner fits when
+
+- Software is part of how you operate or sell
+
+- You have ongoing work, not one feature
+
+- You want one partner accountable for all of it
+
+#### It is the wrong model when
+
+- You need one small website
+
+- You have one defined build with a clear end. Ask for a [fixed project](https://pilotorystudio.com/engagement-models#fixed) instead
+
+- You already have an in-house team and only need extra hands for a sprint
+
+Why Pilotory
+
+### What you can hold us to
+
+The same commitments on every engagement, written into the agreement.
+
+#### You own the code
+
+It lives in your repository from the first day. Accounts are in your name, and the intellectual property is assigned to you in the contract.
+
+#### Scope in writing
+
+Scope, risks and plan are written down before any work starts.
+
+#### Weekly demos
+
+A working demo you can click through every week, with a short written update in plain English.
+
+#### A person reviews every release
+
+AI-assisted testing runs on every release, and a person signs off before anything ships.
+
+#### NDA on request
+
+Ask for one and we sign it before you share anything.
+
+Questions
+
+### Questions, answered plainly
+
+What people ask before they start.
+
+[Engagement models](https://pilotorystudio.com/engagement-models)
+
+**What is CTO Partner?**
+
+A monthly engagement that gives your business a dedicated team — developers, design and testing — and makes Pilotory accountable for your technology: deciding what to build, building it, and keeping it running.
+
+**What does it cost?**
+
+Pricing and terms are shared on the call, once we understand what you need. On CTO Partner your first month is on us; after that it runs month to month, and you can cancel with 30 days' notice. Fixed projects are quoted in writing after a scoping call.
+
+**How does the first month work?**
+
+Your first month of CTO Partner is on us. In that month we agree the scope in writing, set up the repository and accounts in your name, and show a working demo every week. After that the engagement runs month to month, and you can cancel with 30 days' notice.
+
+**What does dedicated mean?**
+
+Your product has its own team — developers, design and testing — led by a delivery lead who is your single point of contact. The same people stay with your product, so knowledge is not lost between releases.
+
+**What is AI-assisted QA?**
+
+Automated checks and AI-driven test runs on every release. A person reviews the result and signs off before anything ships.
+
+**Who will work on my product?**
+
+A dedicated team — developers, design and testing — with a delivery lead you can reach directly.
+
+**Who owns the code and the idea?**
+
+You do. The code lives in your repository from the first day, accounts are in your name, and the intellectual property is assigned to you in the contract. We sign an NDA on request.
+
+**How do we communicate?**
+
+A shared channel for day-to-day questions, a weekly call at a time that suits you, and a short written update with every weekly demo. We reply within one working day.
+
+**What if I need more capacity?**
+
+Tell us. We scope the extra work with you and agree any change to the team in writing before it starts.
+
+**What will I pay for besides the plan?**
+
+Third-party services such as hosting, AI usage, paid APIs and app-store fees. They are billed at cost in your own accounts, so you see every charge.
+
+**What happens after launch?**
+
+On CTO Partner we stay responsible: monitoring, fixes, improvements and the roadmap. After a fixed project you keep everything, and you can move to CTO Partner when you need more.
+
+**Can I stop?**
+
+Yes. CTO Partner runs month to month and you can cancel with 30 days' notice. You own the code, and you keep everything that has been built.
+
+**Where do you work, and with whom?**
+
+We are remote-first and work with businesses worldwide. We plan around your time zone: a weekly call at a time that suits you, a shared channel for quick questions, and a written update with every demo.
+
+---
+
+# Engagement Models: Three Ways to Work With Pilotory
+
+URL: https://pilotorystudio.com/engagement-models
+
+Three ways to work with Pilotory: a dedicated team on CTO Partner, a fixed project, or a rescue for an AI-built app. Pricing is shared on the call.
+
+Engagement models
+
+## Three ways to work with Pilotory
+
+Hand us the whole technology function, one defined project, or an app that needs fixing. Pricing and terms are shared on the call.
+
+A 30-minute call. Pricing and terms are shared on the call.
+
+CTO Partner | A dedicated team, month to month
+
+Fixed project | One scope, quoted in writing
+
+App rescue | A review, then a fix
+
+Every model | You own the code
+
+The models
+
+### Choose by the shape of the work
+
+Start with any of them. A fixed project or a rescue can move to CTO Partner after launch.
+
+First month on us
+
+#### CTO Partner
+
+A dedicated team — developers, design and testing — that plans, builds and runs your technology month after month.
+
+- Roadmap, design, build, AI, hosting and fixes
+- A working demo every week
+- Monthly after the first month. Cancel with 30 days' notice
+- You own the code
+
+#### Fixed project
+
+One defined scope, taken from brief to launch. It suits an MVP, a new product or a single system.
+
+- Written scope before work starts
+- Quoted in writing after a scoping call
+- Paid by milestone
+- Can move to CTO Partner after launch
+
+#### App rescue
+
+For apps built with AI tools that work in a demo and break with real users.
+
+- A written review, ranked by risk
+- We keep what works and rebuild sign-in, payments, data and security
+- Nothing is changed during the review
+- Continue as a fixed project or on CTO Partner
+
+CTO Partner
+
+### What CTO Partner covers
+
+Your first month is on us. After that it runs month to month, and you can cancel with 30 days' notice.
+
+#### Included in CTO Partner
+
+- Roadmap and architecture
+
+- Product design
+
+- Web and mobile engineering
+
+- AI agents and automation
+
+- Hosting setup, security basics, backups and monitoring
+
+- Bug fixes and maintenance
+
+- A monthly review of what shipped and what is next
+
+#### Billed at cost, in your own accounts
+
+Third-party services are paid by you directly, so you see every charge.
+
+- Hosting and cloud services
+
+- AI model usage
+
+- Paid APIs and third-party tools
+
+- App-store developer fees
+
+Fixed project
+
+### How a fixed project runs
+
+One defined scope with a clear end.
+
+- 1
+
+#### Scoping call
+
+We agree what the project must do, what it will not do, and the main risks.
+
+- 2
+
+#### A written scope and quote
+
+You get the scope and the quote in writing before any work starts. Payment is by milestone.
+
+- 3
+
+#### Build, launch, hand over
+
+A working demo every week, then launch and a full handover. You can move to CTO Partner afterwards.
+
+Comparison
+
+### What CTO Partner replaces
+
+Four routes to getting software built, side by side.
+
+Scroll sideways to compare four routes
+
+CTO Partner compared with an in-house team, freelancers and a project agency
+
+Question | CTO Partner | In-house team | Freelancers | Project agency
+
+Who manages the work | A Pilotory delivery lead. You set priorities. | You, or a CTO you hire first | You | The agency, until launch
+
+What is covered | Leadership, design, engineering and testing in one team | Whatever each hire covers | Usually one skill per person | The agreed project scope
+
+Getting started | A call, then a written scope and kickoff | Recruit each role first | Quick for one person | After scoping and contract
+
+Commitment | Monthly. Cancel with 30 days' notice | Employment contracts | Per task or per hour | Fixed scope
+
+Who owns the code | You, in your repository from day one | You | Agree it in writing | Check the contract
+
+If someone leaves | The team covers it. Knowledge stays with the team. | You rehire and retrain | The work can stop | The agency's problem, during the project
+
+After launch | The same team runs and improves it | The team stays | A new engagement each time | Often ends, or moves to a support contract
+
+A general comparison of how each route usually works, not a claim about any one company.
+
+Fit
+
+### CTO Partner or a fixed project?
+
+#### CTO Partner fits when
+
+- Software is part of how you operate or sell
+
+- You have ongoing work, not one feature
+
+- You want one partner accountable for all of it
+
+#### It is the wrong model when
+
+- You need one small website
+
+- You have one defined build with a clear end. Ask for a [fixed project](https://pilotorystudio.com/engagement-models#fixed) instead
+
+- You already have an in-house team and only need extra hands for a sprint
+
+Questions
+
+### Questions, answered plainly
+
+About terms, costs and stopping.
+
+[Ask us something else](https://pilotorystudio.com/contact)
+
+**What does it cost?**
+
+Pricing and terms are shared on the call, once we understand what you need. On CTO Partner your first month is on us; after that it runs month to month, and you can cancel with 30 days' notice. Fixed projects are quoted in writing after a scoping call.
+
+**How does the first month work?**
+
+Your first month of CTO Partner is on us. In that month we agree the scope in writing, set up the repository and accounts in your name, and show a working demo every week. After that the engagement runs month to month, and you can cancel with 30 days' notice.
+
+**Can I stop?**
+
+Yes. CTO Partner runs month to month and you can cancel with 30 days' notice. You own the code, and you keep everything that has been built.
+
+**What if I need more capacity?**
+
+Tell us. We scope the extra work with you and agree any change to the team in writing before it starts.
+
+**What will I pay for besides the plan?**
+
+Third-party services such as hosting, AI usage, paid APIs and app-store fees. They are billed at cost in your own accounts, so you see every charge.
+
+**Can I hire Pilotory for one project instead?**
+
+Yes. For a defined scope we give a fixed quote in writing, paid by milestone. It suits an MVP, a rescue or a single system, and you can move to CTO Partner after launch.
+
+---
+
+# Software, AI and Automation Services | Pilotory
+
+URL: https://pilotorystudio.com/services/
+
+Web and mobile apps, SaaS, AI agents, automation, MVPs and rescue for AI-built apps, delivered by one accountable team for businesses worldwide.
+
+Services
+
+## Software, AI and automation, built and run by one team
+
+Every service is available inside CTO Partner or as a fixed project. The same team designs it, builds it and keeps it running.
+
+A 30-minute call. Pricing and terms are shared on the call.
+
+Build | Web, mobile, SaaS and MVPs
+
+AI and automation | Agents built on your own data
+
+Rescue | AI-built apps made safe
+
+Run | The same team after launch
+
+What we do
+
+### Pick the service closest to your project
+
+Six kinds of work, each with a live product behind it or a free tool to try.
+
+Build
+
+#### Web and mobile apps
+
+Customer apps, portals, booking and ordering systems, and internal tools for iOS, Android and the web.
+
+Live example: Dusk Angle
+
+Build
+
+#### SaaS products
+
+Subscriptions, user roles, billing and the dashboards behind them, from first version to paying customers.
+
+Live examples: Nuvela AI, Marketplace
+
+Build
+
+#### MVPs
+
+A first version in real users' hands, scoped to the one journey that proves demand.
+
+Includes a five-question planner
+
+AI and automation
+
+#### AI agents
+
+Agents that answer, qualify, process and update, built on your documents and systems.
+
+Live examples: Conch AI, Ilumiera AI
+
+AI and automation
+
+#### Workflow automation
+
+The manual steps in support, sales operations and back office, removed.
+
+With a clear hand-over to a person
+
+Rescue
+
+#### AI-built app rescue
+
+Built with Lovable, Bolt or Cursor? We keep what works and rebuild what will not survive real customers.
+
+Includes a ten-question app check
+
+Delivery process
+
+### How we deliver
+
+Every engagement moves through the same four stages. You see progress every week.
+
+[How we work](https://pilotorystudio.com/how-we-work)
+
+- 1
+
+#### Discover
+
+We learn the business, the user and the one problem the first version must solve, then decide what stays out.
+You receive A written brief with scope, risks and plan
+
+- 2
+
+#### Build
+
+Design and development in short cycles, with a working demo you can click every week.
+You receive A weekly demo, and the code in your own repository
+
+- 3
+
+#### Automate
+
+Payments, emails, admin tools and AI features wired in, tested, and monitored so nothing fails quietly.
+You receive An admin panel, and alerts when something breaks
+
+- 4
+
+#### Grow
+
+Launch, watch how real people use it, and keep improving it. On CTO Partner, this stage does not end.
+You receive Launch analytics, and a plan for what comes next
+
+Engagement models
+
+### Three ways to work with Pilotory
+
+Hand us the whole technology function, one defined project, or an app that needs fixing. Pricing and terms are shared on the call.
+
+[Compare the models](https://pilotorystudio.com/engagement-models)
+
+First month on us
+
+#### CTO Partner
+
+A dedicated team — developers, design and testing — that plans, builds and runs your technology month after month.
+
+- Roadmap, design, build, AI, hosting and fixes
+- A working demo every week
+- Monthly after the first month. Cancel with 30 days' notice
+- You own the code
+
+#### Fixed project
+
+One defined scope, taken from brief to launch. It suits an MVP, a new product or a single system.
+
+- Written scope before work starts
+- Quoted in writing after a scoping call
+- Paid by milestone
+- Can move to CTO Partner after launch
+
+#### App rescue
+
+For apps built with AI tools that work in a demo and break with real users.
+
+- A written review, ranked by risk
+- We keep what works and rebuild sign-in, payments, data and security
+- Nothing is changed during the review
+- Continue as a fixed project or on CTO Partner
+
+Why Pilotory
+
+### What you can hold us to
+
+The same commitments on every engagement, written into the agreement.
+
+#### You own the code
+
+It lives in your repository from the first day. Accounts are in your name, and the intellectual property is assigned to you in the contract.
+
+#### Scope in writing
+
+Scope, risks and plan are written down before any work starts.
+
+#### Weekly demos
+
+A working demo you can click through every week, with a short written update in plain English.
+
+#### A person reviews every release
+
+AI-assisted testing runs on every release, and a person signs off before anything ships.
+
+#### NDA on request
+
+Ask for one and we sign it before you share anything.
+
+Our work
+
+### Products real people use
+
+Every product here was built by Pilotory and is live. Open it and try it.
+
+[See all our work](https://pilotorystudio.com/work/)
+
+AI writing and research platform Web Global
+
+#### Conch AI
+
+Writing, rewriting, research and study tools in one workspace, for students and academics.
+
+2M+ academics Figure from Conch's public homepage.
+
+[Read the project](https://pilotorystudio.com/work/conch-ai)[Open Conch AI](https://getconch.ai)
+
+AI sports research platform Web USA
+
+#### Nuvela AI
+
+NFL and NBA research for fantasy and player-prop decisions, with answers grounded in real data.
+
+~16,000 users Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/nuvela-ai)[Open Nuvela AI](https://nuvela.ai)
+
+Booking and business system Web India
+
+#### Dusk Angle
+
+A photography studio's website and admin system: online booking, Razorpay payments, invoices and staff roles.
+
+Live bookings and payments Live today. Open it and try it.
+
+[Read the project](https://pilotorystudio.com/work/dusk-angle)[Open Dusk Angle](https://duskangle.com)
+
+---
+
+# AI Agents and Automation | Pilotory
+
+URL: https://pilotorystudio.com/services/ai-agents-automation
+
+AI agents and automation built on your own data and systems, with a clear hand-over to a person and cost and accuracy monitored after launch.
+
+AI and automation
+
+## AI agents and automation that do real work
+
+Agents that answer customers, qualify leads, process documents and update your systems, built on your own data, with a clear hand-over to a person when they should not decide alone.
+
+A 30-minute call. Pricing and terms are shared on the call.
+
+Grounded in | Your documents and data
+
+Answers | Point to their source
+
+Control | A person approves what matters
+
+After launch | Cost and accuracy monitored
+
+Included
+
+### What you get
+
+An agent is only useful if you can check its answers and control what it does.
+
+#### Agents grounded in your documents and data
+
+They answer from what your business knows, not from the open internet.
+
+#### Connections to the tools you already use
+
+Email, CRM, spreadsheets, payment systems and messaging channels, agreed in the written scope.
+
+#### Answers that cite their source
+
+Each answer points to where it came from, and the agent says when it does not know.
+
+#### Human hand-over rules
+
+Written rules for when a person takes over, and approval steps for anything that moves money or changes records.
+
+#### Cost and accuracy monitoring
+
+Spending caps, usage alerts and a regular check of answers against known-good examples.
+
+#### Numbers calculated in code
+
+Arithmetic and statistics are worked out by the program. The model explains them and does not produce them.
+
+Use cases
+
+### Where agents earn their keep
+
+Typical jobs, to help you spot your own. These are examples of what an agent can do.
+
+#### Customer support assistant
+
+Answers from your help content and hands over with the conversation attached.
+
+#### Lead qualification
+
+Asks the first questions and books the right call.
+
+#### Invoice and document processing
+
+Reads, checks and files documents, and flags the odd ones.
+
+#### Internal knowledge assistant
+
+Answers staff questions from your own policies and files.
+
+#### Reporting automation
+
+Pulls the numbers and writes the weekly summary.
+
+Approach
+
+### How we approach it
+
+[How we work](https://pilotorystudio.com/how-we-work)
+
+- 1
+
+#### Pick one job and measure it
+
+The task, how long it takes today, and what a wrong answer would cost. That decides how much a person stays involved.
+
+- 2
+
+#### Build it on your data, with a person in the loop
+
+The agent starts by drafting for a person to approve. It acts alone only where it has earned it.
+
+- 3
+
+#### Watch accuracy and cost
+
+Logs, test questions and spending caps from the first day, reviewed with you every month.
+
+Engagement models
+
+### Two ways to engage
+
+Both routes give you the same team, the same commitments and code you own. Pricing and terms are shared on the call.
+
+[Compare the models](https://pilotorystudio.com/engagement-models)
+
+First month on us
+
+#### Inside CTO Partner
+
+A dedicated team — developers, design and testing — that plans, builds and runs your technology month after month.
+
+- Roadmap, design, build and run
+- Monthly after the first month. Cancel with 30 days' notice
+- Best when the work continues after launch
+
+#### As a fixed project
+
+One defined scope, taken from brief to launch, with a clear end.
+
+- Written scope before work starts
+- Quoted in writing after a scoping call, and paid by milestone
+- Can move to CTO Partner after launch
+
+Live work
+
+### Products real people use
+
+Three AI products where the answers can be checked.
+
+[See all our work](https://pilotorystudio.com/work/)
+
+AI writing and research platform Web Global
+
+#### Conch AI
+
+Writing, rewriting, research and study tools in one workspace, for students and academics.
+
+2M+ academics Figure from Conch's public homepage.
+
+[Read the project](https://pilotorystudio.com/work/conch-ai)[Open Conch AI](https://getconch.ai)
+
+AI sports research platform Web USA
+
+#### Nuvela AI
+
+NFL and NBA research for fantasy and player-prop decisions, with answers grounded in real data.
+
+~16,000 users Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/nuvela-ai)[Open Nuvela AI](https://nuvela.ai)
+
+AI learning platform Web Global
+
+#### Ilumiera AI
+
+A personal study system with an AI coach that turns PDFs, slides and lectures into a day-by-day learning path.
+
+1,000+ active students Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/ilumiera-ai)[Open Ilumiera AI](https://ilumiera.ai)
+
+Questions
+
+### Questions, answered plainly
+
+The ones we hear most about this service.
+
+[Ask us something else](https://pilotorystudio.com/contact)
+
+**Do you build AI agents?**
+
+Yes. We build agents and automations that work from your own data and systems, with rules for when a person takes over.
+
+**What happens when the AI gets something wrong?**
+
+We design for it. Answers point to their source, numbers are calculated in code before the model explains them, and the agent is told to say when it does not know. Anything that moves money or changes records can require a person's approval.
+
+**Is our data used to train AI models?**
+
+Not by us. Which model provider is used, its data-retention settings and where your data is stored are agreed in writing before the build starts, and we choose settings that keep your data out of model training wherever the provider offers them.
+
+**What does an AI agent cost to run?**
+
+Model usage is billed by the provider, at cost, in your own account. We set spending caps and usage alerts, and report cost alongside accuracy.
+
+---
+
+# Rescue for AI-Built Apps: Lovable, Bolt, Cursor | Pilotory
+
+URL: https://pilotorystudio.com/services/ai-app-rescue
+
+Built it with Lovable, Bolt or Cursor? We review it, keep what works and rebuild what will not survive real users: sign-in, payments, data and security.
+
+Rescue
+
+## Built it with Lovable, Bolt or Cursor? We make it ready for real users.
+
+AI app builders get you to a working demo fast. We review what you have, keep what works, and rebuild what will not survive real customers: sign-in, payments, data and security.
+
+A 30-minute call. Pricing and terms are shared on the call.
+
+Start with | A read-only review
+
+You receive | A written report, ranked by risk
+
+We keep | What already works
+
+During review | Nothing is changed
+
+Free tool
+
+### Is your AI-built app ready for real users?
+
+#### Ten questions, each with a one-minute test
+
+For apps made with Lovable, Bolt, Cursor, Replit or similar. Answer in plain English. No code needed, and nothing is sent anywhere unless you choose to book.
+
+- Your users' data
+- Money and bills
+- Day-to-day running
+- When something goes wrong
+
+At the end you get the three risks to fix first, with a prompt you can paste into your AI tool for each one.
+
+The check needs JavaScript. If it does not load, book a call and we will walk through the ten questions with you.
+
+Included
+
+### What a rescue covers
+
+Ten things real users depend on.
+
+#### Who can see whose data
+
+Access rules tested with separate accounts.
+
+#### Secret keys off the front end
+
+Moved to server-side settings and replaced.
+
+#### Payments confirmed by the server
+
+The browser cannot mark anything as paid.
+
+#### Rate limits and spending caps
+
+So one bad actor cannot run up a bill.
+
+#### Email from your own domain
+
+Sign-up and reset emails that reach the inbox.
+
+#### Error tracking and alerts
+
+You hear about a problem before a customer tells you.
+
+#### Performance with real data
+
+Checked with realistic volumes, not ten test rows.
+
+#### A staging environment
+
+Changes are checked before real users see them.
+
+#### Backups you have restored once
+
+A backup counts once it has been restored.
+
+#### Code and accounts in your name
+
+In a repository you own, with a written handover.
+
+Our own live products run to the same standard. [Dusk Angle](https://pilotorystudio.com/work/dusk-angle) confirms every payment on the server with verified webhooks. [See all our work](https://pilotorystudio.com/work/).
+
+Research
+
+### Why it matters
+
+What independent researchers found when they scanned AI-built apps.
+
+1 in 5 sites built on AI app builders leaked at least one secret key, in a scan of about 130,000 sites.
+[RedHunt Labs](https://redhuntlabs.com/blog/echoes-of-ai-exposure-thousands-of-secrets-leaking-through-vibe-coded-sites-wave-15-project-resonance/)
+
+2,000+ vulnerabilities were found across more than 5,600 publicly available AI-built apps.
+[Escape](https://escape.tech/blog/methodology-how-we-discovered-vulnerabilities-apps-built-with-vibe-coding/)
+
+45% of AI-generated code samples introduced a security flaw, in tests across more than 100 AI models.
+[Veracode](https://www.businesswire.com/news/home/20250730694951/en)
+
+170+ Lovable-built apps exposed user data because database access rules were missing.
+[Superblocks](https://www.superblocks.com/blog/lovable-rls-breach)
+
+Figures are from the linked third-party research, not from Pilotory's own work.
+
+Approach
+
+### How a rescue works
+
+[How we work](https://pilotorystudio.com/how-we-work)
+
+- 1
+
+#### Review
+
+We read the code and check the accounts, hosting and database with read-only access. Nothing is changed.
+
+- 2
+
+#### A written report, ranked by risk
+
+What is safe, what is not, and what to fix first, in plain English. It is yours whether or not you continue with us.
+
+- 3
+
+#### Fix, your way
+
+Fix the items yourself with the report, have us do it as a fixed project, or continue on CTO Partner.
+
+Engagement models
+
+### Two ways to engage
+
+Both routes give you the same team, the same commitments and code you own. Pricing and terms are shared on the call.
+
+[Compare the models](https://pilotorystudio.com/engagement-models)
+
+First month on us
+
+#### Inside CTO Partner
+
+A dedicated team — developers, design and testing — that plans, builds and runs your technology month after month.
+
+- Roadmap, design, build and run
+- Monthly after the first month. Cancel with 30 days' notice
+- Best when the work continues after launch
+
+#### As a fixed project
+
+One defined scope, taken from brief to launch, with a clear end.
+
+- Written scope before work starts
+- Quoted in writing after a scoping call, and paid by milestone
+- Can move to CTO Partner after launch
+
+Questions
+
+### Questions, answered plainly
+
+The ones we hear most about this service.
+
+[Ask us something else](https://pilotorystudio.com/contact)
+
+**Can you fix an app built with Lovable, Bolt or Cursor?**
+
+Yes. We review it, keep what works and rebuild what will not hold up with real users: sign-in, payments, data and security.
+
+**Will you rebuild everything from scratch?**
+
+No. We keep what works. A rescue normally keeps your screens and flows and rebuilds the parts real users depend on: sign-in, data access, payments and deployment.
+
+**What do you need from me to review my app?**
+
+Read access to the code and the hosting and database dashboards, and a test account. We sign an NDA first if you ask. Nothing is changed during a review.
+
+**What happens after the review?**
+
+You get a written report ranked by risk. You can fix the items yourself with it, have us fix them as a fixed project, or continue on CTO Partner.
+
+---
+
+# MVP Development | Pilotory
+
+URL: https://pilotorystudio.com/services/mvp-development
+
+An MVP in real users' hands, scoped to the one journey that proves demand and built to be taken further. You own the code.
+
+Build
+
+## An MVP in real users' hands, built to be taken further
+
+We cut the scope to the one journey that proves demand, build it properly, and stay on to extend it.
+
+A 30-minute call. Pricing and terms are shared on the call.
+
+Typical first version | 4 to 5 weeks to real users
+
+Before code | A written brief
+
+Progress | A working demo every week
+
+Ownership | Your repository, your accounts
+
+Free tool
+
+### Plan my first version
+
+#### Five questions. One plan.
+
+Answer as you would to a friend. You get a plan for your first version, whether that is a new product or a system for your business, the way we would start it on a real project.
+
+- Who v1 should be for first
+- The one journey to build first
+- What v1 must prove, and the signal to watch
+- What to leave out for now
+
+Nothing is sent anywhere unless you choose to book.
+
+The planner needs JavaScript. If it does not load, book a call and we will plan the first version with you.
+
+Included
+
+### What you get
+
+Most first versions we build reach real users in 4 to 5 weeks. The timeline for yours is agreed in writing before the build starts.
+
+#### A written brief
+
+Scope, risks and plan, agreed before any code.
+
+#### Design and build of the first version
+
+A clickable design you review, then working software every week.
+
+#### The basics done properly
+
+Secure sign-in, payments verified by the server, backups and alerts, even in a first version.
+
+#### A launch plan
+
+Who gets it first, in what order, and the one signal that says it is working.
+
+#### Code your future team can pick up
+
+In your repository, documented, with nothing that only runs on our machines.
+
+#### A list of what was left out
+
+Everything cut from v1, written down, ready for when real users ask for it.
+
+Approach
+
+### How we approach it
+
+[How we work](https://pilotorystudio.com/how-we-work)
+
+- 1
+
+#### Decide what v1 must prove
+
+The belief the whole idea rests on, and the number that would show it is true.
+
+- 2
+
+#### Build the one journey
+
+A weekly demo you can click through. Scope changes are written down, with their effect on the date.
+
+- 3
+
+#### Launch small and learn
+
+First users in batches, so what we learn from one group is fixed before the next arrives.
+
+Live work
+
+### Products real people use
+
+Products that started as a first version and are live today.
+
+[See all our work](https://pilotorystudio.com/work/)
+
+AI learning platform Web Global
+
+#### Ilumiera AI
+
+A personal study system with an AI coach that turns PDFs, slides and lectures into a day-by-day learning path.
+
+1,000+ active students Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/ilumiera-ai)[Open Ilumiera AI](https://ilumiera.ai)
+
+AI sports research platform Web USA
+
+#### Nuvela AI
+
+NFL and NBA research for fantasy and player-prop decisions, with answers grounded in real data.
+
+~16,000 users Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/nuvela-ai)[Open Nuvela AI](https://nuvela.ai)
+
+Education software Web Global
+
+#### CodeCollab
+
+A browser-based coding classroom: live shared editing, project chat, and JavaScript, Python and Java that run without any setup.
+
+[Open CodeCollab](https://code.sanjeevdev.in)
+
+Engagement models
+
+### Questions, answered plainly
+
+The ones we hear most about this service.
+
+[Ask us something else](https://pilotorystudio.com/contact)
+
+**How long does an MVP take?**
+
+Most first versions we build reach real users in 4 to 5 weeks. The timeline for yours depends on the scope, and we agree it in writing before the build starts.
+
+**What does an MVP cost?**
+
+A defined MVP is quoted as a fixed project, in writing, after a scoping call, and paid by milestone. If you expect to keep building after launch, CTO Partner continues month to month, with your first month on us. Pricing and terms are shared on the call.
+
+**How do you decide what goes into the first version?**
+
+We find the one journey that proves demand and build that properly. Everything else goes on a written list for later. The planner on this page shows the same thinking in two minutes.
+
+**What happens after the MVP launches?**
+
+You keep everything: code, accounts and documents. Most products need steady work after launch, and you can move to CTO Partner for that, or take the code to your own team.
+
+---
+
+# SaaS Product Development | Pilotory
+
+URL: https://pilotorystudio.com/services/saas-development
+
+SaaS products from first version to paying customers: subscriptions, user roles, billing and the dashboards behind them. You own the code.
+
+Build
+
+## SaaS products, from first version to paying customers
+
+Subscriptions, user roles, billing and the dashboards behind them, built to grow with your customer base.
+
+A 30-minute call. Pricing and terms are shared on the call.
+
+Accounts | Separate data and roles per customer
+
+Billing | Subscriptions confirmed by the provider
+
+Progress | A working demo every week
+
+After launch | A roadmap reviewed every month
+
+Included
+
+### What you get
+
+The product your customers see, and the business system behind it.
+
+#### Multi-tenant accounts and roles
+
+Each customer has their own space, their own users and their own permissions.
+
+#### Subscription billing
+
+Plans, trials, upgrades, failed payments and cancellations, all confirmed by the payment provider.
+
+#### Onboarding flows
+
+A new customer reaches a useful result in their first session, with their own data.
+
+#### An operations dashboard
+
+Customers, plans, usage and support in one place for your own team.
+
+#### Usage analytics
+
+What people do after they sign in, so the roadmap follows evidence.
+
+#### A roadmap after launch
+
+What to build next and why, reviewed with you every month.
+
+Approach
+
+### How we approach it
+
+[How we work](https://pilotorystudio.com/how-we-work)
+
+- 1
+
+#### Find the first paying customer
+
+One type of customer with one painful job. The first version is scoped around them.
+
+- 2
+
+#### Build the journey to the first invoice
+
+Sign-up, the core result and payment, built properly. Everything else goes on a written list for later.
+
+- 3
+
+#### Run it and grow it
+
+Monitoring, fixes and new features in weekly releases, steered by how customers use the product.
+
+Live work
+
+### Products real people use
+
+Subscription products and platforms built by Pilotory. Open them and look around.
+
+[See all our work](https://pilotorystudio.com/work/)
+
+AI sports research platform Web USA
+
+#### Nuvela AI
+
+NFL and NBA research for fantasy and player-prop decisions, with answers grounded in real data.
+
+~16,000 users Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/nuvela-ai)[Open Nuvela AI](https://nuvela.ai)
+
+AI learning platform Web Global
+
+#### Ilumiera AI
+
+A personal study system with an AI coach that turns PDFs, slides and lectures into a day-by-day learning path.
+
+1,000+ active students Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/ilumiera-ai)[Open Ilumiera AI](https://ilumiera.ai)
+
+SaaS platform Web Global
+
+#### Marketplace
+
+A builder that lets founders launch their own multi-vendor marketplace, with storefront design, seller onboarding and custom domains.
+
+[Open Marketplace](https://marketplace.sanjeevdev.in)
+
+Engagement models
+
+### Questions, answered plainly
+
+The ones we hear most about this service.
+
+[Ask us something else](https://pilotorystudio.com/contact)
+
+**Which billing systems do you work with?**
+
+Stripe and Razorpay are the usual choices. In every case, paid access is granted only after the payment provider confirms the payment to the server.
+
+**Can each of our customers have separate data and roles?**
+
+Yes. Accounts, roles and permissions are designed first, and each customer's data is separated at the database level, then tested with separate accounts before launch.
+
+**We already have a product. Can you take it further?**
+
+Yes. We review what exists, agree what to keep, and continue from there, either as a fixed project or on CTO Partner.
+
+**What happens after launch?**
+
+On CTO Partner we stay responsible: monitoring, fixes, improvements and the roadmap. After a fixed project you keep everything, and you can move to CTO Partner when you need more.
+
+---
+
+# Web and Mobile App Development | Pilotory
+
+URL: https://pilotorystudio.com/services/web-mobile-apps
+
+Customer apps, portals and internal tools for iOS, Android and the web, designed, built and maintained by one team. You own the code.
+
+Build
+
+## Web and mobile apps your customers and staff use every day
+
+Customer apps, portals, booking and ordering systems, and internal tools, designed, built and maintained by one team.
+
+A 30-minute call. Pricing and terms are shared on the call.
+
+Platforms | iOS, Android and web
+
+Progress | A working demo every week
+
+Payments | Confirmed on the server
+
+Ownership | Your repository, your accounts
+
+Included
+
+### What you get
+
+Everything an app needs to hold up with real customers, not only the screens.
+
+#### iOS, Android and web from one team
+
+One design, one backlog and one group of people for every screen size.
+
+#### Sign-in, roles and permissions
+
+Each person sees what they should and nothing else. Tested with separate accounts before launch.
+
+#### Payments confirmed on the server
+
+Access and orders unlock only when the payment provider tells the server the money arrived.
+
+#### An admin panel for your staff
+
+Bookings, orders, customers and content managed without a developer.
+
+#### Hosting, backups and alerts
+
+Set up in your own cloud accounts, with a restore tested before launch.
+
+#### Code in your repository
+
+Yours from the first day, with the intellectual property assigned to you in the contract.
+
+Approach
+
+### How we approach it
+
+[How we work](https://pilotorystudio.com/how-we-work)
+
+- 1
+
+#### Map the people and the jobs
+
+Who uses it, on which device, and the one task each of them must finish. Written down before any design.
+
+- 2
+
+#### Design, then build in weekly slices
+
+A clickable design first. Then working software every week, starting with the journey that matters most.
+
+- 3
+
+#### Launch, watch, improve
+
+Released in stages, monitored from day one, and improved from what people do with it.
+
+Live work
+
+### Products real people use
+
+A business system and two web products, open to anyone today.
+
+[See all our work](https://pilotorystudio.com/work/)
+
+Booking and business system Web India
+
+#### Dusk Angle
+
+A photography studio's website and admin system: online booking, Razorpay payments, invoices and staff roles.
+
+Live bookings and payments Live today. Open it and try it.
+
+[Read the project](https://pilotorystudio.com/work/dusk-angle)[Open Dusk Angle](https://duskangle.com)
+
+AI sports research platform Web USA
+
+#### Nuvela AI
+
+NFL and NBA research for fantasy and player-prop decisions, with answers grounded in real data.
+
+~16,000 users Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/nuvela-ai)[Open Nuvela AI](https://nuvela.ai)
+
+SaaS platform Web Global
+
+#### Marketplace
+
+A builder that lets founders launch their own multi-vendor marketplace, with storefront design, seller onboarding and custom domains.
+
+[Open Marketplace](https://marketplace.sanjeevdev.in)
+
+Mobile apps
+
+### Android and iOS apps, live on Google Play and the App Store
+
+More work by the Pilotory team. Some earlier projects were delivered together with our partner studio, Maisha Infotech.
+
+[See all mobile apps](https://pilotorystudio.com/work/?type=mobile)
+
+Shopping app Android and iOS India
+
+#### Patanjali Order Me
+
+A shopping app for ordering Patanjali groceries, Ayurvedic medicines and personal care products for home delivery.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.bharuwa.orderme)[App Store](https://apps.apple.com/in/app/patanjali-order-me/id1534170353)
+
+Delivery ordering app Android and iOS UAE
+
+#### Aqua Plus
+
+An app for homes and offices in Dubai to order alkaline drinking water in five-gallon bottles for delivery.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.maisha.aquaplususer)[App Store](https://apps.apple.com/in/app/my-aquaplus/id1455447281)[Open the website](https://myaquaplus.com)
+
+Local shopping app Android India
+
+#### MyBoutiques
+
+An Android app for browsing local boutiques' suits, sarees and lehengas with photos and prices, then contacting the shop on WhatsApp or by phone.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.penthouse.boutiques)[Open the website](https://myboutiques.in/)
+
+Store links go to the public App Store and Google Play listings.
+
+Engagement models
+
+### Questions, answered plainly
+
+The ones we hear most about this service.
+
+[Ask us something else](https://pilotorystudio.com/contact)
+
+**Do you build native apps or cross-platform?**
+
+It depends on the product. One shared codebase for iOS and Android suits most business apps and costs less to maintain. We recommend native code when the app leans hard on the device, for example heavy camera, audio or offline work. The choice and the reason are written into the scope before the build starts.
+
+**Who publishes the app to the App Store and Google Play?**
+
+You do, in your own developer accounts, so the listing and the app belong to you. We prepare the build, the listing material and the submission, and handle review feedback with you.
+
+**Can you take over an existing app?**
+
+Usually, yes. We start with a review of the code, the accounts and the hosting, and tell you in writing what we can keep and what needs rebuilding before we commit to anything.
+
+**What does maintenance cover?**
+
+On CTO Partner: monitoring, fixes, dependency and operating-system updates, and steady improvements, all inside the monthly engagement. After a fixed project you keep everything and can move to CTO Partner when you want ongoing care.
+
+---
+
+# Work: Products Built by Pilotory
+
+URL: https://pilotorystudio.com/work/
+
+AI products, web apps, mobile apps and business systems built by the Pilotory team, live and in use. Open them and try them.
+
+Our work
+
+## Products we have built, live and in use
+
+AI products, web apps, mobile apps and business systems. Every project here is live: open it, sign up, try it. That is the best proof we can give you.
+
+2M+ | academics use [Conch AI](https://pilotorystudio.com/work/conch-ai)
+
+~16,000 | users on [Nuvela AI](https://pilotorystudio.com/work/nuvela-ai)
+
+1,000+ | active students on [Ilumiera AI](https://pilotorystudio.com/work/ilumiera-ai)
+
+Live | bookings and payments at [Dusk Angle](https://pilotorystudio.com/work/dusk-angle)
+
+Products Pilotory built. Conch's figure is from its public homepage. The other figures were supplied by our clients.
+
+Show
+[All work](https://pilotorystudio.com/work/)
+AI products
+Web apps & SaaS
+Mobile apps
+Business systems
+
+[All markets](https://pilotorystudio.com/work/)
+UAE
+India
+USA
+Global
+
+Projects
+
+### Products built by Pilotory
+
+Built by us and live today. The four with a project page show what we built and what each product does.
+
+[getconch.ai](https://pilotorystudio.com/work/conch-ai)
+
+AI writing and research platform Web Global Live
+
+#### Conch AI
+
+Writing, rewriting, research and study tools in one workspace, for students and academics.
+
+- Chat with uploaded PDFs and slides, with answers tied to source pages
+
+- Turns source material into quizzes, flashcards, mind maps and notes
+
+- Outlines to polished drafts, with citation support
+
+2M+ academics Figure from Conch's public homepage.
+
+[Read the project](https://pilotorystudio.com/work/conch-ai)[Open Conch AI](https://getconch.ai)
+
+AI sports research platform Web USA
+
+#### Nuvela AI
+
+NFL and NBA research for fantasy and player-prop decisions, with answers grounded in real data.
+
+~16,000 users Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/nuvela-ai)[Open Nuvela AI](https://nuvela.ai)
+
+AI learning platform Web Global
+
+#### Ilumiera AI
+
+A personal study system with an AI coach that turns PDFs, slides and lectures into a day-by-day learning path.
+
+1,000+ active students Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/ilumiera-ai)[Open Ilumiera AI](https://ilumiera.ai)
+
+Booking and business system Web India
+
+#### Dusk Angle
+
+A photography studio's website and admin system: online booking, Razorpay payments, invoices and staff roles.
+
+Live bookings and payments Live today. Open it and try it.
+
+[Read the project](https://pilotorystudio.com/work/dusk-angle)[Open Dusk Angle](https://duskangle.com)
+
+SaaS platform Web Global
+
+#### Marketplace
+
+A builder that lets founders launch their own multi-vendor marketplace, with storefront design, seller onboarding and custom domains.
+
+[Open Marketplace](https://marketplace.sanjeevdev.in)
+
+Education software Web Global
+
+#### CodeCollab
+
+A browser-based coding classroom: live shared editing, project chat, and JavaScript, Python and Java that run without any setup.
+
+[Open CodeCollab](https://code.sanjeevdev.in)
+
+Team work
+
+### More work by the Pilotory team
+
+Apps, platforms and websites our team has designed and built for businesses in India, the UAE and beyond. Some earlier projects were delivered together with our partner studio, Maisha Infotech.
+
+Shopping app Android and iOS India
+
+#### Patanjali Order Me
+
+A shopping app for ordering Patanjali groceries, Ayurvedic medicines and personal care products for home delivery.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.bharuwa.orderme)[App Store](https://apps.apple.com/in/app/patanjali-order-me/id1534170353)
+
+Delivery ordering app Android and iOS UAE
+
+#### Aqua Plus
+
+An app for homes and offices in Dubai to order alkaline drinking water in five-gallon bottles for delivery.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.maisha.aquaplususer)[App Store](https://apps.apple.com/in/app/my-aquaplus/id1455447281)[Open the website](https://myaquaplus.com)
+
+Local shopping app Android India
+
+#### MyBoutiques
+
+An Android app for browsing local boutiques' suits, sarees and lehengas with photos and prices, then contacting the shop on WhatsApp or by phone.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.penthouse.boutiques)[Open the website](https://myboutiques.in/)
+
+School and college software Web India
+
+#### Edumatica
+
+Software for schools and colleges covering admissions, student records, attendance and fees, plus a learning copilot.
+
+[Open Edumatica](https://edumatica.io/)
+
+Queue and booking system Web India
+
+#### Queue360
+
+A QR-code queue for salons, clinics and other walk-in businesses: customers scan a poster, take a ticket on their phone and get called when it's their turn.
+
+[Open Queue360](https://queue360.in/)
+
+Online store Web India
+
+#### Puja Sahitya
+
+An online store for puja items, shipped from Mumbai across India, with a free library of aartis and stotras.
+
+[Open Puja Sahitya](https://pujasahitya.com/)
+
+Crypto trading platform Web Global
+
+#### M5DEX
+
+A multi-chain crypto platform with spot and futures trading, a self-custody wallet and copy-trading signals.
+
+[Open M5DEX](https://m5dex.com/)
+
+Car rental website Web UAE
+
+#### Masterkey Rent a Car
+
+A Dubai car rental website: daily, weekly and monthly rentals by car category, with delivery and booking requests.
+
+[Open Masterkey Rent a Car](https://mkrentacar.com)
+
+Products and figures are shown as they are today. Store links go to the public App Store and Google Play listings.
+
+What we build
+
+### What we build, and where to see it
+
+Six kinds of product, each one already live. Every name below opens the project on this page.
+
+#### AI products
+
+AI that answers from real data and real documents, with paid plans and thousands of users.
+See it in Conch AI , Nuvela AI , Ilumiera AI
+Show only these
+
+#### Web apps and SaaS
+
+Platforms people log into every day, with accounts, dashboards and subscriptions.
+See it in Marketplace , CodeCollab , M5DEX
+Show only these
+
+#### Mobile apps
+
+Android and iOS apps, live on Google Play and the App Store.
+See it in Patanjali Order Me , Aqua Plus , MyBoutiques
+Show only these
+
+#### Online stores
+
+Catalogue, cart, online and cash-on-delivery payments, and an admin your staff can run.
+See it in Puja Sahitya , Patanjali Order Me
+
+#### Booking and business systems
+
+Bookings, queues, payments, invoices and staff roles, run from one admin panel.
+See it in Dusk Angle , Queue360 , Masterkey Rent a Car
+Show only these
+
+#### School and college software
+
+Admissions, student records, attendance and fees in one system.
+See it in Edumatica
+
+Need one of these built? Start from the service: [web and mobile apps](https://pilotorystudio.com/services/web-mobile-apps), [SaaS products](https://pilotorystudio.com/services/saas-development), [MVPs](https://pilotorystudio.com/services/mvp-development), [AI agents and automation](https://pilotorystudio.com/services/ai-agents-automation) or [rescue for AI-built apps](https://pilotorystudio.com/services/ai-app-rescue). Each is available as a fixed project or inside [CTO Partner](https://pilotorystudio.com/cto-partner).
+
+Clients
+
+### Companies our team has worked with
+
+Businesses in India, the UAE and beyond. Some are earlier projects delivered together with our partner studio, Maisha Infotech. Want to speak to one of them? Ask on your call.
+
+All industriesShopping and retailFinance and tradingSoftware and technologyEducation and trainingHealth and wellnessTravel and mobilityReal estateFood and drinkSports and mediaBusiness groups and services All marketsUAEIndia
+
+- Patanjali Ayurved Shopping and retail · India
+
+- Puja Sahitya Shopping and retail · India
+
+- MyBoutiques Shopping and retail · India
+
+- E-Dukan Shopping and retail
+
+- Richmond Trading Shopping and retail
+
+- M5DEX Finance and trading · Global
+
+- SatoshiFX Finance and trading
+
+- Queue360 Software and technology · India
+
+- IOTW Software and technology
+
+- Edumatica Education and training · India
+
+- Conch AI Education and training · Global
+
+- Ilumiera AI Education and training · Global
+
+- WeLearn Training Education and training · UAE
+
+- Uturn9 Health and wellness · UAE
+
+- SWAFE Wellness Health and wellness · UAE
+
+- No Gym Be Slim Health and wellness · UAE
+
+- Zcure Herbs Health and wellness
+
+- Masterkey Rent a Car Travel and mobility · UAE
+
+- COOP Cab Travel and mobility
+
+- MBC Realty Real estate · UAE
+
+- Masterkey Properties Real estate
+
+- Aqua Plus Food and drink · UAE
+
+- Nuvela AI Sports and media · USA
+
+- Consta Group Business groups and services · UAE 19 group brands: travel, finance, food, media and more
+
+- Align Manpower Business groups and services · UAE
+
+- Bramaas Holding Group Business groups and services · UAE
+
+- WEIF World Business groups and services
+
+- Dusk Angle Business groups and services · India
+
+Why Pilotory
+
+### What you can hold us to
+
+The same commitments on every engagement, written into the agreement.
+
+#### You own the code
+
+It lives in your repository from the first day. Accounts are in your name, and the intellectual property is assigned to you in the contract.
+
+#### Scope in writing
+
+Scope, risks and plan are written down before any work starts.
+
+#### Weekly demos
+
+A working demo you can click through every week, with a short written update in plain English.
+
+#### A person reviews every release
+
+AI-assisted testing runs on every release, and a person signs off before anything ships.
+
+#### NDA on request
+
+Ask for one and we sign it before you share anything.
+
+---
+
+# Conch AI: AI Writing and Research Platform | Pilotory
+
+URL: https://pilotorystudio.com/work/conch-ai
+
+How Pilotory built Conch AI, an AI writing, research and study platform for students and academics. 2M+ academics, per Conch's homepage.
+
+AI writing and research platform
+
+## Conch AI: an AI writing and research platform used by 2M+ academics
+
+One workspace where students and academics write, research and study, with AI that answers from their own documents.
+
+Client | AI education company
+
+Market | Global
+
+Platform | Web app, Chrome extension
+
+Status | Live
+
+The product
+
+### What it is
+
+Conch AI brings writing, rewriting, research and study tools into one place. People upload their PDFs and slides, and Conch answers questions about them, with each answer tied back to the source page.
+
+[Open getconch.ai](https://getconch.ai)
+Building something similar? See [AI agents and automation](https://pilotorystudio.com/services/ai-agents-automation) and [SaaS products](https://pilotorystudio.com/services/saas-development), or how a dedicated team would run it on [CTO Partner](https://pilotorystudio.com/cto-partner).
+
+#### What we built
+
+- Chat with uploaded PDFs and slides, with answers tied to source pages
+- Quizzes, flashcards, mind maps and notes generated from source material
+- Outlines turned into polished drafts, with citation support
+- AI detection and rewriting tools in the same editor
+
+2M+ academics Figure from Conch's public homepage.
+
+Delivery process
+
+### How every project runs
+
+The same four stages on every engagement. You see progress every week.
+
+[How we work](https://pilotorystudio.com/how-we-work)
+
+- 1
+
+#### Discover
+
+We learn the business, the user and the one problem the first version must solve, then decide what stays out.
+You receive A written brief with scope, risks and plan
+
+- 2
+
+#### Build
+
+Design and development in short cycles, with a working demo you can click every week.
+You receive A weekly demo, and the code in your own repository
+
+- 3
+
+#### Automate
+
+Payments, emails, admin tools and AI features wired in, tested, and monitored so nothing fails quietly.
+You receive An admin panel, and alerts when something breaks
+
+- 4
+
+#### Grow
+
+Launch, watch how real people use it, and keep improving it. On CTO Partner, this stage does not end.
+You receive Launch analytics, and a plan for what comes next
+
+More work
+
+### Next project
+
+[See all our work](https://pilotorystudio.com/work/)
+
+AI sports research platform Web USA
+
+#### Nuvela AI
+
+NFL and NBA research for fantasy and player-prop decisions, with answers grounded in real data.
+
+~16,000 users Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/nuvela-ai)[Open Nuvela AI](https://nuvela.ai)
+
+AI learning platform Web Global
+
+#### Ilumiera AI
+
+A personal study system with an AI coach that turns PDFs, slides and lectures into a day-by-day learning path.
+
+1,000+ active students Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/ilumiera-ai)[Open Ilumiera AI](https://ilumiera.ai)
+
+Booking and business system Web India
+
+#### Dusk Angle
+
+A photography studio's website and admin system: online booking, Razorpay payments, invoices and staff roles.
+
+Live bookings and payments Live today. Open it and try it.
+
+[Read the project](https://pilotorystudio.com/work/dusk-angle)[Open Dusk Angle](https://duskangle.com)
+
+---
+
+# Dusk Angle: Studio Booking and Payments System | Pilotory
+
+URL: https://pilotorystudio.com/work/dusk-angle
+
+How Pilotory built Dusk Angle's website and admin system: online booking, Razorpay payments, invoices and staff roles for a photography studio.
+
+Booking and business system
+
+## Dusk Angle: online booking and payments for a photography studio
+
+A photography studio's website and admin system, where clients book and pay online and the team runs bookings, invoices and staff from one place.
+
+Client | Photography studio
+
+Market | India
+
+Platform | Website and admin panel
+
+Status | Live
+
+The product
+
+### What it is
+
+Dusk Angle photographs weddings, maternity shoots and families. Pilotory built the studio's website and the system behind it, so clients can book a date and pay online, and the team can run the business from one admin panel.
+
+[Open duskangle.com](https://duskangle.com)
+Building something similar? See [web and mobile apps](https://pilotorystudio.com/services/web-mobile-apps), or how a dedicated team would run it on [CTO Partner](https://pilotorystudio.com/cto-partner).
+
+#### What we built
+
+- Online booking of a shoot date
+- Razorpay payments, confirmed by the server with verified webhooks
+- Invoices generated from each booking
+- An admin panel with staff roles
+
+Live bookings and payments Live today. Open it and try it.
+
+Delivery process
+
+### Next project
+
+[See all our work](https://pilotorystudio.com/work/)
+
+AI writing and research platform Web Global
+
+#### Conch AI
+
+Writing, rewriting, research and study tools in one workspace, for students and academics.
+
+2M+ academics Figure from Conch's public homepage.
+
+[Read the project](https://pilotorystudio.com/work/conch-ai)[Open Conch AI](https://getconch.ai)
+
+AI sports research platform Web USA
+
+#### Nuvela AI
+
+NFL and NBA research for fantasy and player-prop decisions, with answers grounded in real data.
+
+~16,000 users Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/nuvela-ai)[Open Nuvela AI](https://nuvela.ai)
+
+AI learning platform Web Global
+
+#### Ilumiera AI
+
+A personal study system with an AI coach that turns PDFs, slides and lectures into a day-by-day learning path.
+
+1,000+ active students Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/ilumiera-ai)[Open Ilumiera AI](https://ilumiera.ai)
+
+---
+
+# Ilumiera AI: Study System with an AI Coach | Pilotory
+
+URL: https://pilotorystudio.com/work/ilumiera-ai
+
+How Pilotory built Ilumiera AI, a study platform that turns PDFs, slides and lectures into a day-by-day learning path. 1,000+ active students.
+
+AI learning platform
+
+## Ilumiera AI: a personal study system with an AI coach
+
+Learners bring their PDFs, slides, videos or lectures, and Ilumiera turns them into a day-by-day learning path with an AI coach.
+
+Client | Education startup
+
+Market | Global
+
+Platform | Web app
+
+Status | Live, with paid plans
+
+The product
+
+### What it is
+
+Ilumiera is a personal study system. It takes whatever material a learner already has and turns it into a plan they can follow, with practice built in and progress they can see.
+
+[Open ilumiera.ai](https://ilumiera.ai)
+Building something similar? See [MVPs](https://pilotorystudio.com/services/mvp-development) and [AI agents and automation](https://pilotorystudio.com/services/ai-agents-automation), or how a dedicated team would run it on [CTO Partner](https://pilotorystudio.com/cto-partner).
+
+#### What we built
+
+- Quizzes, flashcards, mind maps, podcasts and simple explainers from any material
+- Study planner, streaks and progress tracking
+- An AI tutor alongside every study plan
+- Handwritten-note scanning
+
+1,000+ active students Figure supplied by the client.
+
+Delivery process
+
+### Next project
+
+[See all our work](https://pilotorystudio.com/work/)
+
+AI writing and research platform Web Global
+
+#### Conch AI
+
+Writing, rewriting, research and study tools in one workspace, for students and academics.
+
+2M+ academics Figure from Conch's public homepage.
+
+[Read the project](https://pilotorystudio.com/work/conch-ai)[Open Conch AI](https://getconch.ai)
+
+AI sports research platform Web USA
+
+#### Nuvela AI
+
+NFL and NBA research for fantasy and player-prop decisions, with answers grounded in real data.
+
+~16,000 users Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/nuvela-ai)[Open Nuvela AI](https://nuvela.ai)
+
+Booking and business system Web India
+
+#### Dusk Angle
+
+A photography studio's website and admin system: online booking, Razorpay payments, invoices and staff roles.
+
+Live bookings and payments Live today. Open it and try it.
+
+[Read the project](https://pilotorystudio.com/work/dusk-angle)[Open Dusk Angle](https://duskangle.com)
+
+---
+
+# Nuvela AI: Paid AI Sports Research Product | Pilotory
+
+URL: https://pilotorystudio.com/work/nuvela-ai
+
+How Pilotory built Nuvela AI, an NFL and NBA research product where statistics are calculated in code before the AI explains them.
+
+AI sports research platform
+
+## Nuvela AI: a paid AI sports research product with ~16,000 users
+
+Fantasy and player-prop research where you ask in plain English and get an answer grounded in real data.
+
+Client | Sports-tech startup
+
+Market | USA
+
+Platform | Web app
+
+Status | Live, with paid plans
+
+The product
+
+### What it is
+
+Nuvela AI helps fantasy players and prop bettors decide between players. You add the players you are choosing between, and it ranks them with projections and the reasoning behind each call.
+
+[Open nuvela.ai](https://nuvela.ai)
+Building something similar? See [SaaS products](https://pilotorystudio.com/services/saas-development) and [AI agents and automation](https://pilotorystudio.com/services/ai-agents-automation), or how a dedicated team would run it on [CTO Partner](https://pilotorystudio.com/cto-partner).
+
+#### What we built
+
+- Statistics calculated in code before the AI explains them, so it never invents a number
+- Says when data is missing instead of guessing
+- Sit-or-start, player props and draft tools
+- Free and paid plans, with subscriptions
+
+~16,000 users Figure supplied by the client.
+
+Delivery process
+
+### Next project
+
+[See all our work](https://pilotorystudio.com/work/)
+
+AI writing and research platform Web Global
+
+#### Conch AI
+
+Writing, rewriting, research and study tools in one workspace, for students and academics.
+
+2M+ academics Figure from Conch's public homepage.
+
+[Read the project](https://pilotorystudio.com/work/conch-ai)[Open Conch AI](https://getconch.ai)
+
+AI learning platform Web Global
+
+#### Ilumiera AI
+
+A personal study system with an AI coach that turns PDFs, slides and lectures into a day-by-day learning path.
+
+1,000+ active students Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/ilumiera-ai)[Open Ilumiera AI](https://ilumiera.ai)
+
+Booking and business system Web India
+
+#### Dusk Angle
+
+A photography studio's website and admin system: online booking, Razorpay payments, invoices and staff roles.
+
+Live bookings and payments Live today. Open it and try it.
+
+[Read the project](https://pilotorystudio.com/work/dusk-angle)[Open Dusk Angle](https://duskangle.com)
+
+---
+
+# How We Work: Process and Commitments | Pilotory
+
+URL: https://pilotorystudio.com/how-we-work
+
+A written scope, a working demo every week, a person reviewing every release, and code in your own repository from day one.
+
+Delivery process
+
+## A clear process, and progress you can see every week
+
+A written scope before any code. A working demo every week. Tested releases. Everything in your name from the first day.
+
+A 30-minute call. Pricing and terms are shared on the call.
+
+Before code | Scope in writing
+
+Every week | A working demo
+
+Every release | Reviewed by a person
+
+From day one | Your repository, your accounts
+
+Delivery process
+
+### Four stages, and what you receive at each one
+
+Every engagement moves through the same four stages.
+
+- 1
+
+#### Discover
+
+We learn the business, the user and the one problem the first version must solve, then decide what stays out.
+You receive A written brief with scope, risks and plan
+
+- 2
+
+#### Build
+
+Design and development in short cycles, with a working demo you can click every week.
+You receive A weekly demo, and the code in your own repository
+
+- 3
+
+#### Automate
+
+Payments, emails, admin tools and AI features wired in, tested, and monitored so nothing fails quietly.
+You receive An admin panel, and alerts when something breaks
+
+- 4
+
+#### Grow
+
+Launch, watch how real people use it, and keep improving it. On CTO Partner, this stage does not end.
+You receive Launch analytics, and a plan for what comes next
+
+Your team
+
+### A dedicated team, with one lead accountable for the result
+
+Developers, design and testing, led by a delivery lead you can reach directly.
+
+#### Delivery lead
+
+Sets the roadmap with you, makes the technical decisions and answers for the result. Your single point of contact.
+
+#### Developers
+
+Front end, back end and mobile. They build the product and keep it running.
+
+#### Design
+
+Product and interface design, from first flows to finished screens.
+
+#### Testing
+
+AI-assisted testing on every release, and a person signs off before anything ships.
+
+Quality
+
+### Nothing reaches your users untested
+
+The checks every release passes before it ships.
+
+#### AI-assisted testing on every release
+
+Automated checks and AI-driven test runs go through the product before each release.
+
+#### Code review
+
+A second developer reads every change before it is merged.
+
+#### Staging before production
+
+Changes are checked on a separate copy of the product, with its own data, before real users see them.
+
+#### A person signs off
+
+The tools run the checks. A member of the team decides whether a release ships.
+
+#### Backups with a tested restore
+
+A backup counts once it has been restored. We restore one before launch.
+
+#### Alerts from day one
+
+Error tracking and uptime checks tell the team about a problem before a customer does.
+
+Security and ownership
+
+### You can leave at any point with everything that was built
+
+#### Yours from the first day
+
+- The code repository is in your account
+
+- Cloud, database, domain and payment accounts are in your name
+
+- Intellectual property is assigned to you in the contract
+
+- An NDA is signed before you share anything, if you ask
+
+#### How we handle access
+
+- We work with access you grant and can remove
+
+- Secret keys stay in server-side settings, never in front-end code or chat tools
+
+- Each user of your product sees only their own data, tested with separate accounts
+
+- A full handover of code, accounts and documents when the work ends
+
+Communication
+
+### Remote-first, working across time zones
+
+We work with businesses worldwide and plan around your time zone.
+
+#### Every day
+
+A shared channel for questions and quick decisions. We reply within one working day.
+
+#### Every week
+
+A call and a demo at a time that suits you, with a short written update in plain English.
+
+#### Every month
+
+A review of what shipped, what is next, and what it means for your business.
+
+#### Any time zone
+
+Written updates mean a decision never has to wait for a meeting.
+
+Month one
+
+### Your first 30 days
+
+What a typical first month on CTO Partner looks like.
+
+[How CTO Partner works](https://pilotorystudio.com/cto-partner)
+
+- Day 0
+
+#### The call
+
+Thirty minutes on video. We agree what matters most and whether CTO Partner or a fixed project fits.
+
+- Day 1
+
+#### Kickoff
+
+Scope in writing. NDA signed if you asked for one. You meet your team and your delivery lead.
+
+- Days 2 to 3
+
+#### Access and ownership
+
+The repository and the accounts are set up in your name. We get access. You keep ownership.
+
+- First week
+
+#### Priorities, written down
+
+What we build this month, in what order, and what we leave out for now.
+
+- Every week
+
+#### A working demo
+
+Something you can click through, with a short written update in plain English. Each release is tested and reviewed by a person before it ships.
+
+- Day 30
+
+#### Month review
+
+What shipped, what is next, and the plan for month two. From here the engagement runs month to month.
+
+This is what a typical first month looks like. Dates move with your scope, and we agree them in writing in week one.
+
+Why Pilotory
+
+### Questions, answered plainly
+
+About working together day to day.
+
+[Ask us something else](https://pilotorystudio.com/contact)
+
+**I am not technical. Will I follow what is happening?**
+
+Yes. Each week you get a working demo you can click through and a short written update in plain English.
+
+**How do we communicate?**
+
+A shared channel for day-to-day questions, a weekly call at a time that suits you, and a short written update with every weekly demo. We reply within one working day.
+
+**What is AI-assisted QA?**
+
+Automated checks and AI-driven test runs on every release. A person reviews the result and signs off before anything ships.
+
+**Who owns the code and the idea?**
+
+You do. The code lives in your repository from the first day, accounts are in your name, and the intellectual property is assigned to you in the contract. We sign an NDA on request.
+
+**Can I stop?**
+
+Yes. CTO Partner runs month to month and you can cancel with 30 days' notice. You own the code, and you keep everything that has been built.
+
+---
+
+# About Pilotory: Software and AI Technology Company
+
+URL: https://pilotorystudio.com/company
+
+Pilotory designs, builds and runs software through dedicated teams that stay after launch. Remote-first, working with businesses worldwide.
+
+About Pilotory
+
+## The team behind your technology
+
+Pilotory is a software and AI technology company that designs, builds and runs digital products. We are remote-first and work with businesses worldwide.
+
+A 30-minute call. Pricing and terms are shared on the call.
+
+Why Pilotory exists
+
+### You run the business. We run the technology.
+
+Most businesses now depend on software, and most cannot justify a technology department. We exist so they do not have to build one.
+
+A freelancer is one person. An agency delivers a project and leaves at launch. Neither is accountable for what happens in month six, when the product needs a fix, a new feature and someone to decide which comes first.
+
+Pilotory works as a dedicated team — developers, design and testing — with a delivery lead who answers for the result. The team plans the work, builds it and keeps it running, month after month, and you own everything it makes.
+
+Principles
+
+### What we believe
+
+#### Own the outcome
+
+We are accountable for whether the product works for your business, not for hours logged or tickets closed. One delivery lead answers for the result.
+
+#### Show working software every week
+
+Progress is something you can click through. A demo and a short written update arrive every week, in plain English.
+
+#### The client owns everything
+
+Code, accounts, data and intellectual property are yours from the first day. If you leave, all of it leaves with you.
+
+How we are organised
+
+### Dedicated teams, each with the roles a product needs
+
+Every team follows the same process: written scope, weekly demo, tested releases.
+
+[How we work](https://pilotorystudio.com/how-we-work)
+
+#### Delivery lead
+
+Sets the roadmap with you, makes the technical decisions and answers for the result. Your single point of contact.
+
+#### Developers
+
+Front end, back end and mobile. They build the product and keep it running.
+
+#### Design
+
+Product and interface design, from first flows to finished screens.
+
+#### Testing
+
+AI-assisted testing on every release, and a person signs off before anything ships.
+
+Where we work
+
+### Remote-first, working across time zones
+
+We work with businesses worldwide and plan around your time zone, not ours.
+
+#### A weekly call
+
+At a time that suits you, with a working demo you can click through.
+
+#### A shared channel
+
+For questions and quick decisions. We reply within one working day.
+
+#### Written updates
+
+A short update in plain English with every demo, so a decision never waits for a meeting.
+
+Our work
+
+### Products real people use
+
+Every product here was built by Pilotory and is live.
+
+[See all our work](https://pilotorystudio.com/work/)
+
+AI writing and research platform Web Global
+
+#### Conch AI
+
+Writing, rewriting, research and study tools in one workspace, for students and academics.
+
+2M+ academics Figure from Conch's public homepage.
+
+[Read the project](https://pilotorystudio.com/work/conch-ai)[Open Conch AI](https://getconch.ai)
+
+AI sports research platform Web USA
+
+#### Nuvela AI
+
+NFL and NBA research for fantasy and player-prop decisions, with answers grounded in real data.
+
+~16,000 users Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/nuvela-ai)[Open Nuvela AI](https://nuvela.ai)
+
+AI learning platform Web Global
+
+#### Ilumiera AI
+
+A personal study system with an AI coach that turns PDFs, slides and lectures into a day-by-day learning path.
+
+1,000+ active students Figure supplied by the client.
+
+[Read the project](https://pilotorystudio.com/work/ilumiera-ai)[Open Ilumiera AI](https://ilumiera.ai)
+
+Why Pilotory
+
+---
+
+# Contact Pilotory: Book a Call or Email
+
+URL: https://pilotorystudio.com/contact
+
+Book a 30-minute call with Pilotory, email the team, or write a short note about what you need. We reply within one working day.
+
+Contact
+
+## Talk to Pilotory
+
+Book a call, email us, or message us on WhatsApp. A person reads every message, and we reply within one working day.
+
+### Book a call
+
+Thirty minutes on video, at a time you pick. Pricing and terms are shared on the call.
+
+Choose a time
+
+### Email admin@pilotorystudio.com We reply within one working day. Write to us
+[### WhatsApp +91 734 001 4935 Opens a chat with a short message filled in. Start a chat](https://wa.me/917340014935?text=Hi%20Pilotory%2C%20I%27d%20like%20to%20talk%20about%20a%20project.)
+
+Write to us
+
+### Or write a short note
+
+A few taps and two fields. We write the note for you, and you send it from your own email app.
+
+#### What happens next
+
+- You press send in your email app. Nothing reaches us until you do.
+
+- A person reads it and replies within one working day.
+
+- We set up a 30-minute call if it helps.
+
+- If there is a fit, you get the scope in writing before any work starts.
+
+- You own the code
+- NDA on request
+- No obligation
+
+Questions
+
+### Questions, answered plainly
+
+Before you get in touch.
+
+[How we work](https://pilotorystudio.com/how-we-work)
+
+**What happens on the first call?**
+
+Thirty minutes on video. We cover your business, what is worth building first, the main risks, and whether CTO Partner or a fixed project fits. Pricing and terms are shared on the call.
+
+**Who owns the code and the idea?**
+
+You do. The code lives in your repository from the first day, accounts are in your name, and the intellectual property is assigned to you in the contract. We sign an NDA on request.
+
+**Where do you work, and with whom?**
+
+We are remote-first and work with businesses worldwide. We plan around your time zone: a weekly call at a time that suits you, a shared channel for quick questions, and a written update with every demo.
+
+---
+
+# Privacy Policy | Pilotory
+
+URL: https://pilotorystudio.com/privacy
+
+What the Pilotory website keeps, what it sends, and what happens when you book a call or email us. Analytics only with your consent. No advertising.
+
+Legal
+
+## Privacy policy
+
+What this website keeps, what it sends, and what happens when you book a call or email us.
+
+Last updated: 15 December 2026
+
+On this page
+
+Who we are
+The short version
+What stays in your browser
+What the site sends to us
+Analytics and your consent
+Booking a call
+Email and the contact form
+The assistant and the tools
+How we use information
+Other companies involved
+How long we keep it
+Your choices and rights
+Changes and contact
+
+### Who we are
+
+This website, pilotorystudio.com, is run by Pilotory, a software and AI technology company. In this policy “we” and “us” mean Pilotory, and “the site” means pilotorystudio.com.
+
+Questions about this policy or about your information: admin@pilotorystudio.com.
+
+### The short version
+
+- The site has no advertising trackers. Google Analytics runs only if you accept it in the consent banner. Until you do, nothing is sent to Google.
+
+- On your first visit the site remembers how you arrived (for example the link or campaign you came from) and gives your browser a random reference. It does not read your name, email address or phone number.
+
+- If you book a call, Calendly collects the details you type into the booking form.
+
+- If you email us, we receive what you send.
+
+- We use what we receive to reply to you and to understand which pages and campaigns bring enquiries. We do not sell it.
+
+### What stays in your browser
+
+The site's own features use your browser's storage, not cookies. Google Analytics sets cookies, and only after you accept it. You can clear all of it at any time in your browser settings.
+
+Name | What it holds | How long
+
+pilotory_ft | Your first visit: a random reference, the date, the site you came from, the page you landed on, and any campaign tags in the link (utm_ tags, fbclid) | 90 days, then replaced
+
+pilotory_seen | Today's date, so a visit is counted once a day | Until overwritten
+
+pilotory_asst | Whether you hid the assistant button | Until you clear it
+
+pilotory_note | A short summary of your answers in the assistant or a tool, carried to the booking section | This tab only. Removed when read
+
+pilotory_src | Used by an earlier version of this site to remember a campaign source. Read once if present | This tab only
+
+pilotory_consent | Your answer in the analytics banner: accepted or declined | Until you change it or clear it
+
+_ga, _ga_… (cookies) | Set by Google Analytics, only after you accept: a random number that tells one browser from another | Up to 2 years, or until you decline
+
+### What the site sends to us
+
+The site runs one small first-party script. It sends short messages to Pilotory's own lead system, which is hosted on Supabase. Each message carries the random reference and the first-visit record described above, plus whether you are on a phone or a computer. It is sent:
+
+- once a day when you visit;
+
+- when you select a link to the booking section;
+
+- when you start or finish the first-version planner or the AI-built app check. A finished tool also sends the answers you picked and the result. These are multiple-choice answers, not free text;
+
+- when you complete a booking. Calendly tells the page a booking was made, and the page passes on Calendly's reference for it so the booking can be matched to the first-visit record.
+
+If your browser sends a Do Not Track signal, none of these messages are sent.
+
+### Analytics and your consent
+
+We would like to know which pages are useful and which are not. For that the site can use Google Analytics 4, a service of Google. It is off until you say yes.
+
+- On your first visit a small banner asks whether you accept analytics. “Decline” and “Accept” carry the same weight, and the site works the same either way.
+
+- Until you accept, the Google Analytics script is not loaded, no analytics cookie is set and nothing about your visit is sent to Google. This is the same for every visitor, in every country.
+
+- If you accept, Google Analytics sets its cookies and receives the pages you view, how you reached the site, your approximate location (derived from your IP address, which Google Analytics does not store), and your browser and device type.
+
+- We use it for statistics about the site only. We do not use it for advertising, and the advertising settings in Google's Consent Mode (ad_storage, ad_user_data, ad_personalization) stay denied.
+
+- You can change your mind at any time with “Cookie settings” at the bottom of every page. If you decline after accepting, the site stops sending data and removes the Google Analytics cookies.
+
+- If your browser sends a Do Not Track or Global Privacy Control signal, we treat that as “Decline” and the banner is not shown.
+
+Google processes this information on our behalf and may do so on servers outside your country. Google's own explanation is in its [privacy policy](https://policies.google.com/privacy).
+
+### Booking a call
+
+The booking calendar is provided by Calendly and loads from Calendly's servers when you reach the booking section. Calendly collects what you enter (such as your name, email address and answers to the booking questions) and may set its own cookies. Its use of that information is covered by [Calendly's privacy notice](https://calendly.com/legal/privacy-notice).
+
+When the calendar opens, the page passes along the option you picked on this site, a summary of a tool or assistant result if you used one, and your first-visit source, so the team has context before the call.
+
+After you book, we use the details you gave to send the invite, hold the call and follow up about your enquiry.
+
+### Email and the contact form
+
+Email links open your own email app. We receive your address and whatever you write, and we use them to reply.
+
+The form on the contact page does not send anything to this website. It writes your note and opens it in your email app, and you choose whether to send it. Nothing you type in the form is stored on the site.
+
+WhatsApp links open a chat with Pilotory's business number in WhatsApp, with a short message filled in that you can edit before sending. WhatsApp is operated by Meta, and [WhatsApp's privacy policy](https://www.whatsapp.com/legal/privacy-policy) applies to the chat. We see your phone number, your profile name and what you write.
+
+### The assistant and the tools
+
+The Pilotory Assistant is a scripted guide. It is not an AI model, it has no server, and it does not record what you select. If you go on to book a call or to email us, a summary of your answers is added to the booking note or the message so you do not have to repeat them.
+
+The first-version planner and the AI-built app check run in your browser. Their multiple-choice answers and results are sent to the lead system as described above.
+
+### How we use information
+
+- To reply to your enquiry, hold the call you booked and, if you ask us to, prepare a scope or an agreement.
+
+- To understand which pages and campaigns bring enquiries, so we can improve the site.
+
+- To keep the site secure and working.
+
+We rely on your request, on our legitimate interest in running and improving our business, and on your consent where the law asks for it. We do not sell personal information, and we do not use it for advertising profiles.
+
+### Other companies involved
+
+We share information only with the service providers that help us run the site and answer you:
+
+- Supabase hosts the lead system that receives the messages described above.
+
+- Calendly provides the booking calendar.
+
+- Our email provider delivers and stores the email you send us.
+
+- Our web host delivers the pages and, like any web host, processes your IP address to do so.
+
+- Google provides Google Analytics, only for visitors who accept it.
+
+Pilotory works with businesses worldwide, and these providers may process information in countries other than yours. We use established providers and share no more than each one needs.
+
+### How long we keep it
+
+The first-visit record in your browser is replaced after 90 days. Google Analytics keeps visit data for the period set in our Google Analytics account, which is 14 months at most. We keep enquiry, booking and email records for as long as we are in conversation with you, and for up to 24 months after our last contact, unless a contract with you or the law requires us to keep them longer. You can ask us to delete them sooner.
+
+### Your choices and rights
+
+- Clear this site's storage in your browser settings to remove everything listed under “What stays in your browser”.
+
+- Turn on Do Not Track in your browser to stop the site's messages to the lead system.
+
+- Choose “Decline” in the analytics banner, or open “Cookie settings” at the bottom of any page, to keep Google Analytics off.
+
+- Ask us what we hold about you, or ask us to correct it, delete it or stop using it, by emailing admin@pilotorystudio.com. We answer within 30 days.
+
+Depending on where you live, the law may give you further rights over your personal information, including the right to complain to your local data protection authority. We will respect those rights wherever you are.
+
+This site is for businesses and is not directed at children.
+
+### Changes and contact
+
+If this policy changes, the new version will be posted here with its date. If we add another analytics tool or any advertising tag in future, this policy will be updated first, and we will ask for your consent.
+
+Contact: admin@pilotorystudio.com, or use the [contact page](https://pilotorystudio.com/contact).
+
+Talk to Pilotory
+
+### Have a project in mind?
+
+A 30-minute call. Pricing and terms are shared on the call.
+
+---
+
+# Website Terms | Pilotory
+
+URL: https://pilotorystudio.com/terms
+
+Terms for using the Pilotory website: what the site is, how the tools should be read, and where the real agreement lives.
+
+Legal
+
+## Website terms
+
+These terms cover this website. Any work we do for you is covered by a separate written agreement.
+
+Last updated: 15 December 2026
+
+On this page
+
+About this site
+Our services and your agreement
+Pricing
+Tools and the assistant
+Our work and other content
+Using the site
+Other services the site uses
+Liability
+Changes and contact
+
+### About this site
+
+pilotorystudio.com is run by Pilotory, a software and AI technology company. These terms cover your use of the site. By using it you agree to them. If you do not agree, please do not use the site.
+
+### Our services and your agreement
+
+The site describes what Pilotory offers. It is not an offer that can be accepted by using the site, booking a call or sending a message.
+
+Work starts only after both sides sign a written agreement. That agreement sets out the scope, the price, who owns what, confidentiality, notice, exit and the law that governs it. If the agreement and this site say different things, the agreement applies.
+
+Commitments described on the site, such as code in your own repository, assignment of intellectual property and an NDA on request, take effect through that agreement.
+
+### Pricing
+
+This site does not publish prices. Pricing and terms are shared on the call and set out in your written agreement.
+
+“First month on us” applies to CTO Partner on the terms in your signed agreement. After the first month the engagement runs month to month, and it can be ended with 30 days' notice.
+
+Third-party costs such as hosting, AI usage, paid APIs and app-store fees are billed at cost in your own accounts. Fixed projects are priced by written quote.
+
+### Tools and the assistant
+
+The first-version planner, the AI-built app check and the Pilotory Assistant give general guidance based on the options you select. They are a starting point for a conversation.
+
+- A planner result is an early estimate, not a quote or a delivery date.
+
+- An app-check result reflects your own answers. It is not a security audit, and a clear result does not mean an app is secure.
+
+- The fix prompts are suggestions. Test any change before you rely on it.
+
+- The assistant is automated and scripted. It cannot agree prices, timelines or terms on Pilotory's behalf.
+
+### Our work and other content
+
+The text and design of this site belong to Pilotory. Product names, logos and screenshots on the work pages belong to their owners and are shown to describe work done.
+
+Figures on the work pages are given with their source: a product's own public page, or the client. Statistics credited to other organisations come from the linked sources. We link to them so you can check them, and we are not responsible for the content of other sites.
+
+We try to keep the site accurate and up to date, and we correct mistakes when we find them. Tell us if you spot one.
+
+### Using the site
+
+- Do not try to break, overload or gain unauthorised access to the site or the systems behind it.
+
+- Do not use automated tools to submit bookings or messages.
+
+- Do not send us information you have no right to share. Ask for an NDA before sharing anything confidential.
+
+### Other services the site uses
+
+Booking is provided by Calendly, and links to live products and research open other organisations' websites. Their own terms and privacy policies apply when you use them.
+
+### Liability
+
+The site is provided for general information, as it is. Nothing on it is legal, financial or security advice, and you should not rely on it in place of advice about your own situation.
+
+As far as the law allows, Pilotory is not liable for loss that results from using the site or relying on its content. Nothing in these terms limits any liability that cannot be limited by law. Our responsibilities for client work are set out in the written agreement for that work.
+
+### Changes and contact
+
+We may update these terms. The current version is always on this page, with its date.
+
+How we handle personal information is described in the [privacy policy](https://pilotorystudio.com/privacy).
+
+Contact: admin@pilotorystudio.com, or use the [contact page](https://pilotorystudio.com/contact).
+
+Talk to Pilotory
+
+---
+
+# Contact
+
+- Email: admin@pilotorystudio.com
+- Book a 30-minute call: https://calendly.com/pilotory/clarity
+- WhatsApp: +91 734 001 4935
+- Contact page: https://pilotorystudio.com/contact
