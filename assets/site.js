@@ -30,7 +30,7 @@ const CONFIG = {
   GA4_ID: "G-TTJJVTEWNE",
 };
 // Every internal address comes from the ROUTES table in build.py (clean, extensionless addresses in a launch build).
-const ROUTES = {"home": "", "cto": "cto-partner", "pricing": "engagement-models", "pricing-fixed": "engagement-models#fixed", "models": "engagement-models", "contact": "contact", "book": "contact#book", "styleguide": "work/", "services": "services/", "svc-apps": "services/web-mobile-apps", "svc-saas": "services/saas-development", "svc-ai": "services/ai-agents-automation", "svc-rescue": "services/ai-app-rescue", "svc-rescue-check": "services/ai-app-rescue#check", "svc-mvp": "services/mvp-development", "svc-mvp-planner": "services/mvp-development#plan", "work": "work/", "case-dusk": "work/dusk-angle", "case-nuvela": "work/nuvela-ai", "case-conch": "work/conch-ai", "case-ilumiera": "work/ilumiera-ai", "how": "how-we-work", "company": "company", "privacy": "privacy", "terms": "terms"};
+const ROUTES = {"home": "", "cto": "cto-partner", "pricing": "engagement-models", "pricing-fixed": "engagement-models#fixed", "models": "engagement-models", "contact": "contact", "book": "contact#book", "styleguide": "work/", "services": "services/", "svc-apps": "services/web-mobile-apps", "svc-saas": "services/saas-development", "svc-ai": "services/ai-agents-automation", "svc-rescue": "services/ai-app-rescue", "svc-rescue-check": "services/ai-app-rescue#check", "svc-mvp": "services/mvp-development", "svc-mvp-planner": "services/mvp-development#plan", "work": "work/", "case-dusk": "work/dusk-angle", "case-nuvela": "work/nuvela-ai", "case-conch": "work/conch-ai", "case-ilumiera": "work/ilumiera-ai", "how": "how-we-work", "company": "company", "privacy": "privacy", "terms": "terms", "hire": "hire-developers", "dedicated": "dedicated-development-team", "caas": "cto-as-a-service", "fva": "freelancer-vs-agency", "mvp-cost": "mvp-cost", "cofounder": "technical-co-founder-alternative", "startups": "software-development-for-startups", "small-biz": "software-development-for-small-business", "svc-chatbot": "services/ai-chatbot-development", "insights": "insights/", "ins-fix-lovable": "insights/fix-lovable-app", "ins-vibe": "insights/vibe-coding-rescue", "ins-security": "insights/ai-built-app-security-checklist", "ins-tools": "insights/lovable-vs-bolt-vs-cursor-vs-replit-vs-v0", "ins-choose": "insights/how-to-choose-a-software-development-company", "ins-cto": "insights/fractional-cto-vs-cto-as-a-service", "ins-mvp-time": "insights/how-long-does-it-take-to-build-an-mvp", "ins-own": "insights/who-owns-the-code", "ins-agent-chatbot": "insights/ai-agent-vs-chatbot", "ins-agent-cost": "insights/ai-agent-development-cost", "loc-uae": "locations/dubai-uae", "loc-india": "locations/india", "loc-usa": "locations/usa", "ownership": "how-we-work#ownership"};
 const HAS_WA = !!CONFIG.WHATSAPP_NUMBER;
 // The CRM call and the Calendly embed run only on the real domain,
 // so previews and copies never write to the live CRM.
@@ -446,7 +446,7 @@ function mountCalendly() {
     if (loading) return loading;
     loading = new Promise((ok, fail) => {
       const l = document.createElement("link"); l.rel = "stylesheet"; l.href = ROOT + "assets/assistant.css?v=eef4a8d9f0"; document.head.appendChild(l);
-      const s = document.createElement("script"); s.src = ROOT + "assets/assistant.js?v=26be47d081"; s.onload = ok; s.onerror = fail; document.head.appendChild(s);
+      const s = document.createElement("script"); s.src = ROOT + "assets/assistant.js?v=d4c18473f5"; s.onload = ok; s.onerror = fail; document.head.appendChild(s);
     });
     return loading;
   }
@@ -481,7 +481,9 @@ $$("[data-scrollcue]").forEach(w => {
   const go = key => { location.href = to(key); };
   const PAGES = [["CTO Partner", "cto"], ["Engagement models", "models"], ["Work", "work"], ["Conch AI case study", "case-conch"], ["Dusk Angle case study", "case-dusk"], ["Nuvela AI case study", "case-nuvela"], ["Ilumiera AI case study", "case-ilumiera"],
     ["Services", "services"], ["Web and mobile apps", "svc-apps"], ["SaaS products", "svc-saas"], ["AI agents and automation", "svc-ai"],
-    ["Rescue for AI-built apps", "svc-rescue"], ["MVPs", "svc-mvp"], ["How we work", "how"], ["Company", "company"], ["Contact", "contact"], ["Home", "home"], ["Privacy", "privacy"], ["Terms", "terms"]];
+    ["Rescue for AI-built apps", "svc-rescue"], ["MVPs", "svc-mvp"], ["AI chatbots", "svc-chatbot"],
+    ["Insights", "insights"], ["Hire developers", "hire"], ["Dedicated development team", "dedicated"], ["CTO as a service", "caas"],
+    ["Freelancer vs agency vs dedicated team", "fva"], ["MVP cost", "mvp-cost"], ["Fixing a Lovable app", "ins-fix-lovable"], ["How we work", "how"], ["Company", "company"], ["Contact", "contact"], ["Home", "home"], ["Privacy", "privacy"], ["Terms", "terms"]];
   function build() {
     items = [{ t: "Book a call with Pilotory", k: "Action", run: () => { if ($("#book")) { location.hash = "book"; $("#book").scrollIntoView(); } else go("book"); } }];
     if (HAS_WA) items.push({ t: "Chat on WhatsApp", k: "Action", run: () => window.open(waUrl(waText()), "_blank", "noopener") });
