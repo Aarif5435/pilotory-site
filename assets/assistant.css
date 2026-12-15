@@ -1,0 +1,37 @@
+/* Pilotory Assistant panel. Loaded on demand by site.js together with assistant.js.
+   The launcher button is styled in site.css (section 29). Uses the site tokens. */
+.asst { position: fixed; right: max(20px, env(safe-area-inset-right, 0px)); bottom: 20px; z-index: 60; width: min(400px, calc(100vw - 32px)); max-height: min(680px, calc(100dvh - 96px)); display: grid; grid-template-rows: auto minmax(0, 1fr) auto auto; background: var(--night-2); color: var(--ink); border: 1px solid var(--line-2); border-radius: var(--r); box-shadow: 0 24px 64px rgba(2, 4, 12, .6); overflow: hidden; color-scheme: dark;
+  --fg: var(--ink); --bg: var(--night-2); --muted: var(--mute-d); --rule: var(--line-d); --ph: var(--amber); --focus: var(--amber); }
+.asst-head { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; padding: 12px 8px 12px 16px; border-bottom: 1px solid var(--line-d); background: var(--night-3); }
+.asst-head p { display: grid; line-height: 1.25; }
+.asst-head b { font-weight: 700; font-family: var(--head); }
+.asst-head span { font: 500 var(--t-xs)/1.4 var(--mono); color: var(--mute-d); }
+.asst-x { width: 44px; height: 44px; display: grid; place-items: center; border-radius: var(--r); color: var(--mute-d); }
+.asst-x:hover { color: var(--ink); background: var(--surface); }
+.asst-log { overflow-y: auto; padding: 16px; display: grid; gap: 14px; align-content: start; overscroll-behavior: contain; }
+.asst-msg { max-width: 92%; }
+.asst-msg p { line-height: 1.45; font-size: .9375rem; }
+.asst-msg a { color: var(--amber); text-underline-offset: 3px; }
+.asst-who { display: block; font: 500 .6875rem/1.4 var(--mono); color: var(--mute-d); margin-bottom: 3px; }
+.asst-msg--you { justify-self: end; text-align: right; }
+.asst-msg--you p { display: inline-block; text-align: left; background: var(--night-3); border: 1px solid var(--line-2); border-radius: var(--r); padding: 8px 12px; }
+.asst-opts { display: grid; gap: 6px; padding: 12px 16px; border-top: 1px solid var(--line-d); max-height: 46dvh; overflow-y: auto; }
+.asst-opt { display: grid; gap: 1px; align-content: center; min-height: 44px; padding: 8px 12px; text-align: left; text-decoration: none; color: var(--ink); border: 1px solid var(--line-2); border-radius: var(--r); font-size: .9375rem; transition: border-color var(--dur) var(--ease), background-color var(--dur) var(--ease); }
+.asst-opt b { font-weight: 500; }
+.asst-opt small { font-size: .8125rem; color: var(--mute-d); line-height: 1.4; }
+.asst-opt:hover { border-color: var(--ink); background: var(--surface); }
+.asst-opt--primary { background: var(--amber); border-color: var(--amber); color: #fff; }
+.asst-opt--primary small { color: #E0E2FF; }
+.asst-opt--primary:hover { background: var(--amber-hi); border-color: var(--amber-hi); }
+.asst-opt--quiet { border-style: dashed; color: var(--mute-d); }
+.asst-foot { display: flex; justify-content: space-between; gap: 16px; padding: 0 16px 6px; }
+.asst-link { min-height: 44px; display: inline-flex; align-items: center; font-size: .8125rem; color: var(--mute-d); text-decoration: underline; text-underline-offset: 3px; }
+.asst-link:hover { color: var(--ink); }
+.asst :focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+@media (max-width: 860px) {
+  .asst { right: 0; left: 0; bottom: 0; width: auto; max-height: min(86dvh, 720px); border-radius: var(--r) var(--r) 0 0; border-width: 1px 0 0; padding-bottom: env(safe-area-inset-bottom, 0px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .asst:not([hidden]) { animation: asst-in .22s var(--ease); }
+  @keyframes asst-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+}
