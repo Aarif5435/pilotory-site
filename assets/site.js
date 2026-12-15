@@ -26,7 +26,11 @@ const CONFIG = {
   // The site-lead function accepts "event", "tool" and "booked" today. Set true only after it
   // accepts {type:"lead"} and the founders approve storing form leads.
   LEAD_POST_ENABLED: false,
+  // Google Analytics 4 measurement id. Empty = no analytics and no consent banner (GA4_ID in build.py).
+  GA4_ID: "G-TTJJVTEWNE",
 };
+// Every internal address comes from the ROUTES table in build.py (clean, extensionless addresses in a launch build).
+const ROUTES = {"home": "", "cto": "cto-partner", "pricing": "engagement-models", "pricing-fixed": "engagement-models#fixed", "models": "engagement-models", "contact": "contact", "book": "contact#book", "styleguide": "work/", "services": "services/", "svc-apps": "services/web-mobile-apps", "svc-saas": "services/saas-development", "svc-ai": "services/ai-agents-automation", "svc-rescue": "services/ai-app-rescue", "svc-rescue-check": "services/ai-app-rescue#check", "svc-mvp": "services/mvp-development", "svc-mvp-planner": "services/mvp-development#plan", "work": "work/", "case-dusk": "work/dusk-angle", "case-nuvela": "work/nuvela-ai", "case-conch": "work/conch-ai", "case-ilumiera": "work/ilumiera-ai", "how": "how-we-work", "company": "company", "privacy": "privacy", "terms": "terms"};
 const HAS_WA = !!CONFIG.WHATSAPP_NUMBER;
 // The CRM call and the Calendly embed run only on the real domain,
 // so previews and copies never write to the live CRM.
@@ -36,7 +40,8 @@ const $ = (s, r) => (r || document).querySelector(s);
 const $$ = (s, r) => [...(r || document).querySelectorAll(s)];
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const state = { stage: "", summary: "", plan: "" };
-const ROOT = document.body.dataset.root || "";   // relative prefix to the site root, set by the build
+const ROOT = document.body.dataset.root || "";   // prefix to the site root, set by the build ("/" in a launch build)
+const to = k => ROOT + ROUTES[k];
 // 404 page on the live domain sets <base href="/">; keep same-page links on the page.
 if (document.querySelector("base")) document.querySelectorAll('a[href^="#"]').forEach(a => a.setAttribute("href", location.pathname + location.search + a.getAttribute("href")));
 // booking state, declared early because the configurator updates the booking link on load
@@ -423,6 +428,9 @@ function mountCalendly() {
   };
   $$(".filters--wall .fchip").forEach(c => c.addEventListener("click", () => { if (c.dataset.ind !== undefined) ind = c.dataset.ind; else mk = c.dataset.mk; apply(); }));
   if (reset) reset.addEventListener("click", () => { ind = ""; mk = ""; apply(); });
+  // The Industries menu links here with ?sector=N (the industry's number on the wall): show that industry's companies.
+  const sec = new URLSearchParams(location.search).get("sector");
+  if (sec !== null && $('.filters--wall .fchip[data-ind="' + sec.replace(/[^0-9]/g, "") + '"]')) { ind = sec.replace(/[^0-9]/g, ""); apply(); }
 })();
 
 /* ---------- Pilotory Assistant: launcher only. The panel (assistant.js and assistant.css)
@@ -437,20 +445,24 @@ function mountCalendly() {
   function load() {
     if (loading) return loading;
     loading = new Promise((ok, fail) => {
-      const l = document.createElement("link"); l.rel = "stylesheet"; l.href = ROOT + "assets/assistant.css"; document.head.appendChild(l);
-      const s = document.createElement("script"); s.src = ROOT + "assets/assistant.js"; s.onload = ok; s.onerror = fail; document.head.appendChild(s);
+      const l = document.createElement("link"); l.rel = "stylesheet"; l.href = ROOT + "assets/assistant.css?v=eef4a8d9f0"; document.head.appendChild(l);
+      const s = document.createElement("script"); s.src = ROOT + "assets/assistant.js?v=26be47d081"; s.onload = ok; s.onerror = fail; document.head.appendChild(s);
     });
     return loading;
   }
   document.addEventListener("click", e => {
     const b = e.target.closest("[data-asst-open]"); if (!b) return;
-    load().then(() => window.PilotoryAssistant.open(b), () => { loading = null; location.href = ROOT + "contact.html"; });
+    load().then(() => window.PilotoryAssistant.open(b), () => { loading = null; location.href = to("contact"); });
   });
   const hide = $("#asstHide");
   if (hide) hide.addEventListener("click", () => {
     launch.hidden = true; try { localStorage.setItem(KEY, "hidden"); } catch (e) {}
     if (window.PilotoryAssistant) window.PilotoryAssistant.close();
   });
+  // At the very bottom of the page the launcher would sit on top of the footer's Privacy, Terms and Assistant links.
+  // It steps aside while that row is on screen; the footer has its own "Pilotory Assistant" link.
+  const legal = $(".gf-legal");
+  if (launch && legal && "IntersectionObserver" in window) new IntersectionObserver(es => launch.classList.toggle("is-away", es[0].isIntersecting)).observe(legal);
   // Warm the files when the pointer reaches the launcher, so the first open feels instant.
   if (launch) launch.addEventListener("pointerenter", load, { once: true });
 })();
@@ -466,12 +478,12 @@ $$("[data-scrollcue]").forEach(w => {
    A native <dialog>, so focus is held inside it and Escape closes it. */
 (() => {
   let dlg, input, list, items = [], shown = [], sel = 0, opener = null;
-  const go = path => { location.href = ROOT + path; };
-  const PAGES = [["CTO Partner", "cto-partner.html"], ["Engagement models", "engagement-models.html"], ["Work", "work/index.html"], ["Conch AI case study", "work/conch-ai.html"], ["Dusk Angle case study", "work/dusk-angle.html"], ["Nuvela AI case study", "work/nuvela-ai.html"], ["Ilumiera AI case study", "work/ilumiera-ai.html"],
-    ["Services", "services/index.html"], ["Web and mobile apps", "services/web-mobile-apps.html"], ["SaaS products", "services/saas-development.html"], ["AI agents and automation", "services/ai-agents-automation.html"],
-    ["Rescue for AI-built apps", "services/ai-app-rescue.html"], ["MVPs", "services/mvp-development.html"], ["How we work", "how-we-work.html"], ["Company", "company.html"], ["Contact", "contact.html"], ["Home", "index.html"], ["Privacy", "privacy.html"], ["Terms", "terms.html"]];
+  const go = key => { location.href = to(key); };
+  const PAGES = [["CTO Partner", "cto"], ["Engagement models", "models"], ["Work", "work"], ["Conch AI case study", "case-conch"], ["Dusk Angle case study", "case-dusk"], ["Nuvela AI case study", "case-nuvela"], ["Ilumiera AI case study", "case-ilumiera"],
+    ["Services", "services"], ["Web and mobile apps", "svc-apps"], ["SaaS products", "svc-saas"], ["AI agents and automation", "svc-ai"],
+    ["Rescue for AI-built apps", "svc-rescue"], ["MVPs", "svc-mvp"], ["How we work", "how"], ["Company", "company"], ["Contact", "contact"], ["Home", "home"], ["Privacy", "privacy"], ["Terms", "terms"]];
   function build() {
-    items = [{ t: "Book a call with Pilotory", k: "Action", run: () => { if ($("#book")) { location.hash = "book"; $("#book").scrollIntoView(); } else go("contact.html#book"); } }];
+    items = [{ t: "Book a call with Pilotory", k: "Action", run: () => { if ($("#book")) { location.hash = "book"; $("#book").scrollIntoView(); } else go("book"); } }];
     if (HAS_WA) items.push({ t: "Chat on WhatsApp", k: "Action", run: () => window.open(waUrl(waText()), "_blank", "noopener") });
     items.push({ t: "Ask the Pilotory Assistant", k: "Action", run: () => { const b = $("[data-asst-open]"); if (b) b.click(); } });
     PAGES.forEach(([t, path]) => items.push({ t, k: "Page", run: () => go(path) }));
@@ -496,11 +508,53 @@ $$("[data-scrollcue]").forEach(w => {
   }
   function pick(i) { const it = shown[i]; if (!it) return; dlg.close(); it.run(); }
   function open(from) {
-    if (!window.HTMLDialogElement) return go("index.html");
+    if (!window.HTMLDialogElement) return go("home");
     if (!dlg) build();
     if (dlg.open) return;
     opener = from || document.activeElement; input.value = ""; sel = 0; paint(); dlg.showModal(); input.focus();
   }
   document.addEventListener("keydown", e => { if ((e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === "k") { e.preventDefault(); open(); } });
   document.addEventListener("click", e => { const b = e.target.closest("[data-cmdk-open]"); if (b) open(b); });
+})();
+
+/* ---------- analytics consent (only when the build has a GA4 id) ----------
+   The head sets Consent Mode v2 defaults to "denied" for everyone and defines window.PILOTORY_GA.
+   Nothing is requested from Google until the visitor chooses "Accept". The choice is kept in
+   localStorage "pilotory_consent" ("granted" or "denied") and can be changed from "Cookie settings" in the footer.
+   Do Not Track and Global Privacy Control count as a "no": no banner, no analytics. ---------- */
+(() => {
+  const GA = window.PILOTORY_GA;
+  if (!CONFIG.GA4_ID || !GA) return;
+  const KEY = "pilotory_consent";
+  let choice = null, bar = null, opener = null;
+  try { choice = localStorage.getItem(KEY); } catch (e) {}
+  const save = v => { choice = v; try { localStorage.setItem(KEY, v); } catch (e) {} };
+  function dropCookies() {       // remove Google Analytics cookies after a "no"
+    document.cookie.split(";").map(c => c.split("=")[0].trim()).filter(n => /^_ga/.test(n)).forEach(n => {
+      const host = location.hostname.replace(/^www\./, "");
+      ["", "; domain=" + host, "; domain=." + host].forEach(d => { document.cookie = n + "=; Max-Age=0; path=/" + d; });
+    });
+  }
+  function close() { if (bar) { bar.remove(); bar = null; document.documentElement.classList.remove("has-consent"); if (opener && opener.focus) opener.focus(); opener = null; } }
+  function decide(yes) {
+    save(yes ? "granted" : "denied");
+    if (yes) GA.load();
+    else { if (window.gtag) window.gtag("consent", "update", { analytics_storage: "denied" }); dropCookies(); }
+    close();
+  }
+  function show(from) {
+    if (bar) return;
+    opener = from || null;
+    bar = document.createElement("section");
+    bar.className = "consent"; bar.setAttribute("aria-label", "Analytics consent");
+    bar.innerHTML = '<p><b>Analytics, with your permission.</b> We would like to use Google Analytics to see which pages are useful. It sets cookies only if you accept. No advertising. <a href="' + to("privacy") + '">Privacy policy</a></p>' +
+      '<p class="consent-act"><button type="button" class="btn btn--line btn--sm" data-consent="no">Decline</button><button type="button" class="btn btn--primary btn--sm" data-consent="yes">Accept</button></p>';
+    document.body.appendChild(bar);
+    document.documentElement.classList.add("has-consent");
+    bar.addEventListener("click", e => { const b = e.target.closest("[data-consent]"); if (b) decide(b.dataset.consent === "yes"); });
+    if (from) { bar.tabIndex = -1; bar.focus(); }
+  }
+  document.addEventListener("click", e => { const b = e.target.closest("[data-consent-open]"); if (b) show(b); });
+  if (GA.off()) return;                         // Do Not Track or Global Privacy Control: treated as "no"
+  if (choice !== "granted" && choice !== "denied") show();
 })();
