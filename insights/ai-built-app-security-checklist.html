@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var l=location,p=l.pathname,d=["/insights/","/services/","/work/"],n=p.replace(/\/index\.html$/,"/").replace(/\.html$/,"");if(n.length>1&&n.slice(-1)=="/"&&d.indexOf(n)<0)n=n.slice(0,-1);if(n!==p)try{history.replaceState(history.state,"",n+l.search+l.hash)}catch(e){}})()</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is My AI-Built App Secure? A Ten-Point Check | Pilotory</title>
+<meta name="description" content="Ten checks for apps built with Lovable, Bolt, Cursor, Replit or v0, each with a one-minute test: data access, secret keys, payments, backups and more.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://pilotorystudio.com/insights/ai-built-app-security-checklist">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",functionality_storage:"granted",security_storage:"granted",wait_for_update:500});window.PILOTORY_GA={id:"G-TTJJVTEWNE",on:false,off:function(){var n=navigator;return n.doNotTrack==="1"||window.doNotTrack==="1"||n.globalPrivacyControl===true},load:function(){if(this.on||this.off())return;this.on=true;gtag("consent","update",{analytics_storage:"granted"});gtag("js",new Date());gtag("config",this.id);var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+this.id;document.head.appendChild(s)}};try{if(localStorage.getItem("pilotory_consent")==="granted")PILOTORY_GA.load()}catch(e){}</script>
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pilotory">
+<meta property="og:title" content="Is My AI-Built App Secure? A Ten-Point Check | Pilotory">
+<meta property="og:description" content="Ten checks for apps built with Lovable, Bolt, Cursor, Replit or v0, each with a one-minute test: data access, secret keys, payments, backups and more.">
+<meta property="og:url" content="https://pilotorystudio.com/insights/ai-built-app-security-checklist">
+<meta property="og:image" content="https://pilotorystudio.com/img/og/insights-ai-built-app-security-checklist.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@pilotory">
+<meta name="twitter:title" content="Is My AI-Built App Secure? A Ten-Point Check | Pilotory">
+<meta name="twitter:description" content="Ten checks for apps built with Lovable, Bolt, Cursor, Replit or v0, each with a one-minute test: data access, secret keys, payments, backups and more.">
+<meta name="twitter:image" content="https://pilotorystudio.com/img/og/insights-ai-built-app-security-checklist.jpg">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/PlusJakartaSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="/assets/site.css?v=ef92b89b4f">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Is my AI-built app secure? A ten-point check before real users","description":"Ten checks for apps built with Lovable, Bolt, Cursor, Replit or v0, each with a one-minute test: data access, secret keys, payments, backups and more.","url":"https://pilotorystudio.com/insights/ai-built-app-security-checklist","mainEntityOfPage":"https://pilotorystudio.com/insights/ai-built-app-security-checklist","datePublished":"2026-12-15","dateModified":"2026-12-15","inLanguage":"en","author":{"@type":"Organization","@id":"https://pilotorystudio.com/#organization","name":"Pilotory","url":"https://pilotorystudio.com/"},"publisher":{"@type":"Organization","@id":"https://pilotorystudio.com/#organization","name":"Pilotory","url":"https://pilotorystudio.com/"},"articleSection":"Fixing AI-built apps","isPartOf":{"@id":"https://pilotorystudio.com/#website"},"image":"https://pilotorystudio.com/img/og/insights-ai-built-app-security-checklist.jpg"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are apps built with AI tools secure?","acceptedAnswer":{"@type":"Answer","text":"Not by default. They can be made secure. The common gaps are data access rules, exposed keys and unverified payments."}},{"@type":"Question","name":"What is the most common security problem in AI-built apps?","acceptedAnswer":{"@type":"Answer","text":"Across the studies above: leaked secret keys and missing database access rules."}},{"@type":"Question","name":"What is row-level security?","acceptedAnswer":{"@type":"Answer","text":"A database rule that limits each user to their own rows. Without it, a public key can read entire tables."}},{"@type":"Question","name":"How do I know if my API keys are exposed?","acceptedAnswer":{"@type":"Answer","text":"Search the files your live app loads in the browser's developer tools. If a secret key appears there, treat it as public and replace it."}},{"@type":"Question","name":"Do I need a penetration test?","acceptedAnswer":{"@type":"Answer","text":"Later, perhaps. Start with the ten checks and a code review."}},{"@type":"Question","name":"Can the AI tool fix its own security problems?","acceptedAnswer":{"@type":"Answer","text":"It can write the fix. You still need to test it yourself with separate accounts."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pilotorystudio.com/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://pilotorystudio.com/insights/"},{"@type":"ListItem","position":3,"name":"AI-built app security check","item":"https://pilotorystudio.com/insights/ai-built-app-security-checklist"}]}</script>
+</head>
+<body data-wa="" data-page="insights" data-root="/" data-stage="">
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="tb" role="region" aria-label="Contact">
+  <div class="wrap tb-in">
+    <p class="tb-loc"><svg class="ic" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span>Clients worldwide</span><i aria-hidden="true"></i><span class="tb-tz">Working across time zones</span></p>
+    <p class="tb-links">
+      <a href="mailto:admin@pilotorystudio.com" aria-label="Email admin@pilotorystudio.com"><svg class="ic" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg><span>admin@pilotorystudio.com</span></a>
+      <a data-wa-link href="https://wa.me/917340014935?text=Hi%20Pilotory%2C%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm0 1.800a8.200 8.200 0 1 1-4.200 15.200l-.3-.2-2.900.8.8-2.800-.2-.3A8.200 8.200 0 0 1 12 3.800ZM9 7.900c.3 0 .5.100.7.500l.7 1.600c.1.300 0 .5-.1.700l-.5.600c.6 1.100 1.500 1.900 2.600 2.500l.7-.7c.2-.2.5-.2.7-.1l1.600.8c.3.100.4.400.4.600 0 .900-.8 1.600-1.700 1.600-3.200-.2-6.500-3.400-6.700-6.600 0-.800.7-1.500 1.600-1.500Z"/></svg><span>WhatsApp</span></a>
+      <a class="tb-book" href="/contact#book" data-book><svg class="ic" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="m9 15 2 2 4-4"/></svg><span>Book a call</span></a>
+    </p>
+  </div>
+</div>
+
+<header class="gh" id="hdr">
+  <div class="wrap gh-in">
+    <a class="logo" href="/" aria-label="Pilotory home"><svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true"><defs><linearGradient id="pg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4338CA"/><stop offset="1" stop-color="#14B8A6"/></linearGradient></defs><path d="M5 9a5 5 0 0 1 5-5h12a13 13 0 0 1 0 26h-5v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4Z" fill="url(#pg1)"/><path d="M13 17.6 29 10.5l-5.2 14.6-3.3-5.3Z" fill="#fff"/></svg><span>Pilotory</span></a>
+    <nav class="gn" aria-label="Main">
+      <ul class="gn-list">
+        <li class="has-mega">
+          <button class="gn-link" type="button" aria-expanded="false" aria-controls="mega-services">Services<svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="mm" id="mega-services" hidden>
+            <div class="wrap mm-in">
+              <div class="mm-cols">
+                <div class="mm-col">
+                  <p class="mm-h">Build</p>
+                  <a href="/services/web-mobile-apps"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect x="6" y="2" width="12" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></svg><span><b>Web and mobile apps</b><small>Customer apps, portals and internal tools</small></span></a>
+                  <a href="/services/saas-development"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg><span><b>SaaS products</b><small>Subscriptions, roles, billing and admin</small></span></a>
+                  <a href="/services/mvp-development"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></svg><span><b>MVPs</b><small>A first version in front of real users</small></span></a>
+                </div>
+                <div class="mm-col">
+                  <p class="mm-h">AI and automation</p>
+                  <a href="/services/ai-agents-automation"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg><span><b>AI agents</b><small>Agents built on your own data and systems</small></span></a>
+                  <a href="/services/ai-chatbot-development"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span><b>AI chatbots</b><small>Answers from your own documents, with a hand-over</small></span></a>
+                  <a href="/services/ai-agents-automation"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg><span><b>Workflow automation</b><small>Manual steps in support, sales and back office, removed</small></span></a>
+                </div>
+                <div class="mm-col">
+                  <p class="mm-h">Rescue</p>
+                  <a href="/services/ai-app-rescue"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/><circle cx="12" cy="12" r="4"/></svg><span><b>AI-built app rescue</b><small>Lovable, Bolt or Cursor apps made safe for real users</small></span></a>
+                  <a href="/services/ai-app-rescue#check"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg><span><b>Ten-question app check</b><small>See where your AI-built app stands in a few minutes</small></span></a>
+                  <a href="/insights/fix-lovable-app"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><span><b>Fixing a Lovable app</b><small>Six problems, and a one-minute test for each</small></span></a>
+                </div>
+              </div>
+              <a class="mm-feat" href="/cto-partner">
+                <p class="mm-h">Engagement model</p>
+                <b>CTO Partner</b>
+                <span>A dedicated team — developers, design and testing — that owns your technology. Your first month is on us.</span>
+                <em>How CTO Partner works<svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></em>
+              </a>
+            </div>
+            <div class="mm-foot"><div class="wrap"><a href="/services/">All services<svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a href="/engagement-models">Engagement models<svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a href="/hire-developers">Hire developers<svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a href="/dedicated-development-team">Dedicated development team<svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></div>
+          </div>
+        </li>
+        <li class="has-mega">
+          <button class="gn-link" type="button" aria-expanded="false" aria-controls="mega-industries">Industries<svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="mm" id="mega-industries" hidden>
+            <div class="wrap mm-in">
+              <div class="mm-grid">
+                <a href="/work/?sector=3#clients"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg><span><b>Education and training</b><small>Learning platforms and study tools</small></span></a>
+                <a href="/work/?sector=8#clients"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2"/><path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2"/><path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3"/><path d="M4 22h16"/><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"/><path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3"/></svg><span><b>Sports and media</b><small>Research and content products</small></span></a>
+                <a href="/work/?sector=0#clients"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></svg><span><b>Shopping and retail</b><small>Stores, marketplaces and ordering</small></span></a>
+                <a href="/work/?sector=1#clients"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M9 5v4"/><rect width="4" height="6" x="7" y="9" rx="1"/><path d="M9 15v2"/><path d="M17 3v2"/><rect width="4" height="8" x="15" y="5" rx="1"/><path d="M17 13v3"/><path d="M3 3v16a2 2 0 0 0 2 2h16"/></svg><span><b>Finance and trading</b><small>Platforms, wallets and dashboards</small></span></a>
+                <a href="/work/?sector=4#clients"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/><path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg><span><b>Health and wellness</b><small>Booking and customer apps</small></span></a>
+                <a href="/work/?sector=5#clients"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg><span><b>Travel and mobility</b><small>Rental, booking and delivery</small></span></a>
+                <a href="/work/?sector=6#clients"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></svg><span><b>Real estate</b><small>Listings and lead management</small></span></a>
+                <a href="/work/?sector=9#clients"><svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg><span><b>Business services</b><small>Booking, payments and staff systems</small></span></a>
+              </div>
+              <a class="mm-feat" href="/work/">
+                <p class="mm-h">Our work</p>
+                <b>Products real people use</b>
+                <span>Conch AI, Nuvela AI, Ilumiera AI and Dusk Angle are live. Open them and try them.</span>
+                <em>See the work<svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></em>
+              </a>
+            </div>
+          </div>
+        </li>
+        <li><a class="gn-link" href="/work/">Work</a></li>
+        <li><a class="gn-link" href="/cto-partner">CTO Partner</a></li>
+        <li><a class="gn-link" href="/insights/" aria-current="page">Insights</a></li>
+        <li><a class="gn-link" href="/company">Company</a></li>
+      </ul>
+    </nav>
+    <div class="gh-act">
+      <a class="gh-wa" data-wa-link href="https://wa.me/917340014935?text=Hi%20Pilotory%2C%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" aria-label="Chat with Pilotory on WhatsApp"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm0 1.800a8.200 8.200 0 1 1-4.200 15.200l-.3-.2-2.900.8.8-2.800-.2-.3A8.200 8.200 0 0 1 12 3.800ZM9 7.900c.3 0 .5.100.7.500l.7 1.600c.1.300 0 .5-.1.700l-.5.600c.6 1.100 1.500 1.900 2.600 2.500l.7-.7c.2-.2.5-.2.7-.1l1.600.8c.3.100.4.400.4.600 0 .900-.8 1.600-1.700 1.600-3.200-.2-6.500-3.400-6.700-6.600 0-.800.7-1.500 1.600-1.500Z"/></svg></a>
+      <a class="btn btn--primary btn--sm gh-cta" href="/contact#book" data-book>Book a call</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+
+  <div class="mn" id="mnav" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <div class="wrap">
+      <details class="mn-group">
+        <summary class="mn-link">Services<svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="mn-sub">
+          <a href="/services/">All services</a>
+          <a href="/services/web-mobile-apps">Web and mobile apps</a>
+          <a href="/services/saas-development">SaaS products</a>
+          <a href="/services/mvp-development">MVPs</a>
+          <a href="/services/ai-agents-automation">AI agents and automation</a>
+          <a href="/services/ai-chatbot-development">AI chatbots</a>
+          <a href="/services/ai-app-rescue">Rescue for AI-built apps</a>
+          <a href="/hire-developers">Hire developers</a>
+        </div>
+      </details>
+      <details class="mn-group">
+        <summary class="mn-link">Industries<svg class="ic" width="20" height="20" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="mn-sub">
+          <a href="/work/?sector=3#clients">Education and training</a>
+          <a href="/work/?sector=8#clients">Sports and media</a>
+          <a href="/work/?sector=0#clients">Shopping and retail</a>
+          <a href="/work/?sector=1#clients">Finance and trading</a>
+          <a href="/work/?sector=4#clients">Health and wellness</a>
+          <a href="/work/?sector=5#clients">Travel and mobility</a>
+          <a href="/work/?sector=6#clients">Real estate</a>
+          <a href="/work/?sector=9#clients">Business services</a>
+        </div>
+      </details>
+      <a class="mn-link" href="/work/">Work</a>
+      <a class="mn-link" href="/cto-partner">CTO Partner</a>
+      <a class="mn-link" href="/engagement-models">Engagement models</a>
+      <a class="mn-link" href="/how-we-work">How we work</a>
+      <a class="mn-link" href="/insights/">Insights</a>
+      <a class="mn-link" href="/company">Company</a>
+      <a class="mn-link" href="/contact">Contact</a>
+      <div class="mn-act">
+        <a class="btn btn--primary" href="/contact#book" data-book>Book a call</a>
+        <a class="btn btn--line" data-wa-link href="https://wa.me/917340014935?text=Hi%20Pilotory%2C%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm0 1.800a8.200 8.200 0 1 1-4.200 15.200l-.3-.2-2.900.8.8-2.800-.2-.3A8.200 8.200 0 0 1 12 3.800ZM9 7.900c.3 0 .5.100.7.500l.7 1.600c.1.300 0 .5-.1.700l-.5.600c.6 1.100 1.500 1.900 2.600 2.500l.7-.7c.2-.2.5-.2.7-.1l1.600.8c.3.100.4.400.4.600 0 .900-.8 1.600-1.700 1.600-3.200-.2-6.500-3.400-6.700-6.600 0-.800.7-1.500 1.600-1.500Z"/></svg>WhatsApp</a>
+        
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hx hx--page hx--plain hx--art"><div class="wrap hx-in"><div class="hx-copy"><nav class="bc" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/insights/">Insights</a><span aria-hidden="true">/</span><span aria-current="page">AI-built app security check</span></nav><p class="hx-kick">Fixing AI-built apps</p><h1>Is my AI-built app secure? A ten-point check before real users</h1><p class="hx-sub">Ten checks for apps built with Lovable, Bolt, Cursor, Replit or v0, each with a one-minute test: data access, secret keys, payments, backups and more.</p><p class="art-by"><span class="art-by-org"><svg viewBox="0 0 40 40" width="24" height="24" aria-hidden="true"><defs><linearGradient id="pg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4338CA"/><stop offset="1" stop-color="#14B8A6"/></linearGradient></defs><path d="M5 9a5 5 0 0 1 5-5h12a13 13 0 0 1 0 26h-5v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4Z" fill="url(#pg3)"/><path d="M13 17.6 29 10.5l-5.2 14.6-3.3-5.3Z" fill="#fff"/></svg>By the Pilotory team</span><span>Published <time datetime="2026-12-15">15 December 2026</time></span><span>Updated <time datetime="2026-12-15">15 December 2026</time></span><span>5 min read</span></p></div></div></section><section class="band art-band"><div class="wrap art"><aside class="art-aside" aria-label="On this page and contact"><nav class="art-toc" aria-label="On this page"><p class="art-toc-h">On this page</p><a href="#what-researchers-found">What researchers found</a><a href="#the-ten-checks">The ten checks</a><a href="#what-to-fix-first">What to fix first</a><a href="#can-the-ai-tool-fix-its-own-problems">Can the AI tool fix its own problems?</a><a href="#do-i-need-a-penetration-test">Do I need a penetration test?</a><a href="#how-pilotory-handles-these-on-every-build">How Pilotory handles these on every build</a><a href="#questions-answered-plainly">Questions, answered plainly</a></nav><div class="art-cta"><p class="art-cta-h">Talk to the team</p><p>A 30-minute call about your project. Pricing and terms are shared on the call.</p><a class="btn btn--primary" href="/contact">Book a call<svg class="ic" width="18" height="18" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div></aside><article class="art-body"><details class="art-toc-m"><summary>On this page<svg class="ic" width="18" height="18" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="On this page, list"><a href="#what-researchers-found">What researchers found</a><a href="#the-ten-checks">The ten checks</a><a href="#what-to-fix-first">What to fix first</a><a href="#can-the-ai-tool-fix-its-own-problems">Can the AI tool fix its own problems?</a><a href="#do-i-need-a-penetration-test">Do I need a penetration test?</a><a href="#how-pilotory-handles-these-on-every-build">How Pilotory handles these on every build</a><a href="#questions-answered-plainly">Questions, answered plainly</a></nav></details><div class="ans"><p><strong>Short answer:</strong> assume it is not until you have checked. Independent scans keep finding the same faults in apps built with AI tools: users able to read each other's data, secret keys visible in the browser, and payments the browser can fake. The ten checks below take about a minute each and need no code.</p></div><section class="art-sec" id="what-researchers-found"><h2>What researchers found</h2><div class="tbl-wrap tbl-wrap--md"><table class="tbl tbl--md tbl--2"><caption class="vh">What researchers found</caption><thead><tr><th scope="col">Study</th><th scope="col">What it found</th></tr></thead><tbody><tr><th scope="row"><a href="https://redhuntlabs.com/blog/echoes-of-ai-exposure-thousands-of-secrets-leaking-through-vibe-coded-sites-wave-15-project-resonance/" rel="noopener">RedHunt Labs</a> (September 2025)</th><td data-label="What it found">About 1 in 5 of roughly 130,000 sites published on 13 AI app-building platforms leaked at least one secret. The most common included bearer tokens and OpenAI and Google Gemini API keys</td></tr><tr><th scope="row"><a href="https://escape.tech/blog/methodology-how-we-discovered-vulnerabilities-apps-built-with-vibe-coding/" rel="noopener">Escape</a> (October 2025)</th><td data-label="What it found">More than 2,000 vulnerabilities, 400+ exposed secrets and 175 instances of personal data, including medical records and bank account numbers, across about 5,600 apps. The authors call these lower-bound figures</td></tr><tr><th scope="row"><a href="https://www.superblocks.com/blog/lovable-rls-breach" rel="noopener">Superblocks on CVE-2025-48757</a> (May 2025)</th><td data-label="What it found">303 exposed endpoints across 170 Lovable-built projects, because database access rules were missing or too weak</td></tr><tr><th scope="row"><a href="https://www.businesswire.com/news/home/20250730694951/en" rel="noopener">Veracode</a> (July 2025)</th><td data-label="What it found">45% of AI-generated code samples introduced a security flaw. Models failed to defend against cross-site scripting in 86% of relevant cases</td></tr></tbody></table></div><p class="fine">These figures are from the linked third-party research, not from Pilotory's own work.</p><p>The pattern is consistent: the AI writes code that works, and leaves protection at whatever the default happens to be.</p></section><section class="art-sec" id="the-ten-checks"><h2>The ten checks</h2><h3>Your users' data</h3><p><strong>1. Can one user see another's data?</strong> Create two accounts. Add something private in the first. Sign in as the second in another browser and try to reach it, including by editing the ID in the address bar. <em>Pass: the second account gets nothing.</em></p><p>This is what "row-level security" protects against. It is a database rule that ties each row to its owner. Without it, anyone holding the app's public key can read whole tables.</p><p><strong>2. Are secret keys in the browser?</strong> Open the live app, open developer tools, and search the loaded files for "sk_", "secret", "service_role" and "api_key". <em>Pass: only keys meant to be public appear.</em> If you find a secret, move it server-side and replace it. An exposed key stays exposed until it is rotated.</p><p><strong>3. Can anyone sign up as an admin?</strong> Look at how admin status is set. If it is a field the user's own browser can write, it is not protection. <em>Pass: roles are set on the server and tested with a normal account.</em></p><h3>Money and bills</h3><p><strong>4. Does the server confirm payments?</strong> Start a checkout and abandon it at the final step. <em>Pass: nothing unlocks.</em> Access should follow a verified message from the payment provider to your server.</p><p><strong>5. Is there a cap on what a stranger can spend?</strong> If your app calls a paid AI model, ask what happens if someone sends ten thousand requests tonight. <em>Pass: rate limits per user and a spending cap with an alert at the provider.</em></p><h3>Day-to-day running</h3><p><strong>6. Do sign-up and reset emails arrive?</strong> Sign up with three addresses in ten minutes and reset one password. <em>Pass: all arrive, from your own domain.</em></p><p><strong>7. Is there a staging copy?</strong> <em>Pass: you can try a change on a separate copy, with its own data, before customers see it.</em></p><p><strong>8. Does it hold up with real volumes?</strong> Load a few thousand realistic records and use the app. <em>Pass: pages still load quickly.</em> Ten test rows hide slow queries.</p><h3>When something goes wrong</h3><p><strong>9. Would you know?</strong> <em>Pass: error tracking and an uptime check send you an alert.</em> Otherwise the first report comes from a customer.</p><p><strong>10. Can you restore?</strong> <em>Pass: you have restored a backup into a test project at least once.</em> A backup counts once it has been restored.</p><p>Prefer a guided version? The <a href="/services/ai-app-rescue">Check my AI-built app tool</a> walks through ten questions and gives you the three risks to fix first, with a prompt to paste into your AI tool for each. Nothing is sent anywhere unless you choose to book.</p></section><section class="art-sec" id="what-to-fix-first"><h2>What to fix first</h2><p>Rank by what a failure would cost:</p><ol class="nlist"><li><strong>Data access (check 1) and exposed keys (check 2).</strong> These are breaches waiting to happen.</li><li><strong>Payments (check 4) and spending caps (check 5).</strong> These cost money directly.</li><li><strong>Backups (check 10).</strong> This decides whether a bad day is recoverable.</li><li>Everything else.</li></ol></section><section class="art-sec" id="can-the-ai-tool-fix-its-own-problems"><h2>Can the AI tool fix its own problems?</h2><p>Sometimes. A clear prompt will often add access rules or move a key. The difficulty is knowing whether the fix worked. The same model that missed the problem is now marking its own homework. So re-run the one-minute test after every fix, by hand, with two real accounts. If a fix for check 1 or check 4 fails twice, stop and have a person review it.</p></section><section class="art-sec" id="do-i-need-a-penetration-test"><h2>Do I need a penetration test?</h2><p>Not as a first step. A penetration test is valuable for apps that hold sensitive data or face compliance requirements. For most early products, the ten checks and a code review find the serious problems for a fraction of the effort. Do the basics, then decide.</p></section><section class="art-sec" id="how-pilotory-handles-these-on-every-build"><h2>How Pilotory handles these on every build</h2><p>These are standing practice on our own work, described on <a href="/how-we-work">How we work</a>:</p><ul class="dots"><li>Each user of your product sees only their own data, tested with separate accounts.</li><li>Secret keys stay in server-side settings, never in front-end code or chat tools.</li><li>Payments are confirmed on the server.</li><li>A second developer reads every change before it is merged.</li><li>Changes are checked on a staging copy before production.</li><li>We restore a backup before launch.</li><li>Error tracking and uptime checks run from day one.</li></ul><p>For an existing AI-built app, we start with a read-only review and a written report ranked by risk. See <a href="/services/ai-app-rescue">rescue for AI-built apps</a>.</p></section><section class="art-sec" id="questions-answered-plainly"><h2>Questions, answered plainly</h2><div class="faq"><details class="faq-item" id="faq-are-apps-built-with-ai-tools-secure"><summary><span>Are apps built with AI tools secure?</span><i class="faq-mark" aria-hidden="true"></i></summary><div class="faq-body"><p>Not by default. They can be made secure. The common gaps are data access rules, exposed keys and unverified payments.</p></div></details><details class="faq-item" id="faq-what-is-the-most-common-security-problem-in-ai-b"><summary><span>What is the most common security problem in AI-built apps?</span><i class="faq-mark" aria-hidden="true"></i></summary><div class="faq-body"><p>Across the studies above: leaked secret keys and missing database access rules.</p></div></details><details class="faq-item" id="faq-what-is-row-level-security"><summary><span>What is row-level security?</span><i class="faq-mark" aria-hidden="true"></i></summary><div class="faq-body"><p>A database rule that limits each user to their own rows. Without it, a public key can read entire tables.</p></div></details><details class="faq-item" id="faq-how-do-i-know-if-my-api-keys-are-exposed"><summary><span>How do I know if my API keys are exposed?</span><i class="faq-mark" aria-hidden="true"></i></summary><div class="faq-body"><p>Search the files your live app loads in the browser's developer tools. If a secret key appears there, treat it as public and replace it.</p></div></details><details class="faq-item" id="faq-do-i-need-a-penetration-test"><summary><span>Do I need a penetration test?</span><i class="faq-mark" aria-hidden="true"></i></summary><div class="faq-body"><p>Later, perhaps. Start with the ten checks and a code review.</p></div></details><details class="faq-item" id="faq-can-the-ai-tool-fix-its-own-security-problems"><summary><span>Can the AI tool fix its own security problems?</span><i class="faq-mark" aria-hidden="true"></i></summary><div class="faq-body"><p>It can write the fix. You still need to test it yourself with separate accounts.</p></div></details></div></section></article></div></section><section class="band band--bone" id="related"><div class="wrap"><header class="sh rv"><div><p class="sh-k">Keep reading</p><h2 class="sec-title">Related reading</h2></div><a class="arrow-link" href="/insights/">All insights<svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></header><div class="cards cards--2 rv"><a class="card svc-card ins-card" href="/services/ai-app-rescue"><p class="card-k">Service</p><h3>Rescue for AI-built apps</h3><p>Built it with Lovable, Bolt, Cursor, Replit or v0? We review it, keep what works and fix what will not survive real users: sign-in, payments and data.</p><span class="card-go">Read more<svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></a><a class="card svc-card ins-card" href="/insights/fix-lovable-app"><p class="card-k">Article · 6 min read</p><h3>How to fix a Lovable app that breaks with real users</h3><p>The six problems that break Lovable apps with real users, a one-minute test for each, what you can fix yourself, and when to bring in a developer.</p><span class="card-go">Read more<svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></a><a class="card svc-card ins-card" href="/insights/vibe-coding-rescue"><p class="card-k">Article · 6 min read</p><h3>Vibe coding rescue: what it is and when you need it</h3><p>Vibe coding rescue makes an app built with Bolt, Cursor, Replit, v0 or Lovable safe for real users. What it covers, the warning signs and how it works.</p><span class="card-go">Read more<svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></a><a class="card svc-card ins-card" href="/how-we-work"><p class="card-k">Engagement</p><h3>How we work</h3><p>A written scope, a working demo every week, a person reviewing every release, and code in your own repository from day one.</p><span class="card-go">Read more<svg class="ic" width="16" height="16" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span></a></div></div></section>
+<section class="band band--navy cta-band">
+  <div class="wrap cta-in">
+    <div>
+      <p class="sh-k">Talk to Pilotory</p>
+      <h2 class="sec-title">Have a project in mind?</h2>
+      <p class="sec-lede">A 30-minute call. Pricing and terms are shared on the call.</p>
+    </div>
+    <p class="cta-act"><a class="btn btn--white btn--lg" href="/contact#book" data-book>Book a call<svg class="ic" width="18" height="18" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="btn btn--onDark btn--lg" href="mailto:admin@pilotorystudio.com">Email us</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="gf">
+  <div class="wrap">
+    <div class="gf-top">
+      <div class="gf-brand">
+        <a class="logo" href="/" aria-label="Pilotory home"><svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true"><defs><linearGradient id="pg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4338CA"/><stop offset="1" stop-color="#14B8A6"/></linearGradient></defs><path d="M5 9a5 5 0 0 1 5-5h12a13 13 0 0 1 0 26h-5v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4Z" fill="url(#pg2)"/><path d="M13 17.6 29 10.5l-5.2 14.6-3.3-5.3Z" fill="#fff"/></svg><span>Pilotory</span></a>
+        <p class="gf-line">You run the business. We run the technology.</p>
+        <p class="gf-mkt">Software and AI technology company, working with businesses worldwide.</p>
+        <p class="gf-social"><a href="https://www.instagram.com/pilotorystudio" rel="noopener">Instagram</a>
+          <a href="https://x.com/pilotory" rel="noopener">X</a>
+          <a href="https://www.facebook.com/profile.php?id=61596171101889" rel="noopener">Facebook</a></p>
+      </div>
+      <nav class="gf-cols" aria-label="Footer">
+        <div>
+          <p class="gf-h">Services</p>
+          <a href="/services/web-mobile-apps">Web and mobile apps</a>
+          <a href="/services/saas-development">SaaS products</a>
+          <a href="/services/mvp-development">MVPs</a>
+          <a href="/services/ai-agents-automation">AI agents and automation</a>
+          <a href="/services/ai-chatbot-development">AI chatbots</a>
+          <a href="/services/ai-app-rescue">Rescue for AI-built apps</a>
+          <a href="/services/">All services</a>
+        </div>
+        <div>
+          <p class="gf-h">Hire and engage</p>
+          <a href="/cto-partner">CTO Partner</a>
+          <a href="/hire-developers">Hire developers</a>
+          <a href="/dedicated-development-team">Dedicated development team</a>
+          <a href="/cto-as-a-service">CTO as a service</a>
+          <a href="/engagement-models#fixed">Fixed project</a>
+          <a href="/engagement-models">Engagement models</a>
+          <a href="/how-we-work">How we work</a>
+        </div>
+        <div>
+          <p class="gf-h">Insights</p>
+          <a href="/insights/">All insights</a>
+          <a href="/freelancer-vs-agency">Freelancer vs agency</a>
+          <a href="/mvp-cost">MVP cost</a>
+          <a href="/technical-co-founder-alternative">No technical co-founder?</a>
+          <a href="/software-development-for-startups">For startups</a>
+          <a href="/software-development-for-small-business">For small businesses</a>
+          <a href="/insights/fix-lovable-app">Fixing a Lovable app</a>
+        </div>
+        <div>
+          <p class="gf-h">Company</p>
+          <a href="/company">About Pilotory</a>
+          <a href="/work/">Work</a>
+          <a href="/work/conch-ai">Conch AI</a>
+          <a href="/work/nuvela-ai">Nuvela AI</a>
+          <a href="/work/ilumiera-ai">Ilumiera AI</a>
+          <a href="/work/dusk-angle">Dusk Angle</a>
+        </div>
+        <div>
+          <p class="gf-h">Contact</p>
+          <a href="/contact#book" data-book>Book a call</a>
+          <a data-wa-link href="https://wa.me/917340014935?text=Hi%20Pilotory%2C%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">WhatsApp</a>
+          <a href="mailto:admin@pilotorystudio.com">admin@<wbr>pilotorystudio.com</a>
+          <a href="/contact">Contact page</a>
+          <span class="gf-loc"><svg class="ic" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>Remote-first, working across time zones</span>
+        </div>
+      </nav>
+    </div>
+    <p class="gf-locs"><svg class="ic" width="15" height="15" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg><span>Working with businesses worldwide, including in <a href="/locations/dubai-uae">Dubai and the UAE</a>, <a href="/locations/india">India</a> and <a href="/locations/usa">the United States</a>.</span></p>
+    <div class="gf-legal">
+      <p>© 2026 Pilotory. All rights reserved.</p>
+      <p><a href="/privacy">Privacy</a><a href="/terms">Terms</a><button class="gf-btn" type="button" data-consent-open>Cookie settings</button><button class="gf-btn" type="button" data-asst-open>Pilotory Assistant</button></p>
+    </div>
+  </div>
+</footer>
+
+<nav class="mbar" id="mbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="/contact#book" data-book>Book a call</a>
+  <a class="btn btn--wa" data-wa-link href="https://wa.me/917340014935?text=Hi%20Pilotory%2C%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm0 1.800a8.200 8.200 0 1 1-4.200 15.200l-.3-.2-2.900.8.8-2.800-.2-.3A8.200 8.200 0 0 1 12 3.800ZM9 7.900c.3 0 .5.100.7.500l.7 1.600c.1.300 0 .5-.1.700l-.5.600c.6 1.100 1.500 1.900 2.600 2.500l.7-.7c.2-.2.5-.2.7-.1l1.600.8c.3.100.4.400.4.600 0 .900-.8 1.600-1.700 1.600-3.200-.2-6.500-3.400-6.700-6.600 0-.800.7-1.500 1.600-1.500Z"/></svg>WhatsApp</a>
+  
+</nav>
+
+<div class="asst-launch" id="asstLaunch" hidden>
+  <button class="asst-launch-open" type="button" data-asst-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 5.500A2.500 2.500 0 0 1 6.500 3h11A2.500 2.500 0 0 1 20 5.500v8a2.500 2.500 0 0 1-2.500 2.500H11l-4.500 4v-4A2.500 2.500 0 0 1 4 13.500Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.500 8.500h7M8.500 11.500h4.500" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Pilotory Assistant</span></button>
+  <button class="asst-launch-x" type="button" id="asstHide" aria-label="Hide the Pilotory Assistant button"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.6"/></svg></button>
+</div>
+
+<script src="/assets/site.js?v=42fa2c4869" defer></script>
+
+</body>
+</html>
